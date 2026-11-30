@@ -9,6 +9,7 @@ doi: 10.1080/00224561.1990.12456499
 tags:
 - CRP
 - agriculture
+- fulltext:pdf-missing
 - policy
 - refwright:read:unread
 - soils
@@ -17,7 +18,7 @@ item_type: journalArticle
 url: https://www.tandfonline.com/doi/full/10.1080/00224561.1990.12456499
 source_url: null
 fulltext_status: metadata-only
-synced: '2026-11-23'
+synced: '2026-11-30'
 ---
 
 # Costs and benefits of the conservation reserve program

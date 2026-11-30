@@ -18,14 +18,13 @@ tags:
 - refwright:read:unread
 - remote sensing
 - united states
-- urbanization
 - wildfire
 zotero_key: DEY49HPA
 item_type: journalArticle
 url: https://doi.org/10.1007/s10980-024-01985-y
 source_url: 'unpaywall: https://link.springer.com/content/pdf/10.1007/s10980-024-01985-y.pdf'
 fulltext_status: fulltext
-synced: '2026-11-23'
+synced: '2026-11-30'
 ---
 
 # Forest plant invasions in the eastern United States: evidence of invasion debt in the wildland-urban interface

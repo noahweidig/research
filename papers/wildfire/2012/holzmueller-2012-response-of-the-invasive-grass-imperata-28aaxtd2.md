@@ -8,10 +8,10 @@ journal: Forests
 doi: 10.3390/f3040853
 tags:
 - conservation
-- extremes
+- drought
 - forests
 - invasive species
-- longleaf pine
+- pine
 - plant physiology
 - plant species
 - refwright:read:unread
@@ -22,7 +22,7 @@ item_type: journalArticle
 url: https://www.mdpi.com/1999-4907/3/4/853
 source_url: null
 fulltext_status: metadata-only
-synced: '2026-11-23'
+synced: '2026-11-30'
 ---
 
 # Response of the invasive grass imperata cylindrica to disturbance in the southeastern forests, USA

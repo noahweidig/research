@@ -11,14 +11,13 @@ tags:
 - WUI
 - fuels
 - refwright:read:unread
-- urbanization
 - wildfire
 zotero_key: 2UTX2GZX
 item_type: journalArticle
 url: https://doi.org/10.1071/wf13158
 source_url: null
 fulltext_status: metadata-only
-synced: '2026-11-23'
+synced: '2026-11-30'
 ---
 
 # The role of defensible space for residential structure protection during wildfires

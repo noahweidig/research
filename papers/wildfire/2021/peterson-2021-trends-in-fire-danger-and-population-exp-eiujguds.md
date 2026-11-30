@@ -13,14 +13,13 @@ tags:
 - refwright:read:unread
 - smoke
 - united states
-- urbanization
 - wildfire
 zotero_key: EIUJGUDS
 item_type: journalArticle
 url: https://doi.org/10.1021/acs.est.1c03835
 source_url: 'unpaywall: https://www.ncbi.nlm.nih.gov/pmc/articles/12230743'
 fulltext_status: fulltext
-synced: '2026-11-23'
+synced: '2026-11-30'
 ---
 
 # Trends in fire danger and population exposure along the wildland–urban interface

@@ -11,7 +11,7 @@ journal: Fire Safety Journal
 doi: 10.1016/j.firesaf.2011.09.003
 tags:
 - WUI
-- finance
+- economics
 - fire behavior
 - ignition
 - refwright:read:unread
@@ -22,7 +22,7 @@ item_type: journalArticle
 url: https://www.sciencedirect.com/science/article/pii/S0379711211001275
 source_url: null
 fulltext_status: metadata-only
-synced: '2026-11-23'
+synced: '2026-11-30'
 ---
 
 # Experimental investigation of structure vulnerabilities to firebrand showers

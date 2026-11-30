@@ -11,13 +11,12 @@ tags:
 - land cover
 - refwright:read:unread
 - united states
-- urbanization
 zotero_key: BH76KRVR
 item_type: journalArticle
 url: https://www.jstor.org/stable/26267722
 source_url: 'unpaywall: https://www.ecologyandsociety.org/vol10/iss1/art32/ES-2005-1390.pdf'
 fulltext_status: fulltext
-synced: '2026-11-23'
+synced: '2026-11-30'
 ---
 
 # Landscape patterns of exurban growth in the USA from 1980 to 2020

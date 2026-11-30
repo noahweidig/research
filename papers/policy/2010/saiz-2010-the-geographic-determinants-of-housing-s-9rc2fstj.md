@@ -10,13 +10,12 @@ tags:
 - refwright:read:unread
 - topography
 - united states
-- urbanization
 zotero_key: 9RC2FSTJ
 item_type: journalArticle
 url: https://doi.org/10.1162/qjec.2010.125.3.1253
 source_url: null
 fulltext_status: metadata-only
-synced: '2026-11-23'
+synced: '2026-11-30'
 ---
 
 # The geographic determinants of housing supply

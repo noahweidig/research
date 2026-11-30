@@ -18,14 +18,13 @@ tags:
 - refwright:read:unread
 - remote sensing
 - united states
-- urbanization
 - wildfire
 zotero_key: CPUJIDPV
 item_type: report
 url: https://www.fs.usda.gov/research/treesearch/48642
 source_url: null
 fulltext_status: metadata-only
-synced: '2026-11-23'
+synced: '2026-11-30'
 ---
 
 # The 2010 wildland-urban interface of the conterminous united states

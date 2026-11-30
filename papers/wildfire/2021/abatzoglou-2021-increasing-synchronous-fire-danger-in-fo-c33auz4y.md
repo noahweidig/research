@@ -11,7 +11,7 @@ journal: Geophysical Research Letters
 doi: 10.1029/2020GL091377
 tags:
 - climate
-- extremes
+- drought
 - refwright:read:unread
 - united states
 - weather
@@ -21,7 +21,7 @@ item_type: journalArticle
 url: https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2020GL091377
 source_url: null
 fulltext_status: metadata-only
-synced: '2026-11-16'
+synced: '2026-11-30'
 ---
 
 # Increasing synchronous fire danger in forests of the western United States

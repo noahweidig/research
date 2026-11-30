@@ -15,7 +15,6 @@ tags:
 - climate
 - fire risk
 - prescribed fire
-- public health
 - refwright:read:unread
 - united states
 - wildfire
@@ -24,7 +23,7 @@ item_type: journalArticle
 url: https://openalex.org/W7222791995
 source_url: 'unpaywall: https://link.springer.com/content/pdf/10.1007/s40572-026-00568-0.pdf'
 fulltext_status: fulltext
-synced: '2026-11-23'
+synced: '2026-11-30'
 ---
 
 # The impact of ambient ozone exposure on respiratory health in the U.S. populations: a systematic review

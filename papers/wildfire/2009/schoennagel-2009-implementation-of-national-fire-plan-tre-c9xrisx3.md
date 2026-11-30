@@ -14,14 +14,13 @@ tags:
 - fire risk
 - refwright:read:unread
 - united states
-- urbanization
 - wildfire
 zotero_key: C9XRISX3
 item_type: journalArticle
 url: https://www.pnas.org/doi/10.1073/pnas.0900991106
 source_url: 'unpaywall: https://www.ncbi.nlm.nih.gov/pmc/articles/2705595'
 fulltext_status: fulltext
-synced: '2026-11-23'
+synced: '2026-11-30'
 ---
 
 # Implementation of national fire plan treatments near the wildland–urban interface in the western United States

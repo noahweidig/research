@@ -9,7 +9,6 @@ doi: 10.1175/JCLI-D-15-0697.1
 tags:
 - climate
 - drought
-- extremes
 - refwright:read:unread
 - statistics
 zotero_key: F95M688A
@@ -17,7 +16,7 @@ item_type: journalArticle
 url: https://journals.ametsoc.org/view/journals/clim/29/18/jcli-d-15-0697.1.xml
 source_url: null
 fulltext_status: metadata-only
-synced: '2026-11-23'
+synced: '2026-11-30'
 ---
 
 # The physics of drought in the U.S. central great plains

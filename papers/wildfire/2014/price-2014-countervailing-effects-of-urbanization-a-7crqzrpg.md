@@ -7,17 +7,17 @@ year: '2014'
 journal: Landscape and Urban Planning
 doi: 10.1016/j.landurbplan.2014.06.013
 tags:
+- WUI
 - ignition
 - refwright:read:unread
 - suppression
-- urbanization
 - wildfire
 zotero_key: 7CRQZRPG
 item_type: journalArticle
 url: https://www.sciencedirect.com/science/article/pii/S0169204614001558
 source_url: null
 fulltext_status: metadata-only
-synced: '2026-11-23'
+synced: '2026-11-30'
 ---
 
 # Countervailing effects of urbanization and vegetation extent on fire frequency on the wildland urban interface: disentangling fuel and ignition effects

@@ -10,7 +10,6 @@ doi: 10.1002/puh2.70428
 tags:
 - air quality
 - prescribed fire
-- public health
 - refwright:read:unread
 - united states
 - wildfire
@@ -19,7 +18,7 @@ item_type: journalArticle
 url: https://openalex.org/W7221158626
 source_url: 'unpaywall: https://pmc.ncbi.nlm.nih.gov/articles/PMC13652956/'
 fulltext_status: fulltext
-synced: '2026-11-23'
+synced: '2026-11-30'
 ---
 
 # Health management planning for landscape fire smoke events: a literature review and suggested human-centred framework for resource development

@@ -13,7 +13,7 @@ tags:
 - biodiversity
 - conservation
 - forests
-- longleaf pine
+- pine
 - plant physiology
 - refwright:read:unread
 - united states
@@ -23,7 +23,7 @@ item_type: journalArticle
 url: https://cdnsciencepub.com/doi/10.1139/x06-100
 source_url: null
 fulltext_status: metadata-only
-synced: '2026-11-23'
+synced: '2026-11-30'
 ---
 
 # Silviculture that sustains: the nexus between silviculture, frequent prescribed fire, and conservation of biodiversity in longleaf pine forests of the southeastern United States

@@ -10,7 +10,7 @@ year: '2017'
 journal: American Midland Naturalist
 doi: 10.1674/0003-0031-177.1.153
 tags:
-- longleaf pine
+- pine
 - plant physiology
 - rangelands
 - refwright:read:unread
@@ -22,7 +22,7 @@ item_type: journalArticle
 url: https://doi.org/10.1674/0003-0031-177.1.153
 source_url: null
 fulltext_status: metadata-only
-synced: '2026-11-23'
+synced: '2026-11-30'
 ---
 
 # Wiregrass (aristida beyrichiana) may limit woody plant encroachment in longleaf pine (pinus palustris) ecosystems

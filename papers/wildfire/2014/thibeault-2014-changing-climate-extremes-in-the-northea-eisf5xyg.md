@@ -8,7 +8,7 @@ journal: Climatic Change
 doi: 10.1007/s10584-014-1257-2
 tags:
 - climate
-- extremes
+- drought
 - refwright:read:unread
 - united states
 - wildfire
@@ -17,7 +17,7 @@ item_type: journalArticle
 url: https://link.springer.com/article/10.1007/s10584-014-1257-2
 source_url: null
 fulltext_status: metadata-only
-synced: '2026-11-23'
+synced: '2026-11-30'
 ---
 
 # Changing climate extremes in the northeast United States: observations and projections from CMIP5

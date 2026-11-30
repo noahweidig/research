@@ -8,7 +8,7 @@ doi: 10.1007/s10530-007-9200-3
 tags:
 - conservation
 - invasive species
-- longleaf pine
+- pine
 - plant physiology
 - plant species
 - refwright:read:unread
@@ -19,7 +19,7 @@ item_type: journalArticle
 url: https://doi.org/10.1007/s10530-007-9200-3
 source_url: null
 fulltext_status: metadata-only
-synced: '2026-11-23'
+synced: '2026-11-30'
 ---
 
 # Declines in plant species richness and endemic plant species in longleaf pine savannas invaded by imperata cylindrica

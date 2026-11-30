@@ -13,9 +13,9 @@ year: '2024'
 journal: Journal of Forestry
 doi: 10.1093/jofore/fvad059
 tags:
+- air quality
 - fuels
 - mortality
-- public health
 - refwright:read:unread
 - trees
 - united states
@@ -24,7 +24,7 @@ item_type: journalArticle
 url: https://academic.oup.com/jof/article/122/3/232/7609521
 source_url: null
 fulltext_status: metadata-only
-synced: '2026-11-23'
+synced: '2026-11-30'
 ---
 
 # Analysis of forest inventory data shows disparity in tree mortality and resistance in texas national forests

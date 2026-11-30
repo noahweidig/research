@@ -18,7 +18,7 @@ doi: 10.5194/egusphere-2026-3303
 tags:
 - WUI
 - code:available
-- finance
+- economics
 - fire risk
 - natural hazards
 - refwright:read:unread
@@ -31,7 +31,7 @@ item_type: journalArticle
 url: https://openalex.org/W7208726690
 source_url: 'unpaywall: https://egusphere.copernicus.org/preprints/2026/egusphere-2026-3303/egusphere-2026-3303.pdf'
 fulltext_status: fulltext
-synced: '2026-11-23'
+synced: '2026-11-30'
 ---
 
 # The Netherlands flooded by flames: a rapid-response analysis of the apr/may 2026 simultaneous wildfire events

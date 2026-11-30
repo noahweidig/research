@@ -11,9 +11,9 @@ year: '2020'
 journal: Forest Ecology and Management
 doi: 10.1016/j.foreco.2020.118133
 tags:
+- air quality
 - climate
 - mortality
-- public health
 - refwright:read:unread
 - united states
 zotero_key: 254RD9SB
@@ -21,7 +21,7 @@ item_type: journalArticle
 url: https://www.sciencedirect.com/science/article/pii/S0378112720304382
 source_url: null
 fulltext_status: metadata-only
-synced: '2026-11-23'
+synced: '2026-11-30'
 ---
 
 # Subalpine fir mortality in colorado is associated with stand density, warming climates and interactions among fungal diseases and the western balsam bark beetle

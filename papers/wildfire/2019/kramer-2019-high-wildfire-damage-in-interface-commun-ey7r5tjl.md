@@ -14,14 +14,13 @@ tags:
 - fuels
 - refwright:read:unread
 - united states
-- urbanization
 - wildfire
 zotero_key: EY7R5TJL
 item_type: journalArticle
 url: http://www.publish.csiro.au/?paper=WF18108
 source_url: null
 fulltext_status: metadata-only
-synced: '2026-11-23'
+synced: '2026-11-30'
 ---
 
 # High wildfire damage in interface communities in california

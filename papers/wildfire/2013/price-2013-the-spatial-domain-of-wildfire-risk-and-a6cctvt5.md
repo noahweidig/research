@@ -11,14 +11,13 @@ tags:
 - fire risk
 - refwright:read:unread
 - suppression
-- urbanization
 - wildfire
 zotero_key: A6CCTVT5
 item_type: journalArticle
 url: https://nhess.copernicus.org/articles/13/3385/2013/
 source_url: 'unpaywall: https://nhess.copernicus.org/articles/13/3385/2013/nhess-13-3385-2013.pdf'
 fulltext_status: fulltext
-synced: '2026-11-23'
+synced: '2026-11-30'
 ---
 
 # The spatial domain of wildfire risk and response in the wildland urban interface in Sydney, australia

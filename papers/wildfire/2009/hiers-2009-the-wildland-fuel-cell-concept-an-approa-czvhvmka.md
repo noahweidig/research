@@ -11,7 +11,7 @@ journal: International Journal of Wildland Fire
 doi: 10.1071/WF08084
 tags:
 - fuels
-- longleaf pine
+- pine
 - refwright:read:unread
 - wildfire
 zotero_key: CZVHVMKA
@@ -19,7 +19,7 @@ item_type: journalArticle
 url: https://connectsci.au/wf/article/18/3/315/23181/The-wildland-fuel-cell-concept-an-approach-to
 source_url: null
 fulltext_status: metadata-only
-synced: '2026-11-23'
+synced: '2026-11-30'
 ---
 
 # The wildland fuel cell concept: an approach to characterize fine-scale variation in fuels and fire in frequently burned longleaf pine forests

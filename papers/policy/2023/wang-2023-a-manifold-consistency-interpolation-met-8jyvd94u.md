@@ -10,7 +10,7 @@ year: '2023'
 journal: IEEE Transactions on Information Forensics and Security
 doi: 10.1109/TIFS.2023.3268882
 tags:
-- finance
+- economics
 - policy
 - refwright:read:unread
 - statistics
@@ -19,7 +19,7 @@ item_type: journalArticle
 url: https://ieeexplore.ieee.org/abstract/document/10105919
 source_url: null
 fulltext_status: metadata-only
-synced: '2026-11-23'
+synced: '2026-11-30'
 ---
 
 # A manifold consistency interpolation method of poisoning attacks against semi-supervised model

@@ -16,7 +16,7 @@ journal: Ecological Applications
 doi: 10.1002/eap.1898
 tags:
 - climate
-- extremes
+- drought
 - refwright:read:unread
 - statistics
 - wildfire
@@ -25,7 +25,7 @@ item_type: journalArticle
 url: https://onlinelibrary.wiley.com/doi/abs/10.1002/eap.1898
 source_url: 'unpaywall: https://www.biorxiv.org/content/biorxiv/early/2019/02/16/384115.full.pdf'
 fulltext_status: fulltext
-synced: '2026-11-23'
+synced: '2026-11-30'
 ---
 
 # Spatiotemporal prediction of wildfire size extremes with bayesian finite sample maxima

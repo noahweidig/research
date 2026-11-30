@@ -6,7 +6,7 @@ year: '2013'
 journal: GPE Publ
 doi: null
 tags:
-- extremes
+- drought
 - fuels
 - rangelands
 - refwright:read:unread
@@ -15,7 +15,7 @@ item_type: journalArticle
 url: https://gpfirescience.org/wp-content/uploads/2013/11/2013-28-Fuels-mgmt-1.pdf
 source_url: null
 fulltext_status: metadata-only
-synced: '2026-11-23'
+synced: '2026-11-30'
 ---
 
 # Fuels management in the great plains

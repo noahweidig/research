@@ -8,14 +8,14 @@ year: '2020'
 journal: Scientific Reports
 doi: 10.1038/s41598-020-72624-0
 tags:
-- Natural hazards
-- climate change
+- climate
+- natural hazards
 zotero_key: 9LCC27N6
 item_type: journalArticle
 url: https://www.nature.com/articles/s41598-020-72624-0
 source_url: 'unpaywall: https://www.nature.com/articles/s41598-020-72624-0.pdf'
 fulltext_status: fulltext
-synced: '2026-11-23'
+synced: '2026-11-30'
 ---
 
 # Temporal and spatial variations in the frequency of compound hot, dry, and windy events in the central united states
@@ -493,5 +493,3 @@ https://doi.org/10.1038/s41598-020-72624-0
 **Scientific RepoRtS** |        (2020) 10:15691  | 
 
 13 
-
-

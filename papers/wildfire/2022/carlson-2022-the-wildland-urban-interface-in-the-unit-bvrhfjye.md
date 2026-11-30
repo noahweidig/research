@@ -10,16 +10,16 @@ year: '2022'
 journal: Ecological Applications
 doi: 10.1002/eap.2597
 tags:
+- WUI
 - fragmentation
 - refwright:read:unread
-- urbanization
 - wildfire
 zotero_key: BVRHFJYE
 item_type: journalArticle
 url: https://onlinelibrary.wiley.com/doi/abs/10.1002/eap.2597
 source_url: null
 fulltext_status: metadata-only
-synced: '2026-11-23'
+synced: '2026-11-30'
 ---
 
 # The wildland–urban interface in the United States based on 125 million building locations

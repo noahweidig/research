@@ -11,14 +11,13 @@ tags:
 - refwright:read:unread
 - statistics
 - united states
-- urbanization
 - wildfire
 zotero_key: CKEV7LL3
 item_type: journalArticle
 url: https://www.mdpi.com/2073-445X/9/7/225
 source_url: null
 fulltext_status: metadata-only
-synced: '2026-11-23'
+synced: '2026-11-30'
 ---
 
 # Reclassifying the wildland–urban interface using fire occurrences for the United States

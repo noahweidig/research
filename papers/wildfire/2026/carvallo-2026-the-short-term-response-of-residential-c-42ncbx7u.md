@@ -9,13 +9,13 @@ year: '2026'
 journal: International Journal of Disaster Risk Reduction
 doi: 10.1016/j.ijdrr.2026.106487
 tags:
+- WUI
 - fire regimes
 - natural hazards
 - refwright:read:unread
 - statistics
 - suppression
 - united states
-- urbanization
 - weather
 - wildfire
 zotero_key: 42NCBX7U
@@ -23,7 +23,7 @@ item_type: journalArticle
 url: https://openalex.org/W7220982251
 source_url: 'unpaywall: https://www.researchsquare.com/article/rs-6733308/latest.pdf'
 fulltext_status: fulltext
-synced: '2026-11-23'
+synced: '2026-11-30'
 ---
 
 # The short-term response of residential customers to long-duration power interruptions

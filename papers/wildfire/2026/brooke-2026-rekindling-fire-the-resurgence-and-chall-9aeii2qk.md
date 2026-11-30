@@ -8,7 +8,7 @@ year: '2026'
 journal: Rangelands
 doi: 10.1016/j.rala.2026.07.001
 tags:
-- finance
+- economics
 - fire regimes
 - policy
 - prescribed fire
@@ -19,7 +19,7 @@ item_type: journalArticle
 url: https://openalex.org/W7172433713
 source_url: null
 fulltext_status: metadata-only
-synced: '2026-11-23'
+synced: '2026-11-30'
 ---
 
 # Rekindling fire: the resurgence and challenges of prescribed fire culture in texas

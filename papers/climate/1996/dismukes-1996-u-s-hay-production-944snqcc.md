@@ -10,7 +10,7 @@ tags:
 - CRP
 - agriculture
 - drought
-- finance
+- economics
 - refwright:read:reading
 - united states
 zotero_key: 944SNQCC
@@ -18,7 +18,7 @@ item_type: report
 url: https://ageconsearch.umn.edu/record/278805
 source_url: null
 fulltext_status: metadata-only
-synced: '2026-11-23'
+synced: '2026-11-30'
 ---
 
 # U.S. hay production

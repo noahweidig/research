@@ -8,16 +8,16 @@ year: '2022'
 journal: Global Ecology and Conservation
 doi: 10.1016/j.gecco.2022.e02243
 tags:
+- WUI
 - biodiversity
 - plant species
 - refwright:read:unread
-- urbanization
 zotero_key: 6AEMKMXV
 item_type: journalArticle
 url: https://www.sciencedirect.com/science/article/pii/S2351989422002451
 source_url: null
 fulltext_status: metadata-only
-synced: '2026-11-23'
+synced: '2026-11-30'
 ---
 
 # Urbanization driving changes in plant species and communities – a global view
