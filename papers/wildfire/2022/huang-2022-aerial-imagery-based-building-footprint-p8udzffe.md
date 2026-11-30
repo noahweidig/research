@@ -11,14 +11,13 @@ tags:
 - fire risk
 - refwright:read:unread
 - statistics
-- urbanization
 - wildfire
 zotero_key: P8UDZFFE
 item_type: journalArticle
 url: https://www.mdpi.com/2072-4292/14/15/3622
 source_url: null
 fulltext_status: metadata-only
-synced: '2026-11-23'
+synced: '2026-11-30'
 ---
 
 # Aerial imagery-based building footprint detection with an integrated deep learning framework: applications for fine scale wildland–urban interface mapping

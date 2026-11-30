@@ -15,14 +15,13 @@ tags:
 - fire risk
 - mortality
 - refwright:read:unread
-- urbanization
 - wildfire
 zotero_key: Q23BW8XC
 item_type: bookSection
 url: http://link.springer.com/10.1007/978-3-319-51727-8_92-1
 source_url: null
 fulltext_status: metadata-only
-synced: '2026-11-23'
+synced: '2026-11-30'
 ---
 
 # Wildfires and WUI fire fatalities

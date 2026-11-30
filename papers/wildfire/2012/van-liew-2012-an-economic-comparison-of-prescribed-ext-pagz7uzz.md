@@ -6,7 +6,7 @@ year: '2012'
 journal: The OPEN Agriculture Journal
 doi: 10.2174/1874331501206010017
 tags:
-- extremes
+- drought
 - plant species
 - prescribed fire
 - refwright:read:unread
@@ -17,7 +17,7 @@ item_type: journalArticle
 url: http://benthamopen.com/ABSTRACT/TOASJ-6-17
 source_url: 'unpaywall: https://openagriculturejournal.com/VOLUME/6/PAGE/17/PDF/'
 fulltext_status: fulltext
-synced: '2026-11-23'
+synced: '2026-11-30'
 ---
 
 # An economic comparison of prescribed extreme fire and alternative methods for managing invasive brush species in texas: a modeling approach

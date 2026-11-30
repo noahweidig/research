@@ -13,14 +13,13 @@ tags:
 - fire risk
 - natural hazards
 - refwright:read:unread
-- urbanization
 - wildfire
 zotero_key: FWNU7WAG
 item_type: journalArticle
 url: http://link.springer.com/10.1007/s10694-019-00902-z
 source_url: 'unpaywall: https://link.springer.com/content/pdf/10.1007/s10694-019-00902-z.pdf'
 fulltext_status: fulltext
-synced: '2026-11-23'
+synced: '2026-11-30'
 ---
 
 # Guidance on design and construction of the built environment against wildland urban interface fire hazard: a review

@@ -14,14 +14,13 @@ tags:
 - WUI
 - fragmentation
 - refwright:read:unread
-- urbanization
 - wildfire
 zotero_key: G83ZCKGC
 item_type: journalArticle
 url: https://onlinelibrary.wiley.com/doi/abs/10.1890/04-1413
 source_url: null
 fulltext_status: metadata-only
-synced: '2026-11-23'
+synced: '2026-11-30'
 ---
 
 # The wildland–urban interface in the United States

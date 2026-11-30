@@ -10,7 +10,7 @@ journal: Geophysical Research Letters
 doi: 10.1029/2023GL107051
 tags:
 - fire regimes
-- longleaf pine
+- pine
 - prescribed fire
 - rangelands
 - refwright:read:unread
@@ -19,7 +19,7 @@ item_type: journalArticle
 url: https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2023GL107051
 source_url: null
 fulltext_status: metadata-only
-synced: '2026-11-23'
+synced: '2026-11-30'
 ---
 
 # Increasing large wildfire in the eastern United States

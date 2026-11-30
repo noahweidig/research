@@ -10,7 +10,6 @@ tags:
 - air quality
 - climate
 - mortality
-- public health
 - refwright:read:unread
 - resilience
 - united states
@@ -20,7 +19,7 @@ item_type: preprint
 url: https://openalex.org/W7213530259
 source_url: 'unpaywall: https://doi.org/10.31223/x5nn5r'
 fulltext_status: fulltext
-synced: '2026-11-23'
+synced: '2026-11-30'
 ---
 
 # Forecasting lives lost to climate change: a precautionary empirical framework for climate-related mortality

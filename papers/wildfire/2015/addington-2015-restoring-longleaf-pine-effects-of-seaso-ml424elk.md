@@ -13,7 +13,7 @@ doi: 10.5849/forsci.13-618
 tags:
 - fire regimes
 - forests
-- longleaf pine
+- pine
 - prescribed fire
 - refwright:read:unread
 zotero_key: ML424ELK
@@ -21,7 +21,7 @@ item_type: journalArticle
 url: https://academic.oup.com/forestscience/article/61/1/135-143/4583832
 source_url: null
 fulltext_status: metadata-only
-synced: '2026-11-16'
+synced: '2026-11-30'
 ---
 
 # Restoring longleaf pine: effects of seasonal prescribed fire and overstory density on vegetation structure of a young longleaf pine plantation

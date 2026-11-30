@@ -10,16 +10,16 @@ journal: null
 doi: null
 tags:
 - CRP
+- WUI
 - conservation
 - ecology
 - refwright:read:unread
-- urbanization
 zotero_key: FPKKF8ZZ
 item_type: report
 url: https://ideas.repec.org//p/rff/dpaper/dp-26-02.html
 source_url: null
 fulltext_status: metadata-only
-synced: '2026-11-23'
+synced: '2026-11-30'
 ---
 
 # The impact of the conservation reserve program on nearby property values

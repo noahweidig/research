@@ -12,7 +12,7 @@ year: '2024'
 journal: Ecological Economics
 doi: 10.1016/j.ecolecon.2023.108041
 tags:
-- finance
+- economics
 - natural hazards
 - refwright:read:unread
 - wildfire
@@ -21,7 +21,7 @@ item_type: journalArticle
 url: https://www.sciencedirect.com/science/article/pii/S092180092300304X
 source_url: null
 fulltext_status: metadata-only
-synced: '2026-11-23'
+synced: '2026-11-30'
 ---
 
 # Rethinking cost-share programs in consideration of economic equity: a case study of wildfire risk mitigation assistance for private landowners

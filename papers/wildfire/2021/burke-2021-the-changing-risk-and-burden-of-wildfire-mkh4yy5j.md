@@ -16,7 +16,6 @@ tags:
 - code:available
 - fuels
 - prescribed fire
-- public health
 - refwright:read:unread
 - united states
 - wildfire
@@ -25,7 +24,7 @@ item_type: journalArticle
 url: https://www.pnas.org/doi/full/10.1073/pnas.2011048118
 source_url: 'unpaywall: https://www.ncbi.nlm.nih.gov/pmc/articles/7812759'
 fulltext_status: fulltext
-synced: '2026-11-23'
+synced: '2026-11-30'
 ---
 
 # The changing risk and burden of wildfire in the United States

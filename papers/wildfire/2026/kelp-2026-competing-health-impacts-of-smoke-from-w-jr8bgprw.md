@@ -16,7 +16,6 @@ tags:
 - agriculture
 - air quality
 - prescribed fire
-- public health
 - refwright:read:unread
 - smoke
 - united states
@@ -26,7 +25,7 @@ item_type: journalArticle
 url: https://openalex.org/W7172040203
 source_url: 'unpaywall: https://eartharxiv.org/repository/object/14116/download/24836/'
 fulltext_status: fulltext
-synced: '2026-11-23'
+synced: '2026-11-30'
 ---
 
 # Competing health impacts of smoke from wildfires, agricultural burning, and prescribed fires in california

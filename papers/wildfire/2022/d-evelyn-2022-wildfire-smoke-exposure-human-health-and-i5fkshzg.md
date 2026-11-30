@@ -36,7 +36,6 @@ tags:
 - air quality
 - fire risk
 - prescribed fire
-- public health
 - refwright:read:unread
 - wildfire
 zotero_key: I5FKSHZG
@@ -44,7 +43,7 @@ item_type: journalArticle
 url: https://doi.org/10.1007/s40572-022-00355-7
 source_url: 'unpaywall: https://link.springer.com/content/pdf/10.1007/s40572-022-00355-7.pdf'
 fulltext_status: fulltext
-synced: '2026-11-23'
+synced: '2026-11-30'
 ---
 
 # Wildfire, smoke exposure, human health, and environmental justice need to be integrated into forest restoration and management

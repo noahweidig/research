@@ -14,7 +14,6 @@ tags:
 - climate
 - fire risk
 - prescribed fire
-- public health
 - refwright:read:unread
 - resilience
 - united states
@@ -24,7 +23,7 @@ item_type: journalArticle
 url: https://openalex.org/W7223207884
 source_url: null
 fulltext_status: metadata-only
-synced: '2026-11-23'
+synced: '2026-11-30'
 ---
 
 # In the wake of california wildfires: promoting psychological resilience for individuals and communities

@@ -13,18 +13,18 @@ year: '2013'
 journal: Global Environmental Change
 doi: 10.1016/j.gloenvcha.2013.03.006
 tags:
+- WUI
 - agriculture
 - forests
 - land cover
 - refwright:read:unread
 - remote sensing
-- urbanization
 zotero_key: LNXN9GVY
 item_type: journalArticle
 url: https://www.sciencedirect.com/science/article/pii/S0959378013000538
 source_url: null
 fulltext_status: metadata-only
-synced: '2026-11-23'
+synced: '2026-11-30'
 ---
 
 # Land-cover change in the conterminous united states from 1973 to 2000

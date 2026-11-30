@@ -11,7 +11,7 @@ year: '2014'
 journal: Forest Science
 doi: 10.5849/forsci.12-074
 tags:
-- longleaf pine
+- pine
 - plant physiology
 - refwright:read:unread
 - trees
@@ -21,7 +21,7 @@ item_type: journalArticle
 url: http://dx.doi.org/10.5849/forsci.12-074
 source_url: null
 fulltext_status: metadata-only
-synced: '2026-11-23'
+synced: '2026-11-30'
 ---
 
 # Individual tree diameter, height, and volume functions for longleaf pine

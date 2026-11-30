@@ -13,7 +13,7 @@ journal: Ecology and Society
 doi: 10.5751/es-10280-230323
 tags:
 - climate
-- finance
+- economics
 - refwright:read:unread
 - resilience
 - statistics
@@ -23,7 +23,7 @@ item_type: journalArticle
 url: https://escholarship.org/uc/item/34b3h4h0
 source_url: 'unpaywall: https://www.ecologyandsociety.org/vol23/iss3/art23/ES-2018-10280.pdf'
 fulltext_status: fulltext
-synced: '2026-11-23'
+synced: '2026-11-30'
 ---
 
 # Frontiers in socio-environmental research: components, connections, scale, and context

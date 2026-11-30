@@ -14,7 +14,6 @@ tags:
 - fuels
 - refwright:read:unread
 - united states
-- urbanization
 - weather
 - wildfire
 zotero_key: HE3GRJ8F
@@ -22,7 +21,7 @@ item_type: journalArticle
 url: https://onlinelibrary.wiley.com/doi/abs/10.1029/2026EF008372
 source_url: 'unpaywall: https://arxiv.org/pdf/2512.19514'
 fulltext_status: fulltext
-synced: '2026-11-23'
+synced: '2026-11-30'
 ---
 
 # Residential structure survivability to large wildfires in the United States

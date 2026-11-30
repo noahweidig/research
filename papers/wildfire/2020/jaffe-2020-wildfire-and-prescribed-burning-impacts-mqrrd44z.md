@@ -14,7 +14,6 @@ doi: 10.1080/10962247.2020.1749731
 tags:
 - air quality
 - prescribed fire
-- public health
 - refwright:read:unread
 - smoke
 - united states
@@ -24,7 +23,7 @@ item_type: journalArticle
 url: https://doi.org/10.1080/10962247.2020.1749731
 source_url: null
 fulltext_status: metadata-only
-synced: '2026-11-23'
+synced: '2026-11-30'
 ---
 
 # Wildfire and prescribed burning impacts on air quality in the United States

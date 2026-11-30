@@ -11,7 +11,6 @@ tags:
 - air quality
 - fia
 - fuels
-- public health
 - refwright:read:unread
 - remote sensing
 - united states
@@ -20,7 +19,7 @@ item_type: report
 url: https://www.fs.usda.gov/research/treesearch/19036
 source_url: null
 fulltext_status: metadata-only
-synced: '2026-11-23'
+synced: '2026-11-30'
 ---
 
 # Ozone bioindicators and forest health: a guide to the evaluation, analysis, and interpretation of the ozone injury data in the forest inventory and analysis program

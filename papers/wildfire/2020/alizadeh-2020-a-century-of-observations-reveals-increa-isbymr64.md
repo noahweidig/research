@@ -13,7 +13,6 @@ doi: 10.1126/sciadv.aaz4571
 tags:
 - climate
 - drought
-- extremes
 - refwright:read:unread
 - statistics
 - united states
@@ -24,7 +23,7 @@ item_type: journalArticle
 url: https://www.science.org/doi/10.1126/sciadv.aaz4571
 source_url: 'unpaywall: https://www.ncbi.nlm.nih.gov/pmc/articles/7531886'
 fulltext_status: fulltext
-synced: '2026-11-16'
+synced: '2026-11-30'
 ---
 
 # A century of observations reveals increasing likelihood of continental-scale compound dry-hot extremes

@@ -17,7 +17,7 @@ journal: International Journal of Wildland Fire
 doi: 10.1071/WF13065
 tags:
 - climate
-- extremes
+- drought
 - fire regimes
 - refwright:read:unread
 - wildfire
@@ -26,7 +26,7 @@ item_type: journalArticle
 url: https://www.publish.csiro.au/wf/WF13065
 source_url: null
 fulltext_status: metadata-only
-synced: '2026-11-23'
+synced: '2026-11-30'
 ---
 
 # Defining extreme wildland fires using geospatial and ancillary metrics

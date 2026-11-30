@@ -15,7 +15,6 @@ tags:
 - air quality
 - fire risk
 - prescribed fire
-- public health
 - refwright:read:unread
 - smoke
 - united states
@@ -25,7 +24,7 @@ item_type: journalArticle
 url: https://openalex.org/W7196925579
 source_url: 'unpaywall: https://www.frontiersin.org/journals/environmental-health/articles/10.3389/fenvh.2026.1838836/pdf'
 fulltext_status: fulltext
-synced: '2026-11-23'
+synced: '2026-11-30'
 ---
 
 # Wildfire contributions to prenatal PM2.5 exposure in the contiguous united states, 2003–2019

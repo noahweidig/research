@@ -12,14 +12,13 @@ tags:
 - WUI
 - refwright:read:unread
 - united states
-- urbanization
 - wildfire
 zotero_key: H48C9DIU
 item_type: journalArticle
 url: https://doi.org/10.1093/jof/105.4.201
 source_url: null
 fulltext_status: metadata-only
-synced: '2026-11-23'
+synced: '2026-11-30'
 ---
 
 # Defining the wildland–urban interface

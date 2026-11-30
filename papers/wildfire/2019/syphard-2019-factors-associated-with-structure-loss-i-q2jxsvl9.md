@@ -11,14 +11,13 @@ tags:
 - fire risk
 - refwright:read:unread
 - suppression
-- urbanization
 - wildfire
 zotero_key: Q2JXSVL9
 item_type: journalArticle
 url: https://www.mdpi.com/2571-6255/2/3/49
 source_url: null
 fulltext_status: metadata-only
-synced: '2026-11-23'
+synced: '2026-11-30'
 ---
 
 # Factors associated with structure loss in the 2013–2018 california wildfires

@@ -13,14 +13,13 @@ tags:
 - natural hazards
 - refwright:read:unread
 - united states
-- urbanization
 - wildfire
 zotero_key: PT5M897B
 item_type: journalArticle
 url: https://ascelibrary.org/doi/10.1061/%28ASCE%29NH.1527-6996.0000540
 source_url: null
 fulltext_status: metadata-only
-synced: '2026-11-23'
+synced: '2026-11-30'
 ---
 
 # Households living in manufactured housing face outsized exposure to heat and wildfire hazards: evidence from california

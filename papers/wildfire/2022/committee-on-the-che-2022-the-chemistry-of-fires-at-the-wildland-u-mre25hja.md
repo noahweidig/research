@@ -15,14 +15,13 @@ tags:
 - smoke
 - suppression
 - united states
-- urbanization
 - wildfire
 zotero_key: MRE25HJA
 item_type: book
 url: https://www.nap.edu/catalog/26460
 source_url: null
 fulltext_status: metadata-only
-synced: '2026-11-16'
+synced: '2026-11-30'
 ---
 
 # The chemistry of fires at the wildland-urban interface

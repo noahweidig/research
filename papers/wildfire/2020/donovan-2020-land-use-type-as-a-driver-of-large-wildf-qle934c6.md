@@ -9,7 +9,7 @@ year: '2020'
 journal: Remote Sensing
 doi: 10.3390/rs12111869
 tags:
-- extremes
+- drought
 - fire risk
 - rangelands
 - refwright:read:unread
@@ -19,7 +19,7 @@ item_type: journalArticle
 url: https://www.mdpi.com/2072-4292/12/11/1869
 source_url: null
 fulltext_status: metadata-only
-synced: '2026-11-23'
+synced: '2026-11-30'
 ---
 
 # Land-use type as a driver of large wildfire occurrence in the U.S. great plains
