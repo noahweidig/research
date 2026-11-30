@@ -6,10 +6,10 @@ year: '2026'
 journal: Scholars Crossing (Liberty University)
 doi: null
 tags:
+- air quality
 - fire behavior
 - fire risk
 - policy
-- public health
 - refwright:read:unread
 - united states
 - wildfire
@@ -18,7 +18,7 @@ item_type: journalArticle
 url: https://openalex.org/W7213567085
 source_url: null
 fulltext_status: metadata-only
-synced: '2026-11-23'
+synced: '2026-11-30'
 ---
 
 # A quantitative content analysis of major united states-based religious organizations' framing of mask-wearing on X (formerly twitter) during COVID-19

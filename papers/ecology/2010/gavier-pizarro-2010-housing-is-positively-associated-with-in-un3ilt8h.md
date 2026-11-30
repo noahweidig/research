@@ -14,13 +14,12 @@ tags:
 - ecology
 - plant species
 - refwright:read:unread
-- urbanization
 zotero_key: UN3ILT8H
 item_type: journalArticle
 url: https://onlinelibrary.wiley.com/doi/abs/10.1890/09-2168.1
 source_url: null
 fulltext_status: metadata-only
-synced: '2026-11-23'
+synced: '2026-11-30'
 ---
 
 # Housing is positively associated with invasive exotic plant species richness in new england, USA

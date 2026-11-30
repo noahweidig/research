@@ -7,9 +7,9 @@ year: '2025'
 journal: Australian Journal of Public Administration
 doi: 10.1111/1467-8500.70025
 tags:
+- air quality
 - fire risk
 - policy
-- public health
 - refwright:read:unread
 - statistics
 - united states
@@ -19,7 +19,7 @@ item_type: journalArticle
 url: https://onlinelibrary.wiley.com/doi/10.1111/1467-8500.70025
 source_url: null
 fulltext_status: metadata-only
-synced: '2026-11-23'
+synced: '2026-11-30'
 ---
 
 # Crisis micro-learning: a framework for understanding the micro-flow of policy learning and Australia's COVID-19 response

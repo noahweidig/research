@@ -6,10 +6,10 @@ year: '2024'
 journal: Disasters
 doi: 10.1111/disa.12594
 tags:
+- air quality
 - fire risk
 - natural hazards
 - policy
-- public health
 - refwright:read:unread
 - united states
 - wildfire
@@ -18,7 +18,7 @@ item_type: journalArticle
 url: https://onlinelibrary.wiley.com/doi/10.1111/disa.12594
 source_url: null
 fulltext_status: metadata-only
-synced: '2026-11-23'
+synced: '2026-11-30'
 ---
 
 # Evidence of policy learning in emergency declarations as communication tools in Australia

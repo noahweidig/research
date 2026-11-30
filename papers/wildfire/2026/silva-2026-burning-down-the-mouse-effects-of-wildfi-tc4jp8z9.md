@@ -13,7 +13,7 @@ journal: bioRxiv (Cold Spring Harbor Laboratory)
 doi: 10.64898/2026.09.02.748549
 tags:
 - conservation
-- finance
+- economics
 - habitats
 - prescribed fire
 - rangelands
@@ -25,7 +25,7 @@ item_type: journalArticle
 url: https://openalex.org/W7208823988
 source_url: 'unpaywall: https://www.biorxiv.org/content/biorxiv/early/2026/09/03/2026.09.02.748549.full.pdf'
 fulltext_status: fulltext
-synced: '2026-11-23'
+synced: '2026-11-30'
 ---
 
 # Burning down the mouse: effects of wildfire and post-fire reseeding on sin nombre virus prevalence in its reservoir host

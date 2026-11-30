@@ -10,7 +10,7 @@ doi: 10.3390/f11020217
 tags:
 - agriculture
 - climate
-- finance
+- economics
 - refwright:read:unread
 - suppression
 - wildfire
@@ -19,7 +19,7 @@ item_type: journalArticle
 url: https://www.mdpi.com/1999-4907/11/2/217
 source_url: null
 fulltext_status: metadata-only
-synced: '2026-11-23'
+synced: '2026-11-30'
 ---
 
 # Fire suppression resource scarcity: current metrics and future performance indicators

@@ -29,7 +29,6 @@ doi: 10.1126/sciadv.aeb3361
 tags:
 - climate
 - drought
-- extremes
 - refwright:read:unread
 - united states
 - wildfire
@@ -38,7 +37,7 @@ item_type: journalArticle
 url: https://openalex.org/W4414139433
 source_url: 'unpaywall: https://www.researchsquare.com/article/rs-7576317/latest.pdf'
 fulltext_status: fulltext
-synced: '2026-11-23'
+synced: '2026-11-30'
 ---
 
 # Snow-eater heat waves of the western United States

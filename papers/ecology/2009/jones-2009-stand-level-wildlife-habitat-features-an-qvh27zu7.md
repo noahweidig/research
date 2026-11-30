@@ -10,6 +10,7 @@ doi: 10.1093/jof/107.8.398
 tags:
 - biodiversity
 - forests
+- fulltext:pdf-missing
 - habitats
 - refwright:read:unread
 - wildlife
@@ -18,7 +19,7 @@ item_type: journalArticle
 url: https://doi.org/10.1093/jof/107.8.398
 source_url: null
 fulltext_status: metadata-only
-synced: '2026-11-23'
+synced: '2026-11-30'
 ---
 
 # Stand-level wildlife habitat features and biodiversity in southern pine forests: a review

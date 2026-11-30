@@ -6,7 +6,7 @@ year: '2020'
 journal: Master of Science in Integrative Biology Theses
 doi: null
 tags:
-- longleaf pine
+- pine
 - plant physiology
 - refwright:read:unread
 - suppression
@@ -17,7 +17,7 @@ item_type: journalArticle
 url: https://digitalcommons.kennesaw.edu/integrbiol_etd/53
 source_url: null
 fulltext_status: metadata-only
-synced: '2026-11-23'
+synced: '2026-11-30'
 ---
 
 # The historic fire return interval and the ecological effects of fire suppression on montane longleaf pine dominated ecosystems in northwestern Georgia

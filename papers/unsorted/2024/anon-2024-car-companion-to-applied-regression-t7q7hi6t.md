@@ -5,7 +5,7 @@ year: '2024'
 journal: null
 doi: null
 tags:
-- finance
+- economics
 - refwright:read:unread
 - software
 - statistics
@@ -14,7 +14,7 @@ item_type: computerProgram
 url: https://cran.r-project.org/web/packages/car/index.html
 source_url: null
 fulltext_status: metadata-only
-synced: '2026-11-23'
+synced: '2026-11-30'
 ---
 
 # car: companion to applied regression

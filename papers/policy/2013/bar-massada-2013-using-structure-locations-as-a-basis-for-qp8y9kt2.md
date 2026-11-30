@@ -14,13 +14,12 @@ tags:
 - human dimensions
 - refwright:read:unread
 - remote sensing
-- urbanization
 zotero_key: QP8Y9KT2
 item_type: journalArticle
 url: https://www.fs.usda.gov/research/treesearch/43857
 source_url: null
 fulltext_status: metadata-only
-synced: '2026-11-23'
+synced: '2026-11-30'
 ---
 
 # Using structure locations as a basis for mapping the wildland urban interface

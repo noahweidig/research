@@ -11,14 +11,13 @@ tags:
 - WUI
 - refwright:read:unread
 - suppression
-- urbanization
 - wildfire
 zotero_key: YTFIE5QV
 item_type: bookSection
 url: https://doi.org/10.1007/978-3-319-51727-8_130-1
 source_url: null
 fulltext_status: metadata-only
-synced: '2026-11-16'
+synced: '2026-11-30'
 ---
 
 # Wildland-urban interface

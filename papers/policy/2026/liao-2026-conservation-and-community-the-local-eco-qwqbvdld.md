@@ -12,16 +12,16 @@ journal: null
 doi: null
 tags:
 - CRP
+- WUI
 - agriculture
 - conservation
 - refwright:read:unread
-- urbanization
 zotero_key: QWQBVDLD
 item_type: report
 url: https://EconPapers.repec.org/RePEc:rff:report:rp-26-02
 source_url: null
 fulltext_status: metadata-only
-synced: '2026-11-23'
+synced: '2026-11-30'
 ---
 
 # Conservation and community: the local economic impacts of the conservation reserve program

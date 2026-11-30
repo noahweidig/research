@@ -12,7 +12,7 @@
    "CRP",
    "agriculture",
    "drought",
-   "finance",
+   "economics",
    "refwright:read:reading",
    "united states"
   ],
@@ -21,7 +21,7 @@
   "url": "https://ageconsearch.umn.edu/record/278805",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "climate/1996/dismukes-1996-u-s-hay-production-944snqcc.md"
  },
  {
@@ -109,7 +109,6 @@
   "tags": [
    "climate",
    "drought",
-   "extremes",
    "refwright:read:unread",
    "statistics"
   ],
@@ -118,7 +117,7 @@
   "url": "https://journals.ametsoc.org/view/journals/clim/29/18/jcli-d-15-0697.1.xml",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "climate/2016/livneh-2016-the-physics-of-drought-in-the-u-s-centra-f95m688a.md"
  },
  {
@@ -163,9 +162,9 @@
   "journal": "Forest Ecology and Management",
   "doi": "10.1016/j.foreco.2020.118133",
   "tags": [
+   "air quality",
    "climate",
    "mortality",
-   "public health",
    "refwright:read:unread",
    "united states"
   ],
@@ -174,7 +173,7 @@
   "url": "https://www.sciencedirect.com/science/article/pii/S0378112720304382",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "climate/2020/lalande-2020-subalpine-fir-mortality-in-colorado-is-a-254rd9sb.md"
  },
  {
@@ -188,15 +187,15 @@
   "journal": "Scientific Reports",
   "doi": "10.1038/s41598-020-72624-0",
   "tags": [
-   "Natural hazards",
-   "climate change"
+   "climate",
+   "natural hazards"
   ],
   "zotero_key": "9LCC27N6",
   "item_type": "journalArticle",
   "url": "https://www.nature.com/articles/s41598-020-72624-0",
   "source_url": "unpaywall: https://www.nature.com/articles/s41598-020-72624-0.pdf",
   "fulltext_status": "fulltext",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "climate/2020/tavakol-2020-temporal-and-spatial-variations-in-the-f-9lcc27n6.md"
  },
  {
@@ -325,6 +324,26 @@
   "path": "climate/2024/liu-2024-a-31-year-1990-2020-global-gridded-popul-qfmeaur8.md"
  },
  {
+  "title": "xgboost: extreme gradient boosting",
+  "authors": [],
+  "year": "2025",
+  "journal": null,
+  "doi": null,
+  "tags": [
+   "drought",
+   "refwright:read:unread",
+   "software",
+   "statistics"
+  ],
+  "zotero_key": "RA8ZZDCC",
+  "item_type": "computerProgram",
+  "url": "https://cran.r-project.org/web/packages/xgboost/index.html",
+  "source_url": null,
+  "fulltext_status": "metadata-only",
+  "synced": "2026-11-30",
+  "path": "climate/2025/anon-2025-xgboost-extreme-gradient-boosting-ra8zzdcc.md"
+ },
+ {
   "title": "Linking individual animal behavior to species range shifts under climate change",
   "authors": [
    "Wrensford, Kwasi C.",
@@ -426,6 +445,7 @@
   "tags": [
    "CRP",
    "agriculture",
+   "fulltext:pdf-missing",
    "policy",
    "refwright:read:unread",
    "soils"
@@ -435,7 +455,7 @@
   "url": "https://www.tandfonline.com/doi/full/10.1080/00224561.1990.12456499",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "ecology/1990/young-1990-costs-and-benefits-of-the-conservation-r-5pvh7kqw.md"
  },
  {
@@ -471,7 +491,7 @@
   "doi": "10.1080/02827589209382705",
   "tags": [
    "forests",
-   "longleaf pine",
+   "pine",
    "refwright:read:unread",
    "united states"
   ],
@@ -480,7 +500,7 @@
   "url": "https://www.tandfonline.com/doi/abs/10.1080/02827589209382705",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "ecology/1992/niemel-1992-the-effect-of-stand-density-on-the-susce-i2gmnmpi.md"
  },
  {
@@ -530,6 +550,7 @@
   "tags": [
    "CRP",
    "agriculture",
+   "fulltext:pdf-missing",
    "refwright:read:unread"
   ],
   "zotero_key": "R74FZYA7",
@@ -537,7 +558,7 @@
   "url": "https://www.tandfonline.com/doi/full/10.1080/00224561.1999.12457260",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "ecology/1999/karlen-1999-conservation-reserve-program-effects-on-r74fzya7.md"
  },
  {
@@ -563,6 +584,32 @@
   "fulltext_status": "metadata-only",
   "synced": "2026-11-23",
   "path": "ecology/1999/riley-1999-index-that-quantifies-topographic-hetero-4apj62kt.md"
+ },
+ {
+  "title": "Vegetation composition and structure of southern coastal plain pine forests: an ecological comparison",
+  "authors": [
+   "Hedman, C. W.",
+   "Grace, S. L.",
+   "King, S. E."
+  ],
+  "year": "2000",
+  "journal": "Forest Ecology and Management",
+  "doi": "10.1016/S0378-1127(99)00259-5",
+  "tags": [
+   "biodiversity",
+   "classification",
+   "land-use history",
+   "ordination",
+   "pine",
+   "refwright:read:unread"
+  ],
+  "zotero_key": "GJVP5VE8",
+  "item_type": "journalArticle",
+  "url": "https://www.sciencedirect.com/science/article/pii/S0378112799002595",
+  "source_url": null,
+  "fulltext_status": "metadata-only",
+  "synced": "2026-11-30",
+  "path": "ecology/2000/hedman-2000-vegetation-composition-and-structure-of-gjvp5ve8.md"
  },
  {
   "title": "Landscape division, splitting index, and effective mesh size: new measures of landscape fragmentation",
@@ -671,15 +718,14 @@
    "ecology",
    "land cover",
    "refwright:read:unread",
-   "united states",
-   "urbanization"
+   "united states"
   ],
   "zotero_key": "BH76KRVR",
   "item_type": "journalArticle",
   "url": "https://www.jstor.org/stable/26267722",
   "source_url": "unpaywall: https://www.ecologyandsociety.org/vol10/iss1/art32/ES-2005-1390.pdf",
   "fulltext_status": "fulltext",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "ecology/2005/theobald-2005-landscape-patterns-of-exurban-growth-in-bh76krvr.md"
  },
  {
@@ -797,6 +843,7 @@
   "tags": [
    "biodiversity",
    "forests",
+   "fulltext:pdf-missing",
    "habitats",
    "refwright:read:unread",
    "wildlife"
@@ -806,7 +853,7 @@
   "url": "https://doi.org/10.1093/jof/107.8.398",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "ecology/2009/jones-2009-stand-level-wildlife-habitat-features-an-qvh27zu7.md"
  },
  {
@@ -875,15 +922,14 @@
    "WUI",
    "ecology",
    "plant species",
-   "refwright:read:unread",
-   "urbanization"
+   "refwright:read:unread"
   ],
   "zotero_key": "UN3ILT8H",
   "item_type": "journalArticle",
   "url": "https://onlinelibrary.wiley.com/doi/abs/10.1890/09-2168.1",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "ecology/2010/gavier-pizarro-2010-housing-is-positively-associated-with-in-un3ilt8h.md"
  },
  {
@@ -1026,19 +1072,19 @@
   "journal": "Global Environmental Change",
   "doi": "10.1016/j.gloenvcha.2013.03.006",
   "tags": [
+   "WUI",
    "agriculture",
    "forests",
    "land cover",
    "refwright:read:unread",
-   "remote sensing",
-   "urbanization"
+   "remote sensing"
   ],
   "zotero_key": "LNXN9GVY",
   "item_type": "journalArticle",
   "url": "https://www.sciencedirect.com/science/article/pii/S0959378013000538",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "ecology/2013/sleeter-2013-land-cover-change-in-the-conterminous-un-lnxn9gvy.md"
  },
  {
@@ -1573,6 +1619,33 @@
   "path": "ecology/2018/swanston-2018-vulnerability-of-forests-of-the-midwest-2lpkx7em.md"
  },
  {
+  "title": "Recalling open old growth forests in the southeastern mixed forest province of the United States",
+  "authors": [
+   "Hanberry, Brice B.",
+   "Brzuszek, Robert F.",
+   "Foster II, H. Thomas",
+   "Schauwecker, Timothy J."
+  ],
+  "year": "2019",
+  "journal": "\u00c9coscience",
+  "doi": "10.1080/11956860.2018.1499282",
+  "tags": [
+   "feu",
+   "general land office",
+   "oak",
+   "pine",
+   "refwright:read:unread",
+   "regime shift"
+  ],
+  "zotero_key": "NXQGVIMC",
+  "item_type": "journalArticle",
+  "url": "https://doi.org/10.1080/11956860.2018.1499282",
+  "source_url": null,
+  "fulltext_status": "metadata-only",
+  "synced": "2026-11-30",
+  "path": "ecology/2019/hanberry-2019-recalling-open-old-growth-forests-in-the-nxqgvimc.md"
+ },
+ {
   "title": "Utilizing the density of inventory samples to define a hybrid lattice for species distribution models: DISTRIB-II for 135 eastern U.S. trees",
   "authors": [
    "Peters, Matthew P.",
@@ -1784,17 +1857,17 @@
   "journal": "Global Ecology and Conservation",
   "doi": "10.1016/j.gecco.2022.e02243",
   "tags": [
+   "WUI",
    "biodiversity",
    "plant species",
-   "refwright:read:unread",
-   "urbanization"
+   "refwright:read:unread"
   ],
   "zotero_key": "6AEMKMXV",
   "item_type": "journalArticle",
   "url": "https://www.sciencedirect.com/science/article/pii/S2351989422002451",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "ecology/2022/ruas-2022-urbanization-driving-changes-in-plant-sp-6aemkmxv.md"
  },
  {
@@ -1989,10 +2062,10 @@
   "journal": "Nature Communications",
   "doi": "10.1038/s41467-024-53460-6",
   "tags": [
+   "air quality",
    "data:available",
    "ecology",
    "forests",
-   "public health",
    "refwright:read:unread"
   ],
   "zotero_key": "HACWFUYH",
@@ -2000,7 +2073,7 @@
   "url": "https://www.nature.com/articles/s41467-024-53460-6",
   "source_url": "unpaywall: https://www.nature.com/articles/s41467-024-53460-6.pdf",
   "fulltext_status": "fulltext",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "ecology/2024/bowring-2024-road-fragment-edges-enhance-wildfire-inc-hacwfuyh.md"
  },
  {
@@ -2031,7 +2104,7 @@
   "journal": "Science",
   "doi": "10.1126/science.adg1464",
   "tags": [
-   "finance",
+   "economics",
    "mortality",
    "plant species",
    "refwright:read:unread",
@@ -2042,7 +2115,7 @@
   "url": "https://www.science.org/doi/10.1126/science.adg1464",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "ecology/2024/kamaru-2024-disruption-of-an-ant-plant-mutualism-sha-sbyz8r38.md"
  },
  {
@@ -2081,6 +2154,7 @@
    "CRP",
    "conservation",
    "forests",
+   "fulltext:pdf-missing",
    "policy",
    "refwright:read:unread"
   ],
@@ -2089,7 +2163,7 @@
   "url": "https://www.fsa.usda.gov/news-events/news/01-26-2024/usda-encourages-producers-participating-conservation-reserve-program",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "ecology/2024/usda-fsa-2024-usda-encourages-producers-participating-yluafsi9.md"
  },
  {
@@ -2162,10 +2236,8 @@
   "journal": "Nature Communications",
   "doi": "10.1038/s41467-026-78904-z",
   "tags": [
-   "Natural hazards",
    "WUI",
    "climate",
-   "climate change",
    "code:available",
    "ecology",
    "human dimensions",
@@ -2177,7 +2249,7 @@
   "url": "https://www.nature.com/articles/s41467-026-78904-z",
   "source_url": "unpaywall: https://www.nature.com/articles/s41467-026-78904-z.pdf",
   "fulltext_status": "fulltext",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "ecology/2026/iglesias-2026-fire-risk-to-u-s-structures-nearly-tripl-xivxx5dy.md"
  },
  {
@@ -2253,17 +2325,17 @@
   "doi": null,
   "tags": [
    "CRP",
+   "WUI",
    "conservation",
    "ecology",
-   "refwright:read:unread",
-   "urbanization"
+   "refwright:read:unread"
   ],
   "zotero_key": "FPKKF8ZZ",
   "item_type": "report",
   "url": "https://ideas.repec.org//p/rff/dpaper/dp-26-02.html",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "ecology/2026/wibbenmeyer-2026-the-impact-of-the-conservation-reserve-p-fpkkf8zz.md"
  },
  {
@@ -2333,6 +2405,7 @@
   "doi": null,
   "tags": [
    "CRP",
+   "fulltext:pdf-missing",
    "policy",
    "refwright:read:unread",
    "united states"
@@ -2342,7 +2415,7 @@
   "url": "https://www.congress.gov/bill/99th-congress/house-bill/2100",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-16",
+  "synced": "2026-11-30",
   "path": "policy/1985/anon-1985-h-r-2100-99th-congress-1985-1986-food-se-fs6vq3bh.md"
  },
  {
@@ -2513,15 +2586,14 @@
   "tags": [
    "WUI",
    "refwright:read:unread",
-   "united states",
-   "urbanization"
+   "united states"
   ],
   "zotero_key": "YNURAZ3W",
   "item_type": "journalArticle",
   "url": "https://www.publish.csiro.au/wf/WF05077",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "policy/2007/hammer-2007-wildland-urban-interface-housing-growth-ynuraz3w.md"
  },
  {
@@ -2586,15 +2658,14 @@
    "WUI",
    "refwright:read:unread",
    "topography",
-   "united states",
-   "urbanization"
+   "united states"
   ],
   "zotero_key": "9RC2FSTJ",
   "item_type": "journalArticle",
   "url": "https://doi.org/10.1162/qjec.2010.125.3.1253",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "policy/2010/saiz-2010-the-geographic-determinants-of-housing-s-9rc2fstj.md"
  },
  {
@@ -2613,15 +2684,14 @@
    "WUI",
    "human dimensions",
    "refwright:read:unread",
-   "remote sensing",
-   "urbanization"
+   "remote sensing"
   ],
   "zotero_key": "QP8Y9KT2",
   "item_type": "journalArticle",
   "url": "https://www.fs.usda.gov/research/treesearch/43857",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "policy/2013/bar-massada-2013-using-structure-locations-as-a-basis-for-qp8y9kt2.md"
  },
  {
@@ -2819,15 +2889,14 @@
    "policy",
    "refwright:read:unread",
    "remote sensing",
-   "united states",
-   "urbanization"
+   "united states"
   ],
   "zotero_key": "HWMH65TN",
   "item_type": "webpage",
   "url": "https://www.nist.gov/el/fire-research-division-73300/wildland-urban-interface-fire-73305/hazard-mitigation-methodology-9",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "policy/2023/nist-2023-wui-definitions-hwmh65tn.md"
  },
  {
@@ -2871,7 +2940,7 @@
   "journal": "IEEE Transactions on Information Forensics and Security",
   "doi": "10.1109/TIFS.2023.3268882",
   "tags": [
-   "finance",
+   "economics",
    "policy",
    "refwright:read:unread",
    "statistics"
@@ -2881,7 +2950,7 @@
   "url": "https://ieeexplore.ieee.org/abstract/document/10105919",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "policy/2023/wang-2023-a-manifold-consistency-interpolation-met-8jyvd94u.md"
  },
  {
@@ -2959,6 +3028,7 @@
   "tags": [
    "CRP",
    "conservation",
+   "fulltext:pdf-missing",
    "policy",
    "refwright:read:unread"
   ],
@@ -2967,7 +3037,7 @@
   "url": "https://www.ers.usda.gov/data-products/charts-of-note/110228",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "policy/2024/usda-fsa-2024-large-share-of-conservation-reserve-prog-p2nfjqaa.md"
  },
  {
@@ -3091,6 +3161,34 @@
   "fulltext_status": "metadata-only",
   "synced": "2026-11-23",
   "path": "policy/2026/ebrahimi-2026-toward-sustainable-land-use-exploratory-irxvtccf.md"
+ },
+ {
+  "title": "Conservation and community: the local economic impacts of the conservation reserve program",
+  "authors": [
+   "Liao, Yanjun (Penny)",
+   "Wibbenmeyer, Matthew",
+   "Drunkenmiller, Hannah",
+   "Iovanna, Richard",
+   "Thompson, Alexandra",
+   "Holmes, Brandon"
+  ],
+  "year": "2026",
+  "journal": null,
+  "doi": null,
+  "tags": [
+   "CRP",
+   "WUI",
+   "agriculture",
+   "conservation",
+   "refwright:read:unread"
+  ],
+  "zotero_key": "QWQBVDLD",
+  "item_type": "report",
+  "url": "https://EconPapers.repec.org/RePEc:rff:report:rp-26-02",
+  "source_url": null,
+  "fulltext_status": "metadata-only",
+  "synced": "2026-11-30",
+  "path": "policy/2026/liao-2026-conservation-and-community-the-local-eco-qwqbvdld.md"
  },
  {
   "title": "Capacity\u2010Learning Paradox: How Hong Kong and Singapore's Crisis Responses Shape and Are Shaped by Policy Capacities",
@@ -4289,6 +4387,7 @@
   "doi": null,
   "tags": [
    "CRP",
+   "fulltext:pdf-missing",
    "refwright:read:unread"
   ],
   "zotero_key": "7Q67RJUA",
@@ -4296,7 +4395,7 @@
   "url": "https://pubs.usgs.gov/publication/5222719",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "unsorted/1994/reynolds-1994-conservation-reserve-program-benefit-for-7q67rjua.md"
  },
  {
@@ -4872,7 +4971,7 @@
   "journal": "Forest Science",
   "doi": "10.5849/forsci.12-074",
   "tags": [
-   "longleaf pine",
+   "pine",
    "plant physiology",
    "refwright:read:unread",
    "trees",
@@ -4883,7 +4982,7 @@
   "url": "http://dx.doi.org/10.5849/forsci.12-074",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "unsorted/2014/gonzalez-benecke-2014-individual-tree-diameter-height-and-volu-hb28jzep.md"
  },
  {
@@ -5262,7 +5361,7 @@
   "tags": [
    "code:available",
    "data:available",
-   "finance",
+   "economics",
    "refwright:read:unread",
    "statistics",
    "topography"
@@ -5272,7 +5371,7 @@
   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6480976/",
   "source_url": "unpaywall: https://wellcomeopenresearch.org/articles/4-63/v2/pdf",
   "fulltext_status": "fulltext",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "unsorted/2021/allen-2021-raincloud-plots-a-multi-platform-tool-fo-95xr4ec4.md"
  },
  {
@@ -5608,7 +5707,7 @@
   "journal": null,
   "doi": null,
   "tags": [
-   "finance",
+   "economics",
    "refwright:read:unread",
    "software",
    "statistics"
@@ -5618,7 +5717,7 @@
   "url": "https://cran.r-project.org/web/packages/car/index.html",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "unsorted/2024/anon-2024-car-companion-to-applied-regression-t7q7hi6t.md"
  },
  {
@@ -5647,7 +5746,7 @@
   "journal": null,
   "doi": null,
   "tags": [
-   "finance",
+   "economics",
    "refwright:read:unread",
    "software",
    "statistics"
@@ -5657,7 +5756,7 @@
   "url": "https://cran.r-project.org/web/packages/data.table/index.html",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "unsorted/2024/anon-2024-data-table-extension-of-data-frame-b2lbipkb.md"
  },
  {
@@ -5926,7 +6025,7 @@
   "journal": null,
   "doi": null,
   "tags": [
-   "finance",
+   "economics",
    "fulltext:pdf-missing",
    "refwright:read:unread",
    "statistics"
@@ -5936,7 +6035,7 @@
   "url": "https://cran.r-project.org/web/packages/forecast/index.html",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "unsorted/2025/anon-2025-forecast-forecasting-functions-for-time-dpbktgin.md"
  },
  {
@@ -5998,26 +6097,6 @@
   "path": "unsorted/2025/anon-2025-rpart-recursive-partitioning-and-regress-spmhyrjv.md"
  },
  {
-  "title": "xgboost: extreme gradient boosting",
-  "authors": [],
-  "year": "2025",
-  "journal": null,
-  "doi": null,
-  "tags": [
-   "extremes",
-   "refwright:read:unread",
-   "software",
-   "statistics"
-  ],
-  "zotero_key": "RA8ZZDCC",
-  "item_type": "computerProgram",
-  "url": "https://cran.r-project.org/web/packages/xgboost/index.html",
-  "source_url": null,
-  "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
-  "path": "unsorted/2025/anon-2025-xgboost-extreme-gradient-boosting-ra8zzdcc.md"
- },
- {
   "title": "arrow: integration to 'apache' 'arrow'",
   "authors": [],
   "year": "2026",
@@ -6055,34 +6134,6 @@
   "fulltext_status": "metadata-only",
   "synced": "2026-11-23",
   "path": "unsorted/2026/kronblad-2026-beyond-the-paper-who-is-the-researcher-w-9zv9hs32.md"
- },
- {
-  "title": "Conservation and community: the local economic impacts of the conservation reserve program",
-  "authors": [
-   "Liao, Yanjun (Penny)",
-   "Wibbenmeyer, Matthew",
-   "Drunkenmiller, Hannah",
-   "Iovanna, Richard",
-   "Thompson, Alexandra",
-   "Holmes, Brandon"
-  ],
-  "year": "2026",
-  "journal": null,
-  "doi": null,
-  "tags": [
-   "CRP",
-   "agriculture",
-   "conservation",
-   "refwright:read:unread",
-   "urbanization"
-  ],
-  "zotero_key": "QWQBVDLD",
-  "item_type": "report",
-  "url": "https://EconPapers.repec.org/RePEc:rff:report:rp-26-02",
-  "source_url": null,
-  "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
-  "path": "unsorted/2026/liao-2026-conservation-and-community-the-local-eco-qwqbvdld.md"
  },
  {
   "title": "Iranophobia in Trump\u2019s Social Media: Corpus-Assisted Critical Discourse Analysis",
@@ -6193,7 +6244,7 @@
   "journal": "Ecology",
   "doi": "10.2307/1930747",
   "tags": [
-   "longleaf pine",
+   "pine",
    "plant physiology",
    "refwright:read:unread",
    "united states",
@@ -6204,7 +6255,7 @@
   "url": "https://www.jstor.org/stable/1930747",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "wildfire/1939/heyward-1939-the-relation-of-fire-to-stand-compositio-647peb57.md"
  },
  {
@@ -6639,7 +6690,6 @@
    "WUI",
    "fire risk",
    "refwright:read:unread",
-   "urbanization",
    "wildfire"
   ],
   "zotero_key": "SFIIIJMN",
@@ -6647,7 +6697,7 @@
   "url": "https://research.fs.usda.gov/treesearch/5603",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "wildfire/1999/cohen-1999-reducing-the-wildland-fire-threat-to-hom-sfiiijmn.md"
  },
  {
@@ -7268,7 +7318,6 @@
    "WUI",
    "fire risk",
    "refwright:read:unread",
-   "urbanization",
    "wildfire"
   ],
   "zotero_key": "XQLPEMK5",
@@ -7276,7 +7325,7 @@
   "url": "https://doi.org/10.1093/jof/102.7.41",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "wildfire/2004/haight-2004-assessing-fire-risk-in-the-wildland-urba-xqlpemk5.md"
  },
  {
@@ -7294,7 +7343,6 @@
    "refwright:read:unread",
    "remote sensing",
    "united states",
-   "urbanization",
    "wildfire"
   ],
   "zotero_key": "PH3FRKUK",
@@ -7302,7 +7350,7 @@
   "url": "http://link.springer.com/10.1007/s00267-003-5197-2",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "wildfire/2004/omernik-2004-perspectives-on-the-nature-and-definitio-ph3frkuk.md"
  },
  {
@@ -7507,7 +7555,6 @@
    "WUI",
    "fragmentation",
    "refwright:read:unread",
-   "urbanization",
    "wildfire"
   ],
   "zotero_key": "G83ZCKGC",
@@ -7515,7 +7562,7 @@
   "url": "https://onlinelibrary.wiley.com/doi/abs/10.1890/04-1413",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "wildfire/2005/radeloff-2005-the-wildland-urban-interface-in-the-unit-g83zckgc.md"
  },
  {
@@ -7780,7 +7827,6 @@
    "fire risk",
    "refwright:read:unread",
    "suppression",
-   "urbanization",
    "wildfire"
   ],
   "zotero_key": "LDQQRLVC",
@@ -7788,7 +7834,7 @@
   "url": "https://openalex.org/W961024925",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "wildfire/2006/ryan-2006-perceptions-of-wildfire-threat-and-mitig-ldqqrlvc.md"
  },
  {
@@ -8024,7 +8070,6 @@
    "refwright:read:unread",
    "remote sensing",
    "united states",
-   "urbanization",
    "wildfire"
   ],
   "zotero_key": "5T4XA5HI",
@@ -8032,7 +8077,7 @@
   "url": "https://www.pnas.org/doi/full/10.1073/pnas.0704488104",
   "source_url": "unpaywall: https://www.ncbi.nlm.nih.gov/pmc/articles/1950891",
   "fulltext_status": "fulltext",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "wildfire/2007/spyratos-2007-development-at-the-wildland-urban-interf-5t4xa5hi.md"
  },
  {
@@ -8050,7 +8095,6 @@
    "WUI",
    "refwright:read:unread",
    "united states",
-   "urbanization",
    "wildfire"
   ],
   "zotero_key": "H48C9DIU",
@@ -8058,7 +8102,7 @@
   "url": "https://doi.org/10.1093/jof/105.4.201",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "wildfire/2007/stewart-2007-defining-the-wildland-urban-interface-h48c9diu.md"
  },
  {
@@ -8151,7 +8195,7 @@
   "tags": [
    "conservation",
    "invasive species",
-   "longleaf pine",
+   "pine",
    "plant physiology",
    "plant species",
    "refwright:read:unread",
@@ -8163,7 +8207,7 @@
   "url": "https://doi.org/10.1007/s10530-007-9200-3",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "wildfire/2008/brewer-2008-declines-in-plant-species-richness-and-e-6hkgc7kf.md"
  },
  {
@@ -8256,7 +8300,6 @@
    "air quality",
    "fia",
    "fuels",
-   "public health",
    "refwright:read:unread",
    "remote sensing",
    "united states"
@@ -8266,7 +8309,7 @@
   "url": "https://www.fs.usda.gov/research/treesearch/19036",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "wildfire/2008/smith-2008-ozone-bioindicators-and-forest-health-a-gteqa885.md"
  },
  {
@@ -8280,7 +8323,7 @@
   "journal": "Inhalation Toxicology",
   "doi": "10.1080/08958370801975311",
   "tags": [
-   "public health",
+   "air quality",
    "refwright:read:unread",
    "smoke",
    "wildfire"
@@ -8290,7 +8333,7 @@
   "url": "http://www.tandfonline.com/doi/full/10.1080/08958370801975311",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "wildfire/2008/stefanidou-2008-health-impacts-of-fire-smoke-inhalation-6xuxpgtj.md"
  },
  {
@@ -8470,7 +8513,7 @@
   "doi": "10.1071/WF08084",
   "tags": [
    "fuels",
-   "longleaf pine",
+   "pine",
    "refwright:read:unread",
    "wildfire"
   ],
@@ -8479,7 +8522,7 @@
   "url": "https://connectsci.au/wf/article/18/3/315/23181/The-wildland-fuel-cell-concept-an-approach-to",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "wildfire/2009/hiers-2009-the-wildland-fuel-cell-concept-an-approa-czvhvmka.md"
  },
  {
@@ -8524,6 +8567,7 @@
    "biodiversity",
    "conservation",
    "fuels",
+   "fulltext:pdf-missing",
    "refwright:read:unread",
    "united states"
   ],
@@ -8532,7 +8576,7 @@
   "url": "https://www.proquest.com/docview/220781812/abstract/F0A0AE7E3A6B436FPQ/1",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "wildfire/2009/miller-2009-managed-forests-and-conservation-of-terr-kjct65kh.md"
  },
  {
@@ -8624,7 +8668,6 @@
    "fire risk",
    "refwright:read:unread",
    "united states",
-   "urbanization",
    "wildfire"
   ],
   "zotero_key": "C9XRISX3",
@@ -8632,7 +8675,7 @@
   "url": "https://www.pnas.org/doi/10.1073/pnas.0900991106",
   "source_url": "unpaywall: https://www.ncbi.nlm.nih.gov/pmc/articles/2705595",
   "fulltext_status": "fulltext",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "wildfire/2009/schoennagel-2009-implementation-of-national-fire-plan-tre-c9xrisx3.md"
  },
  {
@@ -8815,7 +8858,7 @@
   "doi": "10.1016/j.firesaf.2009.09.002",
   "tags": [
    "WUI",
-   "finance",
+   "economics",
    "fire behavior",
    "fire risk",
    "ignition",
@@ -8826,7 +8869,7 @@
   "url": "https://www.sciencedirect.com/science/article/pii/S0379711209001192",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "wildfire/2010/manzello-2010-quantifying-the-vulnerabilities-of-ceram-6ixxst7s.md"
  },
  {
@@ -9158,7 +9201,7 @@
   "doi": "10.1016/j.firesaf.2011.09.003",
   "tags": [
    "WUI",
-   "finance",
+   "economics",
    "fire behavior",
    "ignition",
    "refwright:read:unread",
@@ -9170,7 +9213,7 @@
   "url": "https://www.sciencedirect.com/science/article/pii/S0379711211001275",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "wildfire/2011/manzello-2011-experimental-investigation-of-structure-3lgljk7d.md"
  },
  {
@@ -9222,7 +9265,7 @@
    "biodiversity",
    "conservation",
    "forests",
-   "longleaf pine",
+   "pine",
    "plant physiology",
    "refwright:read:unread",
    "united states",
@@ -9233,7 +9276,7 @@
   "url": "https://cdnsciencepub.com/doi/10.1139/x06-100",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "wildfire/2011/mitchell-2011-silviculture-that-sustains-the-nexus-bet-dtct5elx.md"
  },
  {
@@ -9395,7 +9438,7 @@
   "journal": "Gen. Tech. Rep. PNW-GTR-854. Portland, OR: U.S. Department of Agriculture, Forest Service, Pacific Northwest Research Station. 144 P.",
   "doi": "10.2737/PNW-GTR-854",
   "tags": [
-   "extremes",
+   "drought",
    "forests",
    "refwright:read:unread",
    "wildfire"
@@ -9405,7 +9448,7 @@
   "url": "https://www.fs.usda.gov/research/treesearch/39553",
   "source_url": "unpaywall: https://scholarworks.sjsu.edu/meteorology_pub/42",
   "fulltext_status": "fulltext",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "wildfire/2011/werth-2011-synthesis-of-knowledge-of-extreme-fire-b-edjne82p.md"
  },
  {
@@ -9523,10 +9566,10 @@
   "doi": "10.3390/f3040853",
   "tags": [
    "conservation",
-   "extremes",
+   "drought",
    "forests",
    "invasive species",
-   "longleaf pine",
+   "pine",
    "plant physiology",
    "plant species",
    "refwright:read:unread",
@@ -9538,7 +9581,7 @@
   "url": "https://www.mdpi.com/1999-4907/3/4/853",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "wildfire/2012/holzmueller-2012-response-of-the-invasive-grass-imperata-28aaxtd2.md"
  },
  {
@@ -9591,7 +9634,6 @@
    "climate",
    "mortality",
    "prescribed fire",
-   "public health",
    "refwright:read:unread",
    "smoke",
    "united states",
@@ -9602,7 +9644,7 @@
   "url": "https://ehp.niehs.nih.gov/doi/full/10.1289/ehp.1104422",
   "source_url": "unpaywall: https://www.ncbi.nlm.nih.gov/pmc/articles/3346787",
   "fulltext_status": "fulltext",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "wildfire/2012/johnston-2012-estimated-global-mortality-attributable-6uiqhnhl.md"
  },
  {
@@ -9787,7 +9829,7 @@
   "journal": "The OPEN Agriculture Journal",
   "doi": "10.2174/1874331501206010017",
   "tags": [
-   "extremes",
+   "drought",
    "plant species",
    "prescribed fire",
    "refwright:read:unread",
@@ -9799,7 +9841,7 @@
   "url": "http://benthamopen.com/ABSTRACT/TOASJ-6-17",
   "source_url": "unpaywall: https://openagriculturejournal.com/VOLUME/6/PAGE/17/PDF/",
   "fulltext_status": "fulltext",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "wildfire/2012/van-liew-2012-an-economic-comparison-of-prescribed-ext-pagz7uzz.md"
  },
  {
@@ -9862,7 +9904,7 @@
   "doi": "10.1016/j.foreco.2013.09.053",
   "tags": [
    "agriculture",
-   "longleaf pine",
+   "pine",
    "plant physiology",
    "refwright:read:unread",
    "soils",
@@ -9874,7 +9916,7 @@
   "url": "https://www.sciencedirect.com/science/article/pii/S0378112713006671",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "wildfire/2013/brudvig-2013-strong-legacy-of-agricultural-land-use-o-sjktnyis.md"
  },
  {
@@ -10025,7 +10067,7 @@
   "doi": "10.1016/j.foreco.2013.06.040",
   "tags": [
    "agriculture",
-   "longleaf pine",
+   "pine",
    "plant physiology",
    "refwright:read:unread",
    "united states",
@@ -10036,7 +10078,7 @@
   "url": "https://www.sciencedirect.com/science/article/pii/S0378112713004088",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "wildfire/2013/hanberry-2013-changing-eastern-broadleaf-southern-mixe-syre6hjg.md"
  },
  {
@@ -10048,7 +10090,7 @@
   "journal": "GPE Publ",
   "doi": null,
   "tags": [
-   "extremes",
+   "drought",
    "fuels",
    "rangelands",
    "refwright:read:unread"
@@ -10058,7 +10100,7 @@
   "url": "https://gpfirescience.org/wp-content/uploads/2013/11/2013-28-Fuels-mgmt-1.pdf",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "wildfire/2013/leis-2013-fuels-management-in-the-great-plains-e9h3z3jg.md"
  },
  {
@@ -10185,7 +10227,6 @@
    "fire risk",
    "refwright:read:unread",
    "suppression",
-   "urbanization",
    "wildfire"
   ],
   "zotero_key": "A6CCTVT5",
@@ -10193,7 +10234,7 @@
   "url": "https://nhess.copernicus.org/articles/13/3385/2013/",
   "source_url": "unpaywall: https://nhess.copernicus.org/articles/13/3385/2013/nhess-13-3385-2013.pdf",
   "fulltext_status": "fulltext",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "wildfire/2013/price-2013-the-spatial-domain-of-wildfire-risk-and-a6cctvt5.md"
  },
  {
@@ -10570,7 +10611,6 @@
   "tags": [
    "climate",
    "drought",
-   "extremes",
    "refwright:read:unread",
    "statistics",
    "weather",
@@ -10581,7 +10621,7 @@
   "url": "https://journals.ametsoc.org/doi/10.1175/BAMS-D-13-00055.1",
   "source_url": "unpaywall: https://doi.org/10.7916/d8-rz8w-4628",
   "fulltext_status": "fulltext",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "wildfire/2014/hoerling-2014-causes-and-predictability-of-the-2012-gr-r8id2wkd.md"
  },
  {
@@ -10604,7 +10644,7 @@
   "doi": "10.1071/WF13065",
   "tags": [
    "climate",
-   "extremes",
+   "drought",
    "fire regimes",
    "refwright:read:unread",
    "wildfire"
@@ -10614,7 +10654,7 @@
   "url": "https://www.publish.csiro.au/wf/WF13065",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "wildfire/2014/lannom-2014-defining-extreme-wildland-fires-using-ge-n3uss4j5.md"
  },
  {
@@ -10741,10 +10781,10 @@
   "journal": "Landscape and Urban Planning",
   "doi": "10.1016/j.landurbplan.2014.06.013",
   "tags": [
+   "WUI",
    "ignition",
    "refwright:read:unread",
    "suppression",
-   "urbanization",
    "wildfire"
   ],
   "zotero_key": "7CRQZRPG",
@@ -10752,7 +10792,7 @@
   "url": "https://www.sciencedirect.com/science/article/pii/S0169204614001558",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "wildfire/2014/price-2014-countervailing-effects-of-urbanization-a-7crqzrpg.md"
  },
  {
@@ -10850,7 +10890,6 @@
    "WUI",
    "fuels",
    "refwright:read:unread",
-   "urbanization",
    "wildfire"
   ],
   "zotero_key": "2UTX2GZX",
@@ -10858,7 +10897,7 @@
   "url": "https://doi.org/10.1071/wf13158",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "wildfire/2014/syphard-2014-the-role-of-defensible-space-for-residen-2utx2gzx.md"
  },
  {
@@ -10872,7 +10911,7 @@
   "doi": "10.1007/s10584-014-1257-2",
   "tags": [
    "climate",
-   "extremes",
+   "drought",
    "refwright:read:unread",
    "united states",
    "wildfire"
@@ -10882,7 +10921,7 @@
   "url": "https://link.springer.com/article/10.1007/s10584-014-1257-2",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "wildfire/2014/thibeault-2014-changing-climate-extremes-in-the-northea-eisf5xyg.md"
  },
  {
@@ -10993,7 +11032,7 @@
   "tags": [
    "fire regimes",
    "forests",
-   "longleaf pine",
+   "pine",
    "prescribed fire",
    "refwright:read:unread"
   ],
@@ -11002,7 +11041,7 @@
   "url": "https://academic.oup.com/forestscience/article/61/1/135-143/4583832",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-16",
+  "synced": "2026-11-30",
   "path": "wildfire/2015/addington-2015-restoring-longleaf-pine-effects-of-seaso-ml424elk.md"
  },
  {
@@ -11019,7 +11058,7 @@
   "tags": [
    "agriculture",
    "fire regimes",
-   "longleaf pine",
+   "pine",
    "plant physiology",
    "prescribed fire",
    "refwright:read:unread",
@@ -11032,7 +11071,7 @@
   "url": "https://www.sciencedirect.com/science/article/pii/S0378112715002005",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "wildfire/2015/bizzari-2015-historical-agriculture-and-contemporary-sin5eiyv.md"
  },
  {
@@ -11154,8 +11193,8 @@
   "journal": "International Journal of Wildland Fire",
   "doi": "10.1071/WF15010",
   "tags": [
+   "air quality",
    "mortality",
-   "public health",
    "refwright:read:unread",
    "trees",
    "wildfire"
@@ -11165,7 +11204,7 @@
   "url": "https://www.publish.csiro.au/wf/WF15010",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "wildfire/2015/fairman-2015-too-much-too-soon-a-review-of-the-effect-btmevi9h.md"
  },
  {
@@ -11340,7 +11379,6 @@
    "refwright:read:unread",
    "remote sensing",
    "united states",
-   "urbanization",
    "wildfire"
   ],
   "zotero_key": "CPUJIDPV",
@@ -11348,7 +11386,7 @@
   "url": "https://www.fs.usda.gov/research/treesearch/48642",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "wildfire/2015/martinuzzi-2015-the-2010-wildland-urban-interface-of-the-cpujidpv.md"
  },
  {
@@ -11385,13 +11423,12 @@
   "doi": "10.1016/j.landurbplan.2014.11.020",
   "tags": [
    "WUI",
-   "finance",
+   "economics",
    "fire risk",
    "fuels",
    "refwright:read:unread",
    "suppression",
    "united states",
-   "urbanization",
    "wildfire"
   ],
   "zotero_key": "P5AHSB4P",
@@ -11399,7 +11436,7 @@
   "url": "https://www.sciencedirect.com/science/article/pii/S0169204614002886",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "wildfire/2015/nielsen-pincus-2015-spatially-and-socially-segmenting-privat-p5ahsb4p.md"
  },
  {
@@ -11671,7 +11708,7 @@
   "doi": "10.1073/pnas.1607171113",
   "tags": [
    "climate",
-   "extremes",
+   "drought",
    "human dimensions",
    "refwright:read:reading",
    "united states",
@@ -11683,7 +11720,7 @@
   "url": "https://pnas.org/doi/full/10.1073/pnas.1607171113",
   "source_url": "unpaywall: https://www.ncbi.nlm.nih.gov/pmc/articles/5081637",
   "fulltext_status": "fulltext",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "wildfire/2016/abatzoglou-2016-impact-of-anthropogenic-climate-change-o-r95zbsps.md"
  },
  {
@@ -12416,7 +12453,7 @@
   "journal": "American Midland Naturalist",
   "doi": "10.1674/0003-0031-177.1.153",
   "tags": [
-   "longleaf pine",
+   "pine",
    "plant physiology",
    "rangelands",
    "refwright:read:unread",
@@ -12429,7 +12466,7 @@
   "url": "https://doi.org/10.1674/0003-0031-177.1.153",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "wildfire/2017/fill-2017-wiregrass-aristida-beyrichiana-may-limit-2xzv5tri.md"
  },
  {
@@ -12625,12 +12662,12 @@
   "journal": "International Journal of Disaster Risk Reduction",
   "doi": "10.1016/j.ijdrr.2016.10.020",
   "tags": [
+   "WUI",
    "fire risk",
    "management",
    "natural hazards",
    "refwright:read:unread",
    "resilience",
-   "urbanization",
    "wildfire"
   ],
   "zotero_key": "89FYXKDX",
@@ -12638,7 +12675,7 @@
   "url": "https://doi.org/10.1016/j.ijdrr.2016.10.020",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "wildfire/2017/penman-2017-retrofitting-for-wildfire-resilience-wha-89fyxkdx.md"
  },
  {
@@ -13302,7 +13339,7 @@
   "doi": "10.5751/es-10280-230323",
   "tags": [
    "climate",
-   "finance",
+   "economics",
    "refwright:read:unread",
    "resilience",
    "statistics",
@@ -13313,7 +13350,7 @@
   "url": "https://escholarship.org/uc/item/34b3h4h0",
   "source_url": "unpaywall: https://www.ecologyandsociety.org/vol23/iss3/art23/ES-2018-10280.pdf",
   "fulltext_status": "fulltext",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "wildfire/2018/pulver-2018-frontiers-in-socio-environmental-researc-feubw9tk.md"
  },
  {
@@ -13928,7 +13965,6 @@
    "WUI",
    "refwright:read:unread",
    "suppression",
-   "urbanization",
    "wildfire"
   ],
   "zotero_key": "YTFIE5QV",
@@ -13936,7 +13972,7 @@
   "url": "https://doi.org/10.1007/978-3-319-51727-8_130-1",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-16",
+  "synced": "2026-11-30",
   "path": "wildfire/2019/johnston-2019-wildland-urban-interface-ytfie5qv.md"
  },
  {
@@ -13958,7 +13994,7 @@
   "doi": "10.1002/eap.1898",
   "tags": [
    "climate",
-   "extremes",
+   "drought",
    "refwright:read:unread",
    "statistics",
    "wildfire"
@@ -13968,7 +14004,7 @@
   "url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/eap.1898",
   "source_url": "unpaywall: https://www.biorxiv.org/content/biorxiv/early/2019/02/16/384115.full.pdf",
   "fulltext_status": "fulltext",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "wildfire/2019/joseph-2019-spatiotemporal-prediction-of-wildfire-si-eaphmp5t.md"
  },
  {
@@ -14013,7 +14049,6 @@
    "fuels",
    "refwright:read:unread",
    "united states",
-   "urbanization",
    "wildfire"
   ],
   "zotero_key": "EY7R5TJL",
@@ -14021,7 +14056,7 @@
   "url": "http://www.publish.csiro.au/?paper=WF18108",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "wildfire/2019/kramer-2019-high-wildfire-damage-in-interface-commun-ey7r5tjl.md"
  },
  {
@@ -14224,7 +14259,6 @@
    "fire risk",
    "refwright:read:unread",
    "suppression",
-   "urbanization",
    "wildfire"
   ],
   "zotero_key": "Q2JXSVL9",
@@ -14232,7 +14266,7 @@
   "url": "https://www.mdpi.com/2571-6255/2/3/49",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "wildfire/2019/syphard-2019-factors-associated-with-structure-loss-i-q2jxsvl9.md"
  },
  {
@@ -14336,7 +14370,6 @@
   "tags": [
    "climate",
    "drought",
-   "extremes",
    "refwright:read:unread",
    "statistics",
    "united states",
@@ -14348,7 +14381,7 @@
   "url": "https://www.science.org/doi/10.1126/sciadv.aaz4571",
   "source_url": "unpaywall: https://www.ncbi.nlm.nih.gov/pmc/articles/7531886",
   "fulltext_status": "fulltext",
-  "synced": "2026-11-16",
+  "synced": "2026-11-30",
   "path": "wildfire/2020/alizadeh-2020-a-century-of-observations-reveals-increa-isbymr64.md"
  },
  {
@@ -14387,7 +14420,7 @@
   "tags": [
    "agriculture",
    "climate",
-   "finance",
+   "economics",
    "refwright:read:unread",
    "suppression",
    "wildfire"
@@ -14397,7 +14430,7 @@
   "url": "https://www.mdpi.com/1999-4907/11/2/217",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "wildfire/2020/belval-2020-fire-suppression-resource-scarcity-curre-r2a45uw2.md"
  },
  {
@@ -14560,7 +14593,7 @@
   "journal": "Remote Sensing",
   "doi": "10.3390/rs12111869",
   "tags": [
-   "extremes",
+   "drought",
    "fire risk",
    "rangelands",
    "refwright:read:unread",
@@ -14571,7 +14604,7 @@
   "url": "https://www.mdpi.com/2072-4292/12/11/1869",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "wildfire/2020/donovan-2020-land-use-type-as-a-driver-of-large-wildf-qle934c6.md"
  },
  {
@@ -14761,7 +14794,6 @@
    "refwright:read:unread",
    "statistics",
    "united states",
-   "urbanization",
    "wildfire"
   ],
   "zotero_key": "CKEV7LL3",
@@ -14769,7 +14801,7 @@
   "url": "https://www.mdpi.com/2073-445X/9/7/225",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "wildfire/2020/hanberry-2020-reclassifying-the-wildland-urban-interfa-ckev7ll3.md"
  },
  {
@@ -14817,7 +14849,6 @@
    "fire risk",
    "mortality",
    "refwright:read:unread",
-   "urbanization",
    "wildfire"
   ],
   "zotero_key": "Q23BW8XC",
@@ -14825,7 +14856,7 @@
   "url": "http://link.springer.com/10.1007/978-3-319-51727-8_92-1",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "wildfire/2020/haynes-2020-wildfires-and-wui-fire-fatalities-q23bw8xc.md"
  },
  {
@@ -14892,7 +14923,6 @@
    "fire risk",
    "natural hazards",
    "refwright:read:unread",
-   "urbanization",
    "wildfire"
   ],
   "zotero_key": "FWNU7WAG",
@@ -14900,7 +14930,7 @@
   "url": "http://link.springer.com/10.1007/s10694-019-00902-z",
   "source_url": "unpaywall: https://link.springer.com/content/pdf/10.1007/s10694-019-00902-z.pdf",
   "fulltext_status": "fulltext",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "wildfire/2020/intini-2020-guidance-on-design-and-construction-of-t-fwnu7wag.md"
  },
  {
@@ -14920,7 +14950,6 @@
   "tags": [
    "air quality",
    "prescribed fire",
-   "public health",
    "refwright:read:unread",
    "smoke",
    "united states",
@@ -14931,7 +14960,7 @@
   "url": "https://doi.org/10.1080/10962247.2020.1749731",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "wildfire/2020/jaffe-2020-wildfire-and-prescribed-burning-impacts-mqrrd44z.md"
  },
  {
@@ -15308,7 +15337,6 @@
    "WUI",
    "fire risk",
    "refwright:read:unread",
-   "urbanization",
    "wildfire"
   ],
   "zotero_key": "YYDASP2Q",
@@ -15316,7 +15344,7 @@
   "url": "https://dx.doi.org/10.1088/1748-9326/ab9be5",
   "source_url": "unpaywall: https://repositorio.uchile.cl/handle/2250/191071",
   "fulltext_status": "fulltext",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "wildfire/2020/miranda-2020-evidence-based-mapping-of-the-wildland-u-yydasp2q.md"
  },
  {
@@ -15647,7 +15675,7 @@
   "journal": "Master of Science in Integrative Biology Theses",
   "doi": null,
   "tags": [
-   "longleaf pine",
+   "pine",
    "plant physiology",
    "refwright:read:unread",
    "suppression",
@@ -15659,7 +15687,7 @@
   "url": "https://digitalcommons.kennesaw.edu/integrbiol_etd/53",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "wildfire/2020/waters-2020-the-historic-fire-return-interval-and-th-y45fx9gb.md"
  },
  {
@@ -15727,7 +15755,7 @@
   "doi": "10.1029/2020GL091377",
   "tags": [
    "climate",
-   "extremes",
+   "drought",
    "refwright:read:unread",
    "united states",
    "weather",
@@ -15738,7 +15766,7 @@
   "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2020GL091377",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-16",
+  "synced": "2026-11-30",
   "path": "wildfire/2021/abatzoglou-2021-increasing-synchronous-fire-danger-in-fo-c33auz4y.md"
  },
  {
@@ -15756,7 +15784,7 @@
   "doi": "10.1016/j.scitotenv.2021.147057",
   "tags": [
    "WUI",
-   "extremes",
+   "drought",
    "fire risk",
    "refwright:read:unread",
    "wildfire"
@@ -15766,7 +15794,7 @@
   "url": "https://linkinghub.elsevier.com/retrieve/pii/S0048969721021276",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "wildfire/2021/ager-2021-predicting-paradise-modeling-future-wild-xlv8ey22.md"
  },
  {
@@ -15869,7 +15897,6 @@
    "code:available",
    "fuels",
    "prescribed fire",
-   "public health",
    "refwright:read:unread",
    "united states",
    "wildfire"
@@ -15879,7 +15906,7 @@
   "url": "https://www.pnas.org/doi/full/10.1073/pnas.2011048118",
   "source_url": "unpaywall: https://www.ncbi.nlm.nih.gov/pmc/articles/7812759",
   "fulltext_status": "fulltext",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "wildfire/2021/burke-2021-the-changing-risk-and-burden-of-wildfire-mkh4yy5j.md"
  },
  {
@@ -16530,7 +16557,6 @@
    "refwright:read:unread",
    "smoke",
    "united states",
-   "urbanization",
    "wildfire"
   ],
   "zotero_key": "EIUJGUDS",
@@ -16538,7 +16564,7 @@
   "url": "https://doi.org/10.1021/acs.est.1c03835",
   "source_url": "unpaywall: https://www.ncbi.nlm.nih.gov/pmc/articles/12230743",
   "fulltext_status": "fulltext",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "wildfire/2021/peterson-2021-trends-in-fire-danger-and-population-exp-eiujguds.md"
  },
  {
@@ -16669,7 +16695,6 @@
    "fuels",
    "land cover",
    "refwright:read:unread",
-   "urbanization",
    "wildfire"
   ],
   "zotero_key": "H4R3FKMQ",
@@ -16677,7 +16702,7 @@
   "url": "https://www.mdpi.com/2571-6255/4/1/12",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "wildfire/2021/syphard-2021-multiple-scale-relationships-between-veg-h4r3fkmq.md"
  },
  {
@@ -16988,9 +17013,9 @@
   "journal": "Ecological Applications",
   "doi": "10.1002/eap.2597",
   "tags": [
+   "WUI",
    "fragmentation",
    "refwright:read:unread",
-   "urbanization",
    "wildfire"
   ],
   "zotero_key": "BVRHFJYE",
@@ -16998,7 +17023,7 @@
   "url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/eap.2597",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "wildfire/2022/carlson-2022-the-wildland-urban-interface-in-the-unit-bvrhfjye.md"
  },
  {
@@ -17046,7 +17071,6 @@
    "smoke",
    "suppression",
    "united states",
-   "urbanization",
    "wildfire"
   ],
   "zotero_key": "MRE25HJA",
@@ -17054,7 +17078,7 @@
   "url": "https://www.nap.edu/catalog/26460",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-16",
+  "synced": "2026-11-30",
   "path": "wildfire/2022/committee-on-the-che-2022-the-chemistry-of-fires-at-the-wildland-u-mre25hja.md"
  },
  {
@@ -17096,7 +17120,6 @@
    "air quality",
    "fire risk",
    "prescribed fire",
-   "public health",
    "refwright:read:unread",
    "wildfire"
   ],
@@ -17105,7 +17128,7 @@
   "url": "https://doi.org/10.1007/s40572-022-00355-7",
   "source_url": "unpaywall: https://link.springer.com/content/pdf/10.1007/s40572-022-00355-7.pdf",
   "fulltext_status": "fulltext",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "wildfire/2022/d-evelyn-2022-wildfire-smoke-exposure-human-health-and-i5fkshzg.md"
  },
  {
@@ -17438,7 +17461,6 @@
    "fire risk",
    "refwright:read:unread",
    "statistics",
-   "urbanization",
    "wildfire"
   ],
   "zotero_key": "P8UDZFFE",
@@ -17446,7 +17468,7 @@
   "url": "https://www.mdpi.com/2072-4292/14/15/3622",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "wildfire/2022/huang-2022-aerial-imagery-based-building-footprint-p8udzffe.md"
  },
  {
@@ -17497,7 +17519,7 @@
   "doi": "10.1126/sciadv.abc0020",
   "tags": [
    "climate",
-   "extremes",
+   "drought",
    "fire regimes",
    "refwright:read:unread",
    "united states",
@@ -17508,7 +17530,7 @@
   "url": "https://www.science.org/doi/full/10.1126/sciadv.abc0020",
   "source_url": "unpaywall: https://www.ncbi.nlm.nih.gov/pmc/articles/8926334",
   "fulltext_status": "fulltext",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "wildfire/2022/iglesias-2022-u-s-fires-became-larger-more-frequent-an-g68kn7k6.md"
  },
  {
@@ -17689,7 +17711,6 @@
   "tags": [
    "air quality",
    "prescribed fire",
-   "public health",
    "refwright:read:unread",
    "smoke",
    "united states",
@@ -17700,7 +17721,7 @@
   "url": "https://www.publish.csiro.au/wf/WF22025",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "wildfire/2022/jones-2022-more-smoke-today-for-less-smoke-tomorrow-thif58aa.md"
  },
  {
@@ -17720,7 +17741,6 @@
    "climate",
    "data:available",
    "drought",
-   "extremes",
    "refwright:read:unread",
    "united states",
    "wildfire"
@@ -17730,7 +17750,7 @@
   "url": "https://onlinelibrary.wiley.com/doi/abs/10.1029/2021GL097131",
   "source_url": "unpaywall: https://www.ncbi.nlm.nih.gov/pmc/articles/9286820",
   "fulltext_status": "fulltext",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "wildfire/2022/juang-2022-rapid-growth-of-large-forest-fires-drive-ix3vmphs.md"
  },
  {
@@ -18068,7 +18088,6 @@
    "natural hazards",
    "refwright:read:unread",
    "united states",
-   "urbanization",
    "wildfire"
   ],
   "zotero_key": "PT5M897B",
@@ -18076,7 +18095,7 @@
   "url": "https://ascelibrary.org/doi/10.1061/%28ASCE%29NH.1527-6996.0000540",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "wildfire/2022/pierce-2022-households-living-in-manufactured-housin-pt5m897b.md"
  },
  {
@@ -18290,7 +18309,6 @@
    "forests",
    "refwright:read:unread",
    "united states",
-   "urbanization",
    "wildfire"
   ],
   "zotero_key": "JWB2EI38",
@@ -18298,7 +18316,7 @@
   "url": "https://dx.doi.org/10.1088/1748-9326/aca77b",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "wildfire/2022/sonti-2022-expanding-wildland-urban-interface-alter-jwb2ei38.md"
  },
  {
@@ -18311,10 +18329,10 @@
   "journal": "Journal of Environmental Management",
   "doi": "10.1016/j.jenvman.2022.115176",
   "tags": [
+   "WUI",
    "fire risk",
    "refwright:read:unread",
    "suppression",
-   "urbanization",
    "wildfire"
   ],
   "zotero_key": "RLL7XFMX",
@@ -18322,7 +18340,7 @@
   "url": "https://www.sciencedirect.com/science/article/pii/S0301479722007496",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "wildfire/2022/stasiewicz-2022-exploring-relationships-between-perceive-rll7xfmx.md"
  },
  {
@@ -18473,6 +18491,31 @@
   "fulltext_status": "fulltext",
   "synced": "2026-11-23",
   "path": "wildfire/2023/ascoli-2023-fire-smart-solutions-for-sustainable-wil-f9r9ibll.md"
+ },
+ {
+  "title": "Substantial and increasing global losses of timber-producing forest due to wildfires",
+  "authors": [
+   "Bousfield, Christopher G.",
+   "Lindenmayer, David B.",
+   "Edwards, David P."
+  ],
+  "year": "2023",
+  "journal": "Nature Geoscience",
+  "doi": "10.1038/s41561-023-01323-y",
+  "tags": [
+   "climate",
+   "conservation",
+   "environmental impact",
+   "fire regimes",
+   "refwright:read:reading"
+  ],
+  "zotero_key": "C4VBBCA3",
+  "item_type": "journalArticle",
+  "url": "https://www.nature.com/articles/s41561-023-01323-y",
+  "source_url": "unpaywall: https://www.nature.com/articles/s41561-023-01323-y.pdf",
+  "fulltext_status": "fulltext",
+  "synced": "2026-11-30",
+  "path": "wildfire/2023/bousfield-2023-substantial-and-increasing-global-losses-c4vbbca3.md"
  },
  {
   "title": "Assessing large landscape patterns of potential fire connectivity using circuit methods",
@@ -18708,7 +18751,7 @@
   "doi": "10.1029/2023GL107051",
   "tags": [
    "fire regimes",
-   "longleaf pine",
+   "pine",
    "prescribed fire",
    "rangelands",
    "refwright:read:unread"
@@ -18718,7 +18761,7 @@
   "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2023GL107051",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "wildfire/2023/donovan-2023-increasing-large-wildfire-in-the-eastern-gjpstifg.md"
  },
  {
@@ -18954,8 +18997,8 @@
   "doi": "10.1038/s41893-023-01163-z",
   "tags": [
    "WUI",
+   "air quality",
    "fire risk",
-   "public health",
    "refwright:read:unread",
    "united states",
    "wildfire"
@@ -18965,7 +19008,7 @@
   "url": "https://www.nature.com/articles/s41893-023-01163-z",
   "source_url": "unpaywall: https://www.researchsquare.com/article/rs-2102401/latest.pdf",
   "fulltext_status": "fulltext",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "wildfire/2023/modaresi-rad-2023-human-and-infrastructure-exposure-to-lar-gfin6ae5.md"
  },
  {
@@ -19540,10 +19583,10 @@
   "journal": "Disasters",
   "doi": "10.1111/disa.12594",
   "tags": [
+   "air quality",
    "fire risk",
    "natural hazards",
    "policy",
-   "public health",
    "refwright:read:unread",
    "united states",
    "wildfire"
@@ -19553,7 +19596,7 @@
   "url": "https://onlinelibrary.wiley.com/doi/10.1111/disa.12594",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "wildfire/2024/beccari-2024-evidence-of-policy-learning-in-emergency-u3ilalka.md"
  },
  {
@@ -19758,8 +19801,8 @@
   "doi": "10.1038/s41559-024-02452-2",
   "tags": [
    "climate",
+   "drought",
    "ecology",
-   "extremes",
    "fire behavior",
    "fire risk",
    "natural hazards",
@@ -19771,7 +19814,7 @@
   "url": "https://www.nature.com/articles/s41559-024-02452-2",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "wildfire/2024/cunningham-2024-increasing-frequency-and-intensity-of-th-m6iirk8f.md"
  },
  {
@@ -19845,9 +19888,9 @@
   "journal": "Journal of Forestry",
   "doi": "10.1093/jofore/fvad059",
   "tags": [
+   "air quality",
    "fuels",
    "mortality",
-   "public health",
    "refwright:read:unread",
    "trees",
    "united states"
@@ -19857,7 +19900,7 @@
   "url": "https://academic.oup.com/jof/article/122/3/232/7609521",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "wildfire/2024/dewez-2024-analysis-of-forest-inventory-data-shows-cste584z.md"
  },
  {
@@ -19966,10 +20009,10 @@
   "journal": "Communications Earth & Environment",
   "doi": "10.1038/s43247-024-01654-7",
   "tags": [
+   "air quality",
    "climate",
    "fire risk",
    "natural hazards",
-   "public health",
    "refwright:read:unread",
    "united states",
    "weather",
@@ -19980,7 +20023,7 @@
   "url": "https://www.nature.com/articles/s43247-024-01654-7",
   "source_url": "unpaywall: https://www.nature.com/articles/s43247-024-01654-7.pdf",
   "fulltext_status": "fulltext",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "wildfire/2024/feron-2024-south-america-is-becoming-warmer-drier-a-h23kpvsj.md"
  },
  {
@@ -20391,12 +20434,12 @@
   "journal": "Disaster Medicine and Public HEALTH Preparedness",
   "doi": "10.1017/dmp.2024.150",
   "tags": [
+   "WUI",
+   "air quality",
    "climate",
    "fire risk",
    "mortality",
-   "public health",
    "refwright:read:unread",
-   "urbanization",
    "wildfire"
   ],
   "zotero_key": "RIZRW6G2",
@@ -20404,7 +20447,7 @@
   "url": "https://www.cambridge.org/core/product/identifier/S1935789324001502/type/journal_article",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "wildfire/2024/mani-2024-global-health-impacts-of-wildfire-disast-rizrw6g2.md"
  },
  {
@@ -20478,7 +20521,7 @@
   "journal": "Ecological Economics",
   "doi": "10.1016/j.ecolecon.2023.108041",
   "tags": [
-   "finance",
+   "economics",
    "natural hazards",
    "refwright:read:unread",
    "wildfire"
@@ -20488,7 +20531,7 @@
   "url": "https://www.sciencedirect.com/science/article/pii/S092180092300304X",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "wildfire/2024/meldrum-2024-rethinking-cost-share-programs-in-consid-fv8fd93e.md"
  },
  {
@@ -20645,7 +20688,6 @@
    "refwright:read:unread",
    "remote sensing",
    "united states",
-   "urbanization",
    "wildfire"
   ],
   "zotero_key": "DEY49HPA",
@@ -20653,7 +20695,7 @@
   "url": "https://doi.org/10.1007/s10980-024-01985-y",
   "source_url": "unpaywall: https://link.springer.com/content/pdf/10.1007/s10980-024-01985-y.pdf",
   "fulltext_status": "fulltext",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "wildfire/2024/potter-2024-forest-plant-invasions-in-the-eastern-un-dey49hpa.md"
  },
  {
@@ -21073,9 +21115,9 @@
   "journal": "Lancet",
   "doi": "10.1016/S0140-6736(24)00156-9",
   "tags": [
+   "air quality",
    "fire risk",
    "policy",
-   "public health",
    "refwright:read:unread"
   ],
   "zotero_key": "DRGUPWCH",
@@ -21083,7 +21125,7 @@
   "url": "https://linkinghub.elsevier.com/retrieve/pii/S0140673624001569",
   "source_url": "unpaywall: http://eprints.lse.ac.uk/121602/3/Wenham_a_legal_mapping_of_48_who_member_states_published.pdf",
   "fulltext_status": "fulltext",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "wildfire/2024/wenham-2024-a-legal-mapping-of-48-who-member-states-drgupwch.md"
  },
  {
@@ -21130,8 +21172,8 @@
   "tags": [
    "climate",
    "data:available",
+   "drought",
    "ecology",
-   "extremes",
    "forests",
    "human dimensions",
    "refwright:read:unread",
@@ -21143,7 +21185,7 @@
   "url": "https://www.nature.com/articles/s41467-025-61608-1",
   "source_url": "unpaywall: https://www.nature.com/articles/s41467-025-61608-1.pdf",
   "fulltext_status": "fulltext",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "wildfire/2025/abatzoglou-2025-climate-change-has-increased-the-odds-of-l25aja4c.md"
  },
  {
@@ -21186,6 +21228,32 @@
   "fulltext_status": "metadata-only",
   "synced": "2026-11-23",
   "path": "wildfire/2025/anon-2025-changing-large-wildfire-regime-dynamics-gkczhaw8.md"
+ },
+ {
+  "title": "Global risk of wildfire across timber production systems",
+  "authors": [
+   "Bousfield, Christopher G.",
+   "Morton, Oscar",
+   "Lindenmayer, David B.",
+   "Pellegrini, Adam F. A.",
+   "Hethcoat, Matthew G.",
+   "Edwards, David P."
+  ],
+  "year": "2025",
+  "journal": "Nature Communications",
+  "doi": "10.1038/s41467-025-59272-6",
+  "tags": [
+   "fire regimes",
+   "forestry",
+   "refwright:read:reading"
+  ],
+  "zotero_key": "QKRHLDMZ",
+  "item_type": "journalArticle",
+  "url": "https://www.nature.com/articles/s41467-025-59272-6",
+  "source_url": "unpaywall: https://www.nature.com/articles/s41467-025-59272-6.pdf",
+  "fulltext_status": "fulltext",
+  "synced": "2026-11-30",
+  "path": "wildfire/2025/bousfield-2025-global-risk-of-wildfire-across-timber-pr-qkrhldmz.md"
  },
  {
   "title": "GeoLCES: geospatial support for evaluating wildland firefighter lookouts, communications, escape routes, and safety zones",
@@ -21800,9 +21868,9 @@
   "journal": "Australian Journal of Public Administration",
   "doi": "10.1111/1467-8500.70025",
   "tags": [
+   "air quality",
    "fire risk",
    "policy",
-   "public health",
    "refwright:read:unread",
    "statistics",
    "united states",
@@ -21813,7 +21881,7 @@
   "url": "https://onlinelibrary.wiley.com/doi/10.1111/1467-8500.70025",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "wildfire/2025/mortimer-2025-crisis-micro-learning-a-framework-for-un-wizmt8ev.md"
  },
  {
@@ -22045,7 +22113,6 @@
    "WUI",
    "air quality",
    "data:available",
-   "public health",
    "refwright:read:unread",
    "united states",
    "wildfire"
@@ -22055,7 +22122,7 @@
   "url": "https://www.science.org/doi/full/10.1126/sciadv.adr2616",
   "source_url": "unpaywall: https://www.ncbi.nlm.nih.gov/pmc/articles/11908471",
   "fulltext_status": "fulltext",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "wildfire/2025/tang-2025-disproportionately-large-impacts-of-wild-wn3brgfi.md"
  },
  {
@@ -22087,7 +22154,6 @@
    "data:available",
    "natural hazards",
    "prescribed fire",
-   "public health",
    "refwright:read:unread",
    "united states",
    "wildfire"
@@ -22097,7 +22163,7 @@
   "url": "https://www.nature.com/articles/s41467-025-66292-9",
   "source_url": "unpaywall: https://www.nature.com/articles/s41467-025-66292-9_reference.pdf",
   "fulltext_status": "fulltext",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "wildfire/2025/tang-2025-emissions-from-burned-structures-in-wild-6d2ly5c4.md"
  },
  {
@@ -22711,7 +22777,7 @@
   "journal": "Rangelands",
   "doi": "10.1016/j.rala.2026.07.001",
   "tags": [
-   "finance",
+   "economics",
    "fire regimes",
    "policy",
    "prescribed fire",
@@ -22723,7 +22789,7 @@
   "url": "https://openalex.org/W7172433713",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "wildfire/2026/brooke-2026-rekindling-fire-the-resurgence-and-chall-9aeii2qk.md"
  },
  {
@@ -23014,13 +23080,13 @@
   "journal": "International Journal of Disaster Risk Reduction",
   "doi": "10.1016/j.ijdrr.2026.106487",
   "tags": [
+   "WUI",
    "fire regimes",
    "natural hazards",
    "refwright:read:unread",
    "statistics",
    "suppression",
    "united states",
-   "urbanization",
    "weather",
    "wildfire"
   ],
@@ -23029,7 +23095,7 @@
   "url": "https://openalex.org/W7220982251",
   "source_url": "unpaywall: https://www.researchsquare.com/article/rs-6733308/latest.pdf",
   "fulltext_status": "fulltext",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "wildfire/2026/carvallo-2026-the-short-term-response-of-residential-c-42ncbx7u.md"
  },
  {
@@ -23097,7 +23163,6 @@
    "air quality",
    "code:available",
    "prescribed fire",
-   "public health",
    "refwright:read:unread",
    "united states",
    "wildfire"
@@ -23107,7 +23172,7 @@
   "url": "https://openalex.org/W7213372814",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "wildfire/2026/chang-2026-evaluating-differential-air-quality-impa-t7iz4x62.md"
  },
  {
@@ -23150,7 +23215,6 @@
    "climate",
    "fire risk",
    "prescribed fire",
-   "public health",
    "refwright:read:unread",
    "united states",
    "wildfire"
@@ -23160,7 +23224,7 @@
   "url": "https://openalex.org/W7222791995",
   "source_url": "unpaywall: https://link.springer.com/content/pdf/10.1007/s40572-026-00568-0.pdf",
   "fulltext_status": "fulltext",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "wildfire/2026/cho-2026-the-impact-of-ambient-ozone-exposure-on-c8atewpf.md"
  },
  {
@@ -23371,10 +23435,10 @@
   "journal": "Scholars Crossing (Liberty University)",
   "doi": null,
   "tags": [
+   "air quality",
    "fire behavior",
    "fire risk",
    "policy",
-   "public health",
    "refwright:read:unread",
    "united states",
    "wildfire"
@@ -23384,7 +23448,7 @@
   "url": "https://openalex.org/W7213567085",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "wildfire/2026/farzinpour-2026-a-quantitative-content-analysis-of-major-ttidu294.md"
  },
  {
@@ -23575,8 +23639,8 @@
   "journal": "International Journal of Innovative Science and Research Technology (IJISRT)",
   "doi": "10.38124/ijisrt/26sep1244",
   "tags": [
+   "air quality",
    "fire risk",
-   "public health",
    "refwright:read:unread",
    "statistics",
    "united states",
@@ -23587,7 +23651,7 @@
   "url": "https://openalex.org/W7220415093",
   "source_url": "unpaywall: https://www.ijisrt.com/assets/upload/files/IJISRT26SEP1244.pdf",
   "fulltext_status": "fulltext",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "wildfire/2026/gidisu-2026-predictive-modeling-techniques-for-forec-wmwjftev.md"
  },
  {
@@ -23603,7 +23667,6 @@
   "tags": [
    "air quality",
    "prescribed fire",
-   "public health",
    "refwright:read:unread",
    "united states",
    "wildfire"
@@ -23613,7 +23676,7 @@
   "url": "https://openalex.org/W7221158626",
   "source_url": "unpaywall: https://pmc.ncbi.nlm.nih.gov/articles/PMC13652956/",
   "fulltext_status": "fulltext",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "wildfire/2026/gjedrem-2026-health-management-planning-for-landscape-87xwkgkn.md"
  },
  {
@@ -23770,7 +23833,6 @@
    "air quality",
    "fuels",
    "prescribed fire",
-   "public health",
    "refwright:read:unread",
    "united states",
    "wildfire"
@@ -23780,7 +23842,7 @@
   "url": "https://openalex.org/W7207651163",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "wildfire/2026/guth-2026-exploring-the-variability-in-emissions-f-svkxg234.md"
  },
  {
@@ -23792,10 +23854,10 @@
   "journal": "Chemical Innovation & Technology",
   "doi": "10.61784/cit3009",
   "tags": [
+   "WUI",
    "climate",
    "refwright:read:unread",
    "united states",
-   "urbanization",
    "weather",
    "wildfire"
   ],
@@ -23804,7 +23866,7 @@
   "url": "https://openalex.org/W7204147142",
   "source_url": "unpaywall: https://upubjournals.com/cit/article/download/2681/73",
   "fulltext_status": "fulltext",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "wildfire/2026/han-2026-curbing-the-trend-of-global-warming-and-xsth5rtp.md"
  },
  {
@@ -23824,7 +23886,6 @@
    "climate",
    "fire risk",
    "prescribed fire",
-   "public health",
    "refwright:read:unread",
    "resilience",
    "united states",
@@ -23835,7 +23896,7 @@
   "url": "https://openalex.org/W7223207884",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "wildfire/2026/harrison-2026-in-the-wake-of-california-wildfires-prom-fx6fuqv2.md"
  },
  {
@@ -23908,7 +23969,6 @@
    "air quality",
    "climate",
    "mortality",
-   "public health",
    "refwright:read:unread",
    "resilience",
    "united states",
@@ -23919,7 +23979,7 @@
   "url": "https://openalex.org/W7213530259",
   "source_url": "unpaywall: https://doi.org/10.31223/x5nn5r",
   "fulltext_status": "fulltext",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "wildfire/2026/howard-2026-forecasting-lives-lost-to-climate-change-gwq7gv33.md"
  },
  {
@@ -24117,7 +24177,6 @@
    "agriculture",
    "air quality",
    "prescribed fire",
-   "public health",
    "refwright:read:unread",
    "smoke",
    "united states",
@@ -24128,7 +24187,7 @@
   "url": "https://openalex.org/W7172040203",
   "source_url": "unpaywall: https://eartharxiv.org/repository/object/14116/download/24836/",
   "fulltext_status": "fulltext",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "wildfire/2026/kelp-2026-competing-health-impacts-of-smoke-from-w-jr8bgprw.md"
  },
  {
@@ -24317,7 +24376,6 @@
    "fuels",
    "refwright:read:unread",
    "united states",
-   "urbanization",
    "weather",
    "wildfire"
   ],
@@ -24326,7 +24384,7 @@
   "url": "https://onlinelibrary.wiley.com/doi/abs/10.1029/2026EF008372",
   "source_url": "unpaywall: https://arxiv.org/pdf/2512.19514",
   "fulltext_status": "fulltext",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "wildfire/2026/kumar-2026-residential-structure-survivability-to-l-he3grj8f.md"
  },
  {
@@ -24402,7 +24460,6 @@
    "air quality",
    "fire risk",
    "prescribed fire",
-   "public health",
    "refwright:read:unread",
    "smoke",
    "united states",
@@ -24413,7 +24470,7 @@
   "url": "https://openalex.org/W7196925579",
   "source_url": "unpaywall: https://www.frontiersin.org/journals/environmental-health/articles/10.3389/fenvh.2026.1838836/pdf",
   "fulltext_status": "fulltext",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "wildfire/2026/liang-2026-wildfire-contributions-to-prenatal-pm2-5-p82gxk3t.md"
  },
  {
@@ -24567,10 +24624,10 @@
   "journal": "Seminars in Immunopathology",
   "doi": "10.1007/s00281-026-01085-w",
   "tags": [
+   "air quality",
    "fire regimes",
    "fire risk",
    "mortality",
-   "public health",
    "refwright:read:unread",
    "united states",
    "wildfire"
@@ -24580,7 +24637,7 @@
   "url": "https://openalex.org/W7214166749",
   "source_url": "unpaywall: https://link.springer.com/content/pdf/10.1007/s00281-026-01085-w.pdf",
   "fulltext_status": "fulltext",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "wildfire/2026/m-nzel-2026-non-optimal-temperatures-and-chronic-car-f5asudhg.md"
  },
  {
@@ -24633,7 +24690,6 @@
    "fire regimes",
    "fire risk",
    "prescribed fire",
-   "public health",
    "refwright:read:unread",
    "united states",
    "wildfire"
@@ -24643,7 +24699,7 @@
   "url": "https://openalex.org/W7224496346",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "wildfire/2026/maji-2026-o3-increment-from-prescribed-burns-impli-rta2hqw8.md"
  },
  {
@@ -24692,9 +24748,9 @@
   "journal": "Frontiers in Cognition",
   "doi": "10.3389/fcogn.2026.1881278",
   "tags": [
+   "air quality",
    "climate",
    "fire risk",
-   "public health",
    "refwright:read:unread",
    "resilience",
    "united states",
@@ -24705,7 +24761,7 @@
   "url": "https://openalex.org/W7202267975",
   "source_url": "unpaywall: https://www.frontiersin.org/journals/cognition/articles/10.3389/fcogn.2026.1881278/pdf",
   "fulltext_status": "fulltext",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "wildfire/2026/marques-2026-the-eco-affective-health-assessment-prot-i7b23k76.md"
  },
  {
@@ -24718,7 +24774,7 @@
   "journal": "PLOS One",
   "doi": "10.1371/journal.pone.0334868",
   "tags": [
-   "extremes",
+   "drought",
    "fuels",
    "natural hazards",
    "refwright:read:unread",
@@ -24729,7 +24785,7 @@
   "url": "https://openalex.org/W7201902778",
   "source_url": "unpaywall: https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0334868&type=printable",
   "fulltext_status": "fulltext",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "wildfire/2026/mart-n-2026-a-fuzzy-clustering-approach-to-understan-pmfdeih9.md"
  },
  {
@@ -24938,7 +24994,6 @@
   "tags": [
    "air quality",
    "prescribed fire",
-   "public health",
    "refwright:read:unread",
    "united states",
    "wildfire"
@@ -24948,7 +25003,7 @@
   "url": "https://openalex.org/W7223814676",
   "source_url": "unpaywall: https://www.frontiersin.org/journals/environmental-science/articles/10.3389/fenvs.2026.1956965/pdf",
   "fulltext_status": "fulltext",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "wildfire/2026/molefe-2026-sugarcane-burning-a-systematic-review-of-udjitkgm.md"
  },
  {
@@ -25074,7 +25129,7 @@
   "doi": "10.1038/s41598-026-75322-5",
   "tags": [
    "climate",
-   "finance",
+   "economics",
    "refwright:read:unread",
    "soils",
    "united states",
@@ -25085,7 +25140,7 @@
   "url": "https://openalex.org/W7222153875",
   "source_url": "unpaywall: https://www.nature.com/articles/s41598-026-75322-5_reference.pdf",
   "fulltext_status": "fulltext",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "wildfire/2026/munroe-2026-radiogenic-isotope-variability-in-contem-qim78dqe.md"
  },
  {
@@ -25503,7 +25558,6 @@
    "air quality",
    "fire risk",
    "prescribed fire",
-   "public health",
    "refwright:read:unread",
    "smoke",
    "united states",
@@ -25514,7 +25568,7 @@
   "url": "https://openalex.org/W7204567181",
   "source_url": "unpaywall: https://eartharxiv.org/repository/object/14682/download/25540/",
   "fulltext_status": "fulltext",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "wildfire/2026/philips-2026-a-qualitative-content-analysis-of-wildfi-gsvps7sh.md"
  },
  {
@@ -25751,7 +25805,6 @@
   "tags": [
    "climate",
    "drought",
-   "extremes",
    "refwright:read:unread",
    "united states",
    "wildfire"
@@ -25761,7 +25814,7 @@
   "url": "https://openalex.org/W4414139433",
   "source_url": "unpaywall: https://www.researchsquare.com/article/rs-7576317/latest.pdf",
   "fulltext_status": "fulltext",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "wildfire/2026/rhoades-2026-snow-eater-heat-waves-of-the-western-uni-w5fnjsbb.md"
  },
  {
@@ -26071,7 +26124,7 @@
   "doi": "10.64898/2026.09.02.748549",
   "tags": [
    "conservation",
-   "finance",
+   "economics",
    "habitats",
    "prescribed fire",
    "rangelands",
@@ -26084,7 +26137,7 @@
   "url": "https://openalex.org/W7208823988",
   "source_url": "unpaywall: https://www.biorxiv.org/content/biorxiv/early/2026/09/03/2026.09.02.748549.full.pdf",
   "fulltext_status": "fulltext",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "wildfire/2026/silva-2026-burning-down-the-mouse-effects-of-wildfi-tc4jp8z9.md"
  },
  {
@@ -26279,7 +26332,7 @@
   "tags": [
    "WUI",
    "code:available",
-   "finance",
+   "economics",
    "fire risk",
    "natural hazards",
    "refwright:read:unread",
@@ -26293,7 +26346,7 @@
   "url": "https://openalex.org/W7208726690",
   "source_url": "unpaywall: https://egusphere.copernicus.org/preprints/2026/egusphere-2026-3303/egusphere-2026-3303.pdf",
   "fulltext_status": "fulltext",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "wildfire/2026/stoof-2026-the-netherlands-flooded-by-flames-a-rapi-bc2d34eh.md"
  },
  {
@@ -26366,8 +26419,8 @@
   "journal": "Current Environmental Health Reports",
   "doi": "10.1007/s40572-026-00547-5",
   "tags": [
+   "air quality",
    "fire risk",
-   "public health",
    "refwright:read:unread",
    "resilience",
    "united states",
@@ -26378,7 +26431,7 @@
   "url": "https://openalex.org/W7203639507",
   "source_url": "unpaywall: https://link.springer.com/content/pdf/10.1007/s40572-026-00547-5.pdf",
   "fulltext_status": "fulltext",
-  "synced": "2026-11-23",
+  "synced": "2026-11-30",
   "path": "wildfire/2026/teigen-2026-the-mental-health-impacts-of-wildfire-ex-6f6vvexq.md"
  },
  {

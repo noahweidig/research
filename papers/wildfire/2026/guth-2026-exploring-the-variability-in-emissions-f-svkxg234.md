@@ -13,7 +13,6 @@ tags:
 - air quality
 - fuels
 - prescribed fire
-- public health
 - refwright:read:unread
 - united states
 - wildfire
@@ -22,7 +21,7 @@ item_type: journalArticle
 url: https://openalex.org/W7207651163
 source_url: null
 fulltext_status: metadata-only
-synced: '2026-11-23'
+synced: '2026-11-30'
 ---
 
 # Exploring the variability in emissions for broadcast and pile prescribed burns using low-cost sensors

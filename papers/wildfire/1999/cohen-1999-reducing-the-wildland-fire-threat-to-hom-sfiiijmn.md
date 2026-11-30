@@ -9,14 +9,13 @@ tags:
 - WUI
 - fire risk
 - refwright:read:unread
-- urbanization
 - wildfire
 zotero_key: SFIIIJMN
 item_type: journalArticle
 url: https://research.fs.usda.gov/treesearch/5603
 source_url: null
 fulltext_status: metadata-only
-synced: '2026-11-23'
+synced: '2026-11-30'
 ---
 
 # Reducing the wildland fire threat to homes: where and how much?

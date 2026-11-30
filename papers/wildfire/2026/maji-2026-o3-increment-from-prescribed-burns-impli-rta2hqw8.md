@@ -19,7 +19,6 @@ tags:
 - fire regimes
 - fire risk
 - prescribed fire
-- public health
 - refwright:read:unread
 - united states
 - wildfire
@@ -28,7 +27,7 @@ item_type: journalArticle
 url: https://openalex.org/W7224496346
 source_url: null
 fulltext_status: metadata-only
-synced: '2026-11-23'
+synced: '2026-11-30'
 ---
 
 # O3 increment from prescribed burns: implications for air quality and public health in the southeastern United States

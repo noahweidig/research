@@ -13,14 +13,13 @@ tags:
 - WUI
 - fire risk
 - refwright:read:unread
-- urbanization
 - wildfire
 zotero_key: XQLPEMK5
 item_type: journalArticle
 url: https://doi.org/10.1093/jof/102.7.41
 source_url: null
 fulltext_status: metadata-only
-synced: '2026-11-23'
+synced: '2026-11-30'
 ---
 
 # Assessing fire risk in the wildland-urban interface

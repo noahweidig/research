@@ -16,14 +16,13 @@ tags:
 - WUI
 - fire risk
 - refwright:read:unread
-- urbanization
 - wildfire
 zotero_key: YYDASP2Q
 item_type: journalArticle
 url: https://dx.doi.org/10.1088/1748-9326/ab9be5
 source_url: 'unpaywall: https://repositorio.uchile.cl/handle/2250/191071'
 fulltext_status: fulltext
-synced: '2026-11-23'
+synced: '2026-11-30'
 ---
 
 # Evidence-based mapping of the wildland-urban interface to better identify human communities threatened by wildfires

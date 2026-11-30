@@ -11,7 +11,6 @@ doi: 10.1071/WF22025
 tags:
 - air quality
 - prescribed fire
-- public health
 - refwright:read:unread
 - smoke
 - united states
@@ -21,7 +20,7 @@ item_type: journalArticle
 url: https://www.publish.csiro.au/wf/WF22025
 source_url: null
 fulltext_status: metadata-only
-synced: '2026-11-23'
+synced: '2026-11-30'
 ---
 
 # More smoke today for less smoke tomorrow? We need to better understand the public health benefits and costs of prescribed fire

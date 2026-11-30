@@ -5,7 +5,7 @@ year: '2025'
 journal: null
 doi: null
 tags:
-- extremes
+- drought
 - refwright:read:unread
 - software
 - statistics
@@ -14,7 +14,7 @@ item_type: computerProgram
 url: https://cran.r-project.org/web/packages/xgboost/index.html
 source_url: null
 fulltext_status: metadata-only
-synced: '2026-11-23'
+synced: '2026-11-30'
 ---
 
 # xgboost: extreme gradient boosting

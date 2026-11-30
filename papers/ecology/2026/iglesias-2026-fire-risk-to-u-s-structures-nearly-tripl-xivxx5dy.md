@@ -13,10 +13,8 @@ year: '2026'
 journal: Nature Communications
 doi: 10.1038/s41467-026-78904-z
 tags:
-- Natural hazards
 - WUI
 - climate
-- climate change
 - code:available
 - ecology
 - human dimensions
@@ -27,7 +25,7 @@ item_type: journalArticle
 url: https://www.nature.com/articles/s41467-026-78904-z
 source_url: 'unpaywall: https://www.nature.com/articles/s41467-026-78904-z.pdf'
 fulltext_status: fulltext
-synced: '2026-11-23'
+synced: '2026-11-30'
 ---
 
 # Fire risk to U.S. structures nearly triples by mid-century
@@ -752,5 +750,3 @@ Supplementary information The online version contains supplementary material ava
 Nature Communications |  (2026) 17:10960 
 
 16 
-
-

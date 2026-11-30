@@ -11,7 +11,7 @@ journal: Forest Ecology and Management
 doi: 10.1016/j.foreco.2013.09.053
 tags:
 - agriculture
-- longleaf pine
+- pine
 - plant physiology
 - refwright:read:unread
 - soils
@@ -22,7 +22,7 @@ item_type: journalArticle
 url: https://www.sciencedirect.com/science/article/pii/S0378112713006671
 source_url: null
 fulltext_status: metadata-only
-synced: '2026-11-23'
+synced: '2026-11-30'
 ---
 
 # Strong legacy of agricultural land use on soils and understory plant communities in longleaf pine woodlands

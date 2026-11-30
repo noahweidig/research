@@ -6,10 +6,10 @@ year: '2026'
 journal: Chemical Innovation & Technology
 doi: 10.61784/cit3009
 tags:
+- WUI
 - climate
 - refwright:read:unread
 - united states
-- urbanization
 - weather
 - wildfire
 zotero_key: XSTH5RTP
@@ -17,7 +17,7 @@ item_type: journalArticle
 url: https://openalex.org/W7204147142
 source_url: 'unpaywall: https://upubjournals.com/cit/article/download/2681/73'
 fulltext_status: fulltext
-synced: '2026-11-23'
+synced: '2026-11-30'
 ---
 
 # Curbing the trend of global warming and protecting our home planet: causes, impacts, global efforts, and reflections

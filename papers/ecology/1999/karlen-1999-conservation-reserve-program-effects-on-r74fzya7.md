@@ -17,13 +17,14 @@ doi: 10.1080/00224561.1999.12457260
 tags:
 - CRP
 - agriculture
+- fulltext:pdf-missing
 - refwright:read:unread
 zotero_key: R74FZYA7
 item_type: journalArticle
 url: https://www.tandfonline.com/doi/full/10.1080/00224561.1999.12457260
 source_url: null
 fulltext_status: metadata-only
-synced: '2026-11-23'
+synced: '2026-11-30'
 ---
 
 # Conservation reserve program effects on soil quality indicators
