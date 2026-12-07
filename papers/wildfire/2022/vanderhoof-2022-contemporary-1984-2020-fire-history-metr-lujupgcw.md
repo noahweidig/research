@@ -13,7 +13,7 @@ tags:
 - dataset
 - fire regimes
 - human dimensions
-- refwright:read:unread
+- refwright:read:reading
 - remote sensing
 - united states
 - wildfire
@@ -22,7 +22,7 @@ item_type: journalArticle
 url: https://doi.org/10.1071/WF22044
 source_url: null
 fulltext_status: metadata-only
-synced: '2026-11-23'
+synced: '2026-12-07'
 ---
 
 # Contemporary (1984–2020) fire history metrics for the conterminous united states and ecoregional differences by land ownership

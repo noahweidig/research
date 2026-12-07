@@ -1,7 +1,7 @@
 ---
 title: National interagency fire center preparedness levels
 authors:
-- Nifc
+- National Interagency Fire Center
 year: '2024'
 journal: null
 doi: null
@@ -15,7 +15,7 @@ item_type: webpage
 url: https://www.nifc.gov/fire-information/pl-month/01
 source_url: null
 fulltext_status: metadata-only
-synced: '2026-11-23'
+synced: '2026-12-07'
 ---
 
 # National interagency fire center preparedness levels

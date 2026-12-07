@@ -7,14 +7,14 @@ journal: null
 doi: null
 tags:
 - climate
-- refwright:read:unread
+- refwright:read:reading
 - united states
 zotero_key: YKZTZRLH
 item_type: dataset
 url: https://developers.google.com/earth-engine/datasets/catalog/IDAHO_EPSCOR_MACAv2_METDATA
 source_url: null
 fulltext_status: metadata-only
-synced: '2026-11-23'
+synced: '2026-12-07'
 ---
 
 # MACAv2-METDATA: university of idaho, multivariate adaptive constructed analogs applied to global climate models | earth engine data catalog

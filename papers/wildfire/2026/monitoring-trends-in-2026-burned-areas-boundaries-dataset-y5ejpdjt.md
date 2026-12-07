@@ -1,23 +1,23 @@
 ---
-title: Fire occurrence dataset
+title: Burned areas boundaries dataset
 authors:
-- MTBS
+- Monitoring Trends in Burn Severity
 year: '2026'
 journal: null
 doi: null
 tags:
 - dataset
+- fire regimes
 - refwright:read:unread
 - remote sensing
-- united states
 - wildfire
-zotero_key: YYB5886Q
+zotero_key: Y5EJPDJT
 item_type: dataset
 url: https://www.mtbs.gov/direct-download
 source_url: null
 fulltext_status: metadata-only
-synced: '2026-11-23'
+synced: '2026-12-07'
 ---
 
-# Fire occurrence dataset
+# Burned areas boundaries dataset
 

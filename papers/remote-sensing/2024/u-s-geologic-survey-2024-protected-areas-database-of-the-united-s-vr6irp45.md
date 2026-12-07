@@ -1,7 +1,7 @@
 ---
 title: Protected areas database of the United States (PAD-US) 4
 authors:
-- USGS
+- U.S. Geologic Survey
 year: '2024'
 journal: U.S. Geological Survey
 doi: 10.5066/P96WBCHS
@@ -15,7 +15,7 @@ item_type: dataset
 url: https://www.sciencebase.gov/catalog/item/65294599d34e44db0e2ed7cf
 source_url: null
 fulltext_status: metadata-only
-synced: '2026-11-23'
+synced: '2026-12-07'
 ---
 
 # Protected areas database of the United States (PAD-US) 4

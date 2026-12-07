@@ -1048,7 +1048,7 @@
    "path": "papers/wildfire/2022/wadhwani-2022-a-review-of-firebrand-studies-on-generat-6svlh3fc.md",
    "source": null,
    "status": "metadata-only",
-   "zver": 33056
+   "zver": 34543
   },
   "6TNF8MQS": {
    "doi": "10.1016/j.jenvman.2021.112550",
@@ -1118,7 +1118,7 @@
    "path": "papers/policy/1992/u-s-census-bureau-1992-tiger-line-shapefiles-78kc7u7l.md",
    "source": null,
    "status": "metadata-only",
-   "zver": 32974
+   "zver": 34607
   },
   "7C2CWDVW": {
    "doi": "10.1038/s41467-025-56333-8",
@@ -1182,6 +1182,13 @@
    "source": null,
    "status": "metadata-only",
    "zver": 33085
+  },
+  "7IWJJV9V": {
+   "doi": "10.1097/ee9.0000000000000541",
+   "path": "papers/wildfire/2026/song-2026-exposure-to-wildfire-smoke-and-risk-of-m-7iwjjv9v.md",
+   "source": "unpaywall: https://doi.org/10.1097/ee9.0000000000000541",
+   "status": "fulltext",
+   "zver": 34506
   },
   "7K2DPXRP": {
    "doi": "10.1007/978-3-319-52090-2",
@@ -1876,6 +1883,13 @@
    "status": "metadata-only",
    "zver": 33718
   },
+  "ASAWLG83": {
+   "doi": "10.1093/biosci/biy051",
+   "path": "papers/unsorted/2018/wilcox-2018-viewing-woody-plant-encroachment-through-asawlg83.md",
+   "source": null,
+   "status": "metadata-only",
+   "zver": 34589
+  },
   "AT98GUN5": {
    "doi": "10.21105/joss.01686",
    "path": "papers/unsorted/2019/wickham-2019-welcome-to-the-tidyverse-at98gun5.md",
@@ -1974,6 +1988,13 @@
    "status": "metadata-only",
    "zver": 33522
   },
+  "BAX8UB6H": {
+   "doi": "10.2307/1310387",
+   "path": "papers/ecology/1986/knapp-1986-detritus-accumulation-limits-productivit-bax8ub6h.md",
+   "source": null,
+   "status": "metadata-only",
+   "zver": 34590
+  },
   "BC2D34EH": {
    "doi": "10.5194/egusphere-2026-3303",
    "path": "papers/wildfire/2026/stoof-2026-the-netherlands-flooded-by-flames-a-rapi-bc2d34eh.md",
@@ -2071,6 +2092,13 @@
    "source": null,
    "status": "metadata-only",
    "zver": 34347
+  },
+  "BTZIQ8KZ": {
+   "doi": "10.1029/2024EF004520",
+   "path": "papers/ecology/2024/yang-2024-future-climate-change-shifts-the-ranges-btziq8kz.md",
+   "source": null,
+   "status": "metadata-only",
+   "zver": 34591
   },
   "BV5MGGQB": {
    "doi": null,
@@ -2288,6 +2316,13 @@
    "source": null,
    "status": "metadata-only",
    "zver": 34310
+  },
+  "D24XWSJQ": {
+   "doi": null,
+   "path": "papers/wildfire/2026/klimas-2026-prioritizing-fuel-treatments-to-reduce-p-d24xwsjq.md",
+   "source": null,
+   "status": "metadata-only",
+   "zver": 34485
   },
   "D2TS8F87": {
    "doi": "10.1080/00045601003788876",
@@ -2666,6 +2701,27 @@
    "source": null,
    "status": "metadata-only",
    "zver": 32821
+  },
+  "EMBZIBKK": {
+   "doi": "10.1038/s42003-026-11249-x",
+   "path": "papers/climate/2026/idec-2026-community-science-images-reveal-climate-embzibkk.md",
+   "source": "unpaywall: https://www.nature.com/articles/s42003-026-11249-x_reference.pdf",
+   "status": "fulltext",
+   "zver": 34621
+  },
+  "ENZRJSXQ": {
+   "doi": "10.1029/2010JG001506",
+   "path": "papers/ecology/2011/barger-2011-woody-plant-proliferation-in-north-ameri-enzrjsxq.md",
+   "source": null,
+   "status": "metadata-only",
+   "zver": 34586
+  },
+  "EPLKMG22": {
+   "doi": "10.1111/csp2.70393",
+   "path": "papers/unsorted/2026/nessel-2026-what-we-know-about-wildlife-outcomes-of-eplkmg22.md",
+   "source": null,
+   "status": "metadata-only",
+   "zver": 34593
   },
   "EQIJECN6": {
    "doi": "10.2179/0008-7475(2004)069<0297:TEIFOA>2.0.CO;2",
@@ -3654,12 +3710,26 @@
    "status": "metadata-only",
    "zver": 34427
   },
+  "JX6ZNZKV": {
+   "doi": "10.1111/j.1523-1739.2009.01234.x",
+   "path": "papers/ecology/2009/herkert-2009-response-of-bird-populations-to-farmland-jx6znzkv.md",
+   "source": null,
+   "status": "metadata-only",
+   "zver": 34582
+  },
   "JXS5J2RG": {
    "doi": null,
    "path": "papers/climate/2024/google-earth-engine-2024-idaho-epscor-gridmet-jxs5j2rg.md",
    "source": null,
    "status": "metadata-only",
    "zver": 33065
+  },
+  "JY2BGU5L": {
+   "doi": "10.1890/09-0216.1",
+   "path": "papers/ecology/2011/gleason-2011-usda-conservation-program-and-practice-e-jy2bgu5l.md",
+   "source": null,
+   "status": "metadata-only",
+   "zver": 34562
   },
   "K2JNFBCE": {
    "doi": "10.1007/0-387-24091-8_17",
@@ -3817,10 +3887,10 @@
   },
   "KQ6AHPZM": {
    "doi": null,
-   "path": "papers/wildfire/2020/udsa-2020-landfire-2020-elevation-kq6ahpzm.md",
+   "path": "papers/wildfire/2020/u-s-department-of-ag-2020-landfire-2020-elevation-kq6ahpzm.md",
    "source": null,
    "status": "metadata-only",
-   "zver": 32890
+   "zver": 34608
   },
   "KV2MXZ8V": {
    "doi": null,
@@ -3828,6 +3898,13 @@
    "source": null,
    "status": "metadata-only",
    "zver": 30937
+  },
+  "KVVDR22F": {
+   "doi": null,
+   "path": "papers/unsorted/undated/anon-undated-apache-arrow-apache-arrow-is-the-univers-kvvdr22f.md",
+   "source": null,
+   "status": "metadata-only",
+   "zver": 34598
   },
   "KWCCE5IH": {
    "doi": "10.3390/fire9070310",
@@ -3856,6 +3933,13 @@
    "source": null,
    "status": "metadata-only",
    "zver": 33152
+  },
+  "L4ESP4YJ": {
+   "doi": "10.1016/j.rse.2016.12.025",
+   "path": "papers/ecology/2017/wang-2017-mapping-the-dynamics-of-eastern-redcedar-l4esp4yj.md",
+   "source": null,
+   "status": "metadata-only",
+   "zver": 34587
   },
   "L5VAUCC5": {
    "doi": "10.2737/RDS-2025-0032",
@@ -3988,7 +4072,7 @@
    "path": "papers/wildfire/2022/vanderhoof-2022-contemporary-1984-2020-fire-history-metr-lujupgcw.md",
    "source": null,
    "status": "metadata-only",
-   "zver": 33839
+   "zver": 34547
   },
   "LUMR54ZZ": {
    "doi": null,
@@ -4312,6 +4396,13 @@
    "status": "metadata-only",
    "zver": 33080
   },
+  "N6AQ3T9S": {
+   "doi": "10.3390/environments13120668",
+   "path": "papers/wildfire/2026/wang-2026-sem-eds-characterization-of-metals-in-in-n6aq3t9s.md",
+   "source": "unpaywall: https://www.mdpi.com/2076-3298/13/12/668/pdf",
+   "status": "fulltext",
+   "zver": 34596
+  },
   "N82DX2EA": {
    "doi": null,
    "path": "papers/unsorted/2026/anon-2026-arrow-integration-to-apache-arrow-n82dx2ea.md",
@@ -4594,10 +4685,10 @@
   },
   "PG4HP6L9": {
    "doi": null,
-   "path": "papers/remote-sensing/2013/epa-2013-level-iii-ecoregions-of-the-conterminous-pg4hp6l9.md",
+   "path": "papers/remote-sensing/2013/u-s-environmental-pr-2013-level-iii-ecoregions-of-the-conterminous-pg4hp6l9.md",
    "source": null,
    "status": "metadata-only",
-   "zver": 32917
+   "zver": 34610
   },
   "PH3FRKUK": {
    "doi": "10.1007/s00267-003-5197-2",
@@ -5348,6 +5439,13 @@
    "status": "metadata-only",
    "zver": 33347
   },
+  "SDNDIJ5K": {
+   "doi": "10.1016/j.jenvman.2022.117012",
+   "path": "papers/ecology/2023/yang-2023-spatiotemporal-variability-and-key-facto-sdndij5k.md",
+   "source": null,
+   "status": "metadata-only",
+   "zver": 34468
+  },
   "SDXTCRUB": {
    "doi": "10.1007/s10530-020-02308-3",
    "path": "papers/wildfire/2020/ward-2020-effects-of-terrestrial-transport-corrido-sdxtcrub.md",
@@ -5532,10 +5630,10 @@
   },
   "T8MHX97R": {
    "doi": null,
-   "path": "papers/wildfire/2024/nifc-2024-national-interagency-fire-center-prepare-t8mhx97r.md",
+   "path": "papers/wildfire/2024/national-interagency-2024-national-interagency-fire-center-prepare-t8mhx97r.md",
    "source": null,
    "status": "metadata-only",
-   "zver": 32981
+   "zver": 34612
   },
   "TBUAHS3I": {
    "doi": "10.1111/1365-2664.14288",
@@ -5696,7 +5794,7 @@
    "path": "papers/wildfire/2026/national-interagency-2026-interagency-fire-perimeter-history-tw6fb227.md",
    "source": null,
    "status": "metadata-only",
-   "zver": 33423
+   "zver": 34615
   },
   "TWA2WDKA": {
    "doi": "10.3390/fire6050198",
@@ -6071,10 +6169,10 @@
   },
   "VR6IRP45": {
    "doi": "10.5066/P96WBCHS",
-   "path": "papers/remote-sensing/2024/usgs-2024-protected-areas-database-of-the-united-s-vr6irp45.md",
+   "path": "papers/remote-sensing/2024/u-s-geologic-survey-2024-protected-areas-database-of-the-united-s-vr6irp45.md",
    "source": null,
    "status": "metadata-only",
-   "zver": 33553
+   "zver": 34604
   },
   "VU4KT5X6": {
    "doi": "10.1890/06-1128.1",
@@ -6299,6 +6397,13 @@
    "source": "unpaywall: https://joss.theoj.org/papers/10.21105/joss.00772.pdf",
    "status": "fulltext",
    "zver": 33248
+  },
+  "WV4T7X92": {
+   "doi": "10.1017/S1068280500007085",
+   "path": "papers/ecology/2007/hansen-2007-conservation-reserve-program-environment-wv4t7x92.md",
+   "source": null,
+   "status": "metadata-only",
+   "zver": 34594
   },
   "WYIXWEZJ": {
    "doi": "10.3390/land11020161",
@@ -6559,6 +6664,13 @@
    "status": "metadata-only",
    "zver": 34302
   },
+  "Y4CAN52D": {
+   "doi": null,
+   "path": "papers/remote-sensing/2026/zhang-2026-decadal-settlement-dynamics-in-texas-col-y4can52d.md",
+   "source": null,
+   "status": "metadata-only",
+   "zver": 34507
+  },
   "Y4HSADT7": {
    "doi": "10.1038/s41586-018-0411-9",
    "path": "papers/climate/2018/song-2018-global-land-change-from-1982-to-2016-y4hsadt7.md",
@@ -6580,6 +6692,13 @@
    "status": "metadata-only",
    "zver": 33424
   },
+  "Y4XUCUVR": {
+   "doi": "10.1016/j.rse.2017.11.019",
+   "path": "papers/ecology/2018/wang-2018-characterizing-the-encroachment-of-junip-y4xucuvr.md",
+   "source": null,
+   "status": "metadata-only",
+   "zver": 34588
+  },
   "Y52H5NIX": {
    "doi": "10.1111/tgis.12037",
    "path": "papers/policy/2013/zielstra-2013-assessing-the-effect-of-data-imports-on-y52h5nix.md",
@@ -6589,10 +6708,10 @@
   },
   "Y5EJPDJT": {
    "doi": null,
-   "path": "papers/wildfire/2026/mtbs-2026-burned-areas-boundaries-dataset-y5ejpdjt.md",
+   "path": "papers/wildfire/2026/monitoring-trends-in-2026-burned-areas-boundaries-dataset-y5ejpdjt.md",
    "source": null,
    "status": "metadata-only",
-   "zver": 33006
+   "zver": 34620
   },
   "Y5VIDC5N": {
    "doi": "10.1007/978-1-4614-1238-0_3",
@@ -6662,7 +6781,7 @@
    "path": "papers/climate/undated/university-of-califo-undated-macav2-metdata-university-of-idaho-multi-ykztzrlh.md",
    "source": null,
    "status": "metadata-only",
-   "zver": 33525
+   "zver": 34477
   },
   "YLUAFSI9": {
    "doi": null,
@@ -6715,10 +6834,10 @@
   },
   "YYB5886Q": {
    "doi": null,
-   "path": "papers/wildfire/2026/mtbs-2026-fire-occurrence-dataset-yyb5886q.md",
+   "path": "papers/wildfire/2026/monitoring-trends-in-2026-fire-occurrence-dataset-yyb5886q.md",
    "source": null,
    "status": "metadata-only",
-   "zver": 32620
+   "zver": 34617
   },
   "YYDASP2Q": {
    "doi": "10.1088/1748-9326/ab9be5",
@@ -6774,7 +6893,7 @@
    "path": "papers/remote-sensing/2025/zimmer-2025-treemap-2020-conus-a-tree-level-model-of-z85fqp8e.md",
    "source": "unpaywall: https://figshare.com/articles/dataset/TreeMap_2020_CONUS_A_tree-level_model_of_the_forests_of_the_conterminous_United_States_circa_2020/29614463",
    "status": "fulltext",
-   "zver": 33426
+   "zver": 34502
   },
   "Z9F7QHGT": {
    "doi": "10.1080/09640568.2013.875463",

@@ -16,7 +16,7 @@ item_type: dataset
 url: https://www2.census.gov/geo/tiger/
 source_url: null
 fulltext_status: metadata-only
-synced: '2026-11-23'
+synced: '2026-12-07'
 ---
 
 # TIGER/line shapefiles

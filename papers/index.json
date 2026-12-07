@@ -369,6 +369,30 @@
   "path": "climate/2025/wrensford-2025-linking-individual-animal-behavior-to-sp-ltpbpmd3.md"
  },
  {
+  "title": "Community science images reveal climate and phenology drivers of dragonfly body melanism",
+  "authors": [
+   "Idec, Jacob H.",
+   "Bybee, Seth",
+   "Ware, Jessica L.",
+   "Abbott, John",
+   "Kalkman, Vincent J.",
+   "Guralnick, Robert"
+  ],
+  "year": "2026",
+  "journal": "Communications Biology",
+  "doi": "10.1038/s42003-026-11249-x",
+  "tags": [
+   "united states"
+  ],
+  "zotero_key": "EMBZIBKK",
+  "item_type": "journalArticle",
+  "url": "https://openalex.org/W7128444067",
+  "source_url": "unpaywall: https://www.nature.com/articles/s42003-026-11249-x_reference.pdf",
+  "fulltext_status": "fulltext",
+  "synced": "2026-12-07",
+  "path": "climate/2026/idec-2026-community-science-images-reveal-climate-embzibkk.md"
+ },
+ {
   "title": "MACAv2-METDATA: university of idaho, multivariate adaptive constructed analogs applied to global climate models | earth engine data catalog",
   "authors": [
    "University Of California Merced"
@@ -378,7 +402,7 @@
   "doi": null,
   "tags": [
    "climate",
-   "refwright:read:unread",
+   "refwright:read:reading",
    "united states"
   ],
   "zotero_key": "YKZTZRLH",
@@ -386,7 +410,7 @@
   "url": "https://developers.google.com/earth-engine/datasets/catalog/IDAHO_EPSCOR_MACAv2_METDATA",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
+  "synced": "2026-12-07",
   "path": "climate/undated/university-of-califo-undated-macav2-metdata-university-of-idaho-multi-ykztzrlh.md"
  },
  {
@@ -410,6 +434,26 @@
   "fulltext_status": "metadata-only",
   "synced": "2026-11-23",
   "path": "ecology/1981/intermountain-resear-1981-general-technical-report-int-aemqvrmv.md"
+ },
+ {
+  "title": "Detritus accumulation limits productivity of tallgrass prairie: the effects of its plant litter on ecosystem function make the tallgrass prairie unique among north American biomes",
+  "authors": [
+   "Knapp, Alan K.",
+   "Seastedt, T. R."
+  ],
+  "year": "1986",
+  "journal": "Bioscience",
+  "doi": "10.2307/1310387",
+  "tags": [
+   "fulltext:pdf-missing"
+  ],
+  "zotero_key": "BAX8UB6H",
+  "item_type": "journalArticle",
+  "url": "https://doi.org/10.2307/1310387",
+  "source_url": null,
+  "fulltext_status": "metadata-only",
+  "synced": "2026-12-07",
+  "path": "ecology/1986/knapp-1986-detritus-accumulation-limits-productivit-bax8ub6h.md"
  },
  {
   "title": "Government decision making and program performance: the case of the conservation reserve program",
@@ -756,6 +800,31 @@
   "path": "ecology/2006/alston-2006-the-roles-of-habitat-features-disturbanc-e8tsf7ir.md"
  },
  {
+  "title": "Conservation reserve program: environmental benefits update",
+  "authors": [
+   "Hansen, LeRoy T."
+  ],
+  "year": "2007",
+  "journal": "Agricultural and Resource Economics Review",
+  "doi": "10.1017/S1068280500007085",
+  "tags": [
+   "CRP",
+   "environmental benefits",
+   "refwright:read:unread",
+   "soil conservation",
+   "soil productivity",
+   "water quality benefits",
+   "wildlife benefits"
+  ],
+  "zotero_key": "WV4T7X92",
+  "item_type": "journalArticle",
+  "url": "https://www.cambridge.org/core/journals/agricultural-and-resource-economics-review/article/abs/conservation-reserve-program-environmental-benefits-update/14E1EFEC6940AD5C325CE6A85921FCE9",
+  "source_url": null,
+  "fulltext_status": "metadata-only",
+  "synced": "2026-12-07",
+  "path": "ecology/2007/hansen-2007-conservation-reserve-program-environment-wv4t7x92.md"
+ },
+ {
   "title": "Abandonment of agricultural land: an overview of drivers and consequences",
   "authors": [
    "Rey Benayas, J. M.",
@@ -829,6 +898,36 @@
   "fulltext_status": "metadata-only",
   "synced": "2026-11-23",
   "path": "ecology/2008/wickham-2008-temporal-change-in-fragmentation-of-cont-eikifin3.md"
+ },
+ {
+  "title": "Response of bird populations to farmland set-aside programs",
+  "authors": [
+   "Herkert, James R."
+  ],
+  "year": "2009",
+  "journal": "Conservation Biology",
+  "doi": "10.1111/j.1523-1739.2009.01234.x",
+  "tags": [
+   "CRP",
+   "agricultural policy",
+   "agriculture",
+   "biodiversidad en terrenos agr\u00edcolas",
+   "farmland biodiversity",
+   "pol\u00edtica agr\u00edcola",
+   "population trends",
+   "programa de terrenos agr\u00edcolas reservados",
+   "refwright:read:unread",
+   "set-aside land",
+   "tendencias poblacionales",
+   "terreno reservado"
+  ],
+  "zotero_key": "JX6ZNZKV",
+  "item_type": "journalArticle",
+  "url": "https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1523-1739.2009.01234.x",
+  "source_url": null,
+  "fulltext_status": "metadata-only",
+  "synced": "2026-12-07",
+  "path": "ecology/2009/herkert-2009-response-of-bird-populations-to-farmland-jx6znzkv.md"
  },
  {
   "title": "Stand-level wildlife habitat features and biodiversity in southern pine forests: a review",
@@ -986,6 +1085,69 @@
   "fulltext_status": "metadata-only",
   "synced": "2026-11-23",
   "path": "ecology/2010/woudenberg-2010-the-forest-inventory-and-analysis-databa-m3hvsqc3.md"
+ },
+ {
+  "title": "Woody plant proliferation in north American drylands: a synthesis of impacts on ecosystem carbon balance",
+  "authors": [
+   "Barger, Nichole N.",
+   "Archer, Steven R.",
+   "Campbell, John L.",
+   "Huang, Cho-ying",
+   "Morton, Jeffery A.",
+   "Knapp, Alan K."
+  ],
+  "year": "2011",
+  "journal": "Journal of Geophysical Research: Biogeosciences",
+  "doi": "10.1029/2010JG001506",
+  "tags": [
+   "aboveground net primary productivity",
+   "carbon cycle",
+   "ecosystem carbon balance",
+   "north america",
+   "refwright:read:unread",
+   "soil organic carbon",
+   "woody encroachment"
+  ],
+  "zotero_key": "ENZRJSXQ",
+  "item_type": "journalArticle",
+  "url": "https://onlinelibrary.wiley.com/doi/abs/10.1029/2010JG001506",
+  "source_url": null,
+  "fulltext_status": "metadata-only",
+  "synced": "2026-12-07",
+  "path": "ecology/2011/barger-2011-woody-plant-proliferation-in-north-ameri-enzrjsxq.md"
+ },
+ {
+  "title": "USDA conservation program and practice effects on wetland ecosystem services in the prairie pothole region",
+  "authors": [
+   "Gleason, R. A.",
+   "Euliss Jr., N. H.",
+   "Tangen, B. A.",
+   "Laubhan, M. K.",
+   "Browne, B. A."
+  ],
+  "year": "2011",
+  "journal": "Ecological Applications",
+  "doi": "10.1890/09-0216.1",
+  "tags": [
+   "carbon",
+   "conservation",
+   "ecosystem services",
+   "grasslands",
+   "prairie potholes",
+   "refwright:read:unread",
+   "restoration",
+   "sedimentation",
+   "soil erosion",
+   "wetlands",
+   "wildlife"
+  ],
+  "zotero_key": "JY2BGU5L",
+  "item_type": "journalArticle",
+  "url": "https://onlinelibrary.wiley.com/doi/abs/10.1890/09-0216.1",
+  "source_url": null,
+  "fulltext_status": "metadata-only",
+  "synced": "2026-12-07",
+  "path": "ecology/2011/gleason-2011-usda-conservation-program-and-practice-e-jy2bgu5l.md"
  },
  {
   "title": "A brief guide to model selection, multimodel inference and model averaging in behavioural ecology using akaike\u2019s information criterion",
@@ -1488,6 +1650,37 @@
   "path": "ecology/2017/russell-2017-the-rise-of-invasive-species-denialism-jgsrv253.md"
  },
  {
+  "title": "Mapping the dynamics of eastern redcedar encroachment into grasslands during 1984\u20132010 through PALSAR and time series landsat images",
+  "authors": [
+   "Wang, Jie",
+   "Xiao, Xiangming",
+   "Qin, Yuanwei",
+   "Dong, Jinwei",
+   "Geissler, George",
+   "Zhang, Geli",
+   "Cejda, Nicholas",
+   "Alikhani, Brian",
+   "Doughty, Russell B."
+  ],
+  "year": "2017",
+  "journal": "Remote Sensing of Environment",
+  "doi": "10.1016/j.rse.2016.12.025",
+  "tags": [
+   "land cover",
+   "phenology",
+   "refwright:read:unread",
+   "vegetation indices",
+   "woody encroachment"
+  ],
+  "zotero_key": "L4ESP4YJ",
+  "item_type": "journalArticle",
+  "url": "https://www.sciencedirect.com/science/article/pii/S0034425716305041",
+  "source_url": null,
+  "fulltext_status": "metadata-only",
+  "synced": "2026-12-07",
+  "path": "ecology/2017/wang-2017-mapping-the-dynamics-of-eastern-redcedar-l4esp4yj.md"
+ },
+ {
   "title": "Managing fire and biodiversity in the wildland-urban interface: a role for green firebreaks",
   "authors": [
    "Curran, Timothy J.",
@@ -1617,6 +1810,38 @@
   "fulltext_status": "metadata-only",
   "synced": "2026-11-23",
   "path": "ecology/2018/swanston-2018-vulnerability-of-forests-of-the-midwest-2lpkx7em.md"
+ },
+ {
+  "title": "Characterizing the encroachment of juniper forests into sub-humid and semi-arid prairies from 1984 to 2010 using PALSAR and landsat data",
+  "authors": [
+   "Wang, Jie",
+   "Xiao, Xiangming",
+   "Qin, Yuanwei",
+   "Doughty, Russell B.",
+   "Dong, Jinwei",
+   "Zou, Zhenhua"
+  ],
+  "year": "2018",
+  "journal": "Remote Sensing of Environment",
+  "doi": "10.1016/j.rse.2017.11.019",
+  "tags": [
+   "ashe juniper",
+   "biodiversity",
+   "biological invasion",
+   "eastern redcedar",
+   "great plains",
+   "land cover",
+   "phenology",
+   "refwright:read:unread",
+   "vegetation indices"
+  ],
+  "zotero_key": "Y4XUCUVR",
+  "item_type": "journalArticle",
+  "url": "https://www.sciencedirect.com/science/article/pii/S0034425717305680",
+  "source_url": null,
+  "fulltext_status": "metadata-only",
+  "synced": "2026-12-07",
+  "path": "ecology/2018/wang-2018-characterizing-the-encroachment-of-junip-y4xucuvr.md"
  },
  {
   "title": "Recalling open old growth forests in the southeastern mixed forest province of the United States",
@@ -2012,6 +2237,27 @@
   "path": "ecology/2023/schug-2023-the-global-wildland-urban-interface-36vjqspj.md"
  },
  {
+  "title": "Spatiotemporal variability and key factors of evergreen forest encroachment in the southern great plains",
+  "authors": [
+   "Yang, Xuebin",
+   "Xiao, Xiangming",
+   "Zhang, Chenchen"
+  ],
+  "year": "2023",
+  "journal": "Journal of Environmental Management",
+  "doi": "10.1016/j.jenvman.2022.117012",
+  "tags": [
+   "fulltext:check-needed"
+  ],
+  "zotero_key": "SDNDIJ5K",
+  "item_type": "journalArticle",
+  "url": "https://linkinghub.elsevier.com/retrieve/pii/S0301479722025853",
+  "source_url": null,
+  "fulltext_status": "metadata-only",
+  "synced": "2026-12-07",
+  "path": "ecology/2023/yang-2023-spatiotemporal-variability-and-key-facto-sdndij5k.md"
+ },
+ {
   "title": "ranger: a fast implementation of random forests",
   "authors": [],
   "year": "2024",
@@ -2165,6 +2411,34 @@
   "fulltext_status": "metadata-only",
   "synced": "2026-11-30",
   "path": "ecology/2024/usda-fsa-2024-usda-encourages-producers-participating-yluafsi9.md"
+ },
+ {
+  "title": "Future climate change shifts the ranges of major encroaching woody plant species in the southern great plains, USA",
+  "authors": [
+   "Yang, Jia",
+   "Will, Rodney",
+   "Zhai, Lu",
+   "Zou, Chris B."
+  ],
+  "year": "2024",
+  "journal": "Earth's Future",
+  "doi": "10.1029/2024EF004520",
+  "tags": [
+   "eastern redcedar",
+   "grasslands",
+   "habitat suitability",
+   "honey mesquite",
+   "refwright:read:unread",
+   "species distribution model",
+   "vegetation composition"
+  ],
+  "zotero_key": "BTZIQ8KZ",
+  "item_type": "journalArticle",
+  "url": "https://onlinelibrary.wiley.com/doi/abs/10.1029/2024EF004520",
+  "source_url": null,
+  "fulltext_status": "metadata-only",
+  "synced": "2026-12-07",
+  "path": "ecology/2024/yang-2024-future-climate-change-shifts-the-ranges-btziq8kz.md"
  },
  {
   "title": "SOC erosion reduction of the \u201cgrain for green\u201d program on the loess plateau, china",
@@ -2463,7 +2737,7 @@
   "url": "https://www2.census.gov/geo/tiger/",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
+  "synced": "2026-12-07",
   "path": "policy/1992/u-s-census-bureau-1992-tiger-line-shapefiles-78kc7u7l.md"
  },
  {
@@ -3463,7 +3737,7 @@
  {
   "title": "Level III ecoregions of the conterminous united states",
   "authors": [
-   "Epa"
+   "U.S. Environmental Protection Agency"
   ],
   "year": "2013",
   "journal": null,
@@ -3480,8 +3754,8 @@
   "url": "https://www.epa.gov/eco-research/level-iii-and-iv-ecoregions-continental-united-states",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
-  "path": "remote-sensing/2013/epa-2013-level-iii-ecoregions-of-the-conterminous-pg4hp6l9.md"
+  "synced": "2026-12-07",
+  "path": "remote-sensing/2013/u-s-environmental-pr-2013-level-iii-ecoregions-of-the-conterminous-pg4hp6l9.md"
  },
  {
   "title": "Multiscale validation of an operational model of forest inventory attributes developed with constrained remote sensing data",
@@ -3997,7 +4271,7 @@
  {
   "title": "Protected areas database of the United States (PAD-US) 4",
   "authors": [
-   "USGS"
+   "U.S. Geologic Survey"
   ],
   "year": "2024",
   "journal": "U.S. Geological Survey",
@@ -4013,8 +4287,8 @@
   "url": "https://www.sciencebase.gov/catalog/item/65294599d34e44db0e2ed7cf",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
-  "path": "remote-sensing/2024/usgs-2024-protected-areas-database-of-the-united-s-vr6irp45.md"
+  "synced": "2026-12-07",
+  "path": "remote-sensing/2024/u-s-geologic-survey-2024-protected-areas-database-of-the-united-s-vr6irp45.md"
  },
  {
   "title": "Cropland abandonment between 1986 and 2018 across the United States: spatiotemporal patterns and current land uses",
@@ -4106,7 +4380,7 @@
   "tags": [
    "dataset",
    "fia",
-   "refwright:read:unread",
+   "refwright:read:reading",
    "remote sensing",
    "trees",
    "united states"
@@ -4116,7 +4390,7 @@
   "url": "https://www.fs.usda.gov/rds/archive/catalog/RDS-2025-0031",
   "source_url": "unpaywall: https://figshare.com/articles/dataset/TreeMap_2020_CONUS_A_tree-level_model_of_the_forests_of_the_conterminous_United_States_circa_2020/29614463",
   "fulltext_status": "fulltext",
-  "synced": "2026-11-23",
+  "synced": "2026-12-07",
   "path": "remote-sensing/2025/zimmer-2025-treemap-2020-conus-a-tree-level-model-of-z85fqp8e.md"
  },
  {
@@ -4164,6 +4438,31 @@
   "fulltext_status": "fulltext",
   "synced": "2026-11-23",
   "path": "remote-sensing/2026/pompili-2026-evaluating-the-use-of-a-coordinate-based-szxpgj5n.md"
+ },
+ {
+  "title": "Decadal settlement dynamics in texas colonias revealed by remote sensing",
+  "authors": [
+   "Zhang, Yiming",
+   "Scanlon, Bridget R.",
+   "Kyne, Dean",
+   "Stephens, Keri K.",
+   "Porter, Brent",
+   "Dashtian, Hassan",
+   "Lee, Wonhyun"
+  ],
+  "year": "2026",
+  "journal": "Environmental Research Letters",
+  "doi": null,
+  "tags": [
+   "refwright:read:unread"
+  ],
+  "zotero_key": "Y4CAN52D",
+  "item_type": "journalArticle",
+  "url": "https://iopscience.iop.org/article/10.1088/1748-9326/aec618",
+  "source_url": null,
+  "fulltext_status": "metadata-only",
+  "synced": "2026-12-07",
+  "path": "remote-sensing/2026/zhang-2026-decadal-settlement-dynamics-in-texas-col-y4can52d.md"
  },
  {
   "title": "Nonparametric tests against trend",
@@ -5124,6 +5423,32 @@
   "fulltext_status": "fulltext",
   "synced": "2026-11-23",
   "path": "unsorted/2018/l-decke-2018-ggeffects-tidy-data-frames-of-marginal-e-wuwsdffg.md"
+ },
+ {
+  "title": "Viewing woody-plant encroachment through a social\u2013ecological lens",
+  "authors": [
+   "Wilcox, Bradford P",
+   "Birt, Andrew",
+   "Archer, Steven R.",
+   "Fuhlendorf, Samuel D.",
+   "Kreuter, Urs P.",
+   "Sorice, Michael G.",
+   "van Leeuwen, Willem J D",
+   "Zou, Chris B."
+  ],
+  "year": "2018",
+  "journal": "Bioscience",
+  "doi": "10.1093/biosci/biy051",
+  "tags": [
+   "refwright:read:reading"
+  ],
+  "zotero_key": "ASAWLG83",
+  "item_type": "journalArticle",
+  "url": "https://doi.org/10.1093/biosci/biy051",
+  "source_url": null,
+  "fulltext_status": "metadata-only",
+  "synced": "2026-12-07",
+  "path": "unsorted/2018/wilcox-2018-viewing-woody-plant-encroachment-through-asawlg83.md"
  },
  {
   "title": "Privacy-preserving machine learning through data obfuscation",
@@ -6136,6 +6461,36 @@
   "path": "unsorted/2026/kronblad-2026-beyond-the-paper-who-is-the-researcher-w-9zv9hs32.md"
  },
  {
+  "title": "What we know about wildlife outcomes of the conservation reserve program: a meta-analysis",
+  "authors": [
+   "Nessel, Mark P.",
+   "Lassiter, E. V.",
+   "Duchardt, Courtney J.",
+   "Maguire, Karen",
+   "Diffendorfer, J. E.",
+   "Iovanna, Rich",
+   "Loss, Scott R."
+  ],
+  "year": "2026",
+  "journal": "Conservation Science and Practice",
+  "doi": "10.1111/csp2.70393",
+  "tags": [
+   "CRP",
+   "agricultural landscapes",
+   "grassland birds",
+   "meta-analysis",
+   "private-land conservation",
+   "refwright:read:unread"
+  ],
+  "zotero_key": "EPLKMG22",
+  "item_type": "journalArticle",
+  "url": "https://onlinelibrary.wiley.com/doi/abs/10.1111/csp2.70393",
+  "source_url": null,
+  "fulltext_status": "metadata-only",
+  "synced": "2026-12-07",
+  "path": "unsorted/2026/nessel-2026-what-we-know-about-wildlife-outcomes-of-eplkmg22.md"
+ },
+ {
   "title": "Iranophobia in Trump\u2019s Social Media: Corpus-Assisted Critical Discourse Analysis",
   "authors": [
    "Suhaili, Ahmad",
@@ -6176,6 +6531,23 @@
   "fulltext_status": "fulltext",
   "synced": "2026-11-16",
   "path": "unsorted/2026/zimmer-2026-landcast-mosaic-reconstructing-global-po-ybwu6pt5.md"
+ },
+ {
+  "title": "apache/arrow: Apache Arrow is the universal columnar format and multi-language toolbox for fast data interchange and in-memory analytics",
+  "authors": [],
+  "year": null,
+  "journal": null,
+  "doi": null,
+  "tags": [
+   "refwright:read:unread"
+  ],
+  "zotero_key": "KVVDR22F",
+  "item_type": "webpage",
+  "url": "https://github.com/apache/arrow",
+  "source_url": null,
+  "fulltext_status": "metadata-only",
+  "synced": "2026-12-07",
+  "path": "unsorted/undated/anon-undated-apache-arrow-apache-arrow-is-the-univers-kvvdr22f.md"
  },
  {
   "title": "Build software better, together",
@@ -15589,8 +15961,8 @@
  {
   "title": "LANDFIRE 2020 elevation",
   "authors": [
-   "UDSA",
-   "USDOI"
+   "U.S. Department of Agriculture",
+   "U.S. Department of the Interior"
   ],
   "year": "2020",
   "journal": "U.S. Geological Survey",
@@ -15607,8 +15979,8 @@
   "url": "https://www.landfire.gov/version_download.php",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
-  "path": "wildfire/2020/udsa-2020-landfire-2020-elevation-kq6ahpzm.md"
+  "synced": "2026-12-07",
+  "path": "wildfire/2020/u-s-department-of-ag-2020-landfire-2020-elevation-kq6ahpzm.md"
  },
  {
   "title": "Disentangling the role of prefire vegetation vs. burning conditions on fire severity in a large forest fire in SE spain",
@@ -18412,7 +18784,7 @@
    "dataset",
    "fire regimes",
    "human dimensions",
-   "refwright:read:unread",
+   "refwright:read:reading",
    "remote sensing",
    "united states",
    "wildfire"
@@ -18422,7 +18794,7 @@
   "url": "https://doi.org/10.1071/WF22044",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
+  "synced": "2026-12-07",
   "path": "wildfire/2022/vanderhoof-2022-contemporary-1984-2020-fire-history-metr-lujupgcw.md"
  },
  {
@@ -18441,7 +18813,7 @@
   "tags": [
    "WUI",
    "fire behavior",
-   "refwright:read:unread",
+   "refwright:read:reading",
    "wildfire"
   ],
   "zotero_key": "6SVLH3FC",
@@ -18449,7 +18821,7 @@
   "url": "https://www.sciencedirect.com/science/article/pii/S0379711222001515",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
+  "synced": "2026-12-07",
   "path": "wildfire/2022/wadhwani-2022-a-review-of-firebrand-studies-on-generat-6svlh3fc.md"
  },
  {
@@ -20565,6 +20937,28 @@
   "path": "wildfire/2024/morgan-2024-defining-disadvantaged-places-social-bur-y4mwd6fy.md"
  },
  {
+  "title": "National interagency fire center preparedness levels",
+  "authors": [
+   "National Interagency Fire Center"
+  ],
+  "year": "2024",
+  "journal": null,
+  "doi": null,
+  "tags": [
+   "policy",
+   "refwright:read:unread",
+   "suppression",
+   "wildfire"
+  ],
+  "zotero_key": "T8MHX97R",
+  "item_type": "webpage",
+  "url": "https://www.nifc.gov/fire-information/pl-month/01",
+  "source_url": null,
+  "fulltext_status": "metadata-only",
+  "synced": "2026-12-07",
+  "path": "wildfire/2024/national-interagency-2024-national-interagency-fire-center-prepare-t8mhx97r.md"
+ },
+ {
   "title": "Dataset of United States incident management situation reports from 2007 to 2021",
   "authors": [
    "Nguyen, Dung",
@@ -20592,28 +20986,6 @@
   "fulltext_status": "fulltext",
   "synced": "2026-11-23",
   "path": "wildfire/2024/nguyen-2024-dataset-of-united-states-incident-manage-sn6l7whr.md"
- },
- {
-  "title": "National interagency fire center preparedness levels",
-  "authors": [
-   "Nifc"
-  ],
-  "year": "2024",
-  "journal": null,
-  "doi": null,
-  "tags": [
-   "policy",
-   "refwright:read:unread",
-   "suppression",
-   "wildfire"
-  ],
-  "zotero_key": "T8MHX97R",
-  "item_type": "webpage",
-  "url": "https://www.nifc.gov/fire-information/pl-month/01",
-  "source_url": null,
-  "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
-  "path": "wildfire/2024/nifc-2024-national-interagency-fire-center-prepare-t8mhx97r.md"
  },
  {
   "title": "Measuring flammability of crops, pastures, fruit trees, and weeds: a novel tool to fight wildfires in agricultural landscapes",
@@ -24246,6 +24618,34 @@
   "path": "wildfire/2026/khandaker-2026-the-nuclear-climate-nexus-for-net-zero-p-b2pp7mzk.md"
  },
  {
+  "title": "Prioritizing fuel treatments to reduce post-fire debris flow risk in utah",
+  "authors": [
+   "Klimas, Kipling B."
+  ],
+  "year": "2026",
+  "journal": "DIGITAL Commons - USU (Utah State University)",
+  "doi": null,
+  "tags": [
+   "cost-benefit analysis",
+   "erosion risk",
+   "forest management",
+   "fuel treatments",
+   "post-fire debris flow",
+   "prescribed burning",
+   "refwright:read:unread",
+   "united states",
+   "watershed",
+   "wildfire severity"
+  ],
+  "zotero_key": "D24XWSJQ",
+  "item_type": "journalArticle",
+  "url": "https://openalex.org/W7225207300",
+  "source_url": null,
+  "fulltext_status": "metadata-only",
+  "synced": "2026-12-07",
+  "path": "wildfire/2026/klimas-2026-prioritizing-fuel-treatments-to-reduce-p-d24xwsjq.md"
+ },
+ {
   "title": "Who identifies as a \u201cprepper\u201d in the United States?",
   "authors": [
    "Klofstad, Casey",
@@ -25007,6 +25407,52 @@
   "path": "wildfire/2026/molefe-2026-sugarcane-burning-a-systematic-review-of-udjitkgm.md"
  },
  {
+  "title": "Burned areas boundaries dataset",
+  "authors": [
+   "Monitoring Trends in Burn Severity"
+  ],
+  "year": "2026",
+  "journal": null,
+  "doi": null,
+  "tags": [
+   "dataset",
+   "fire regimes",
+   "refwright:read:unread",
+   "remote sensing",
+   "wildfire"
+  ],
+  "zotero_key": "Y5EJPDJT",
+  "item_type": "dataset",
+  "url": "https://www.mtbs.gov/direct-download",
+  "source_url": null,
+  "fulltext_status": "metadata-only",
+  "synced": "2026-12-07",
+  "path": "wildfire/2026/monitoring-trends-in-2026-burned-areas-boundaries-dataset-y5ejpdjt.md"
+ },
+ {
+  "title": "Fire occurrence dataset",
+  "authors": [
+   "Monitoring Trends in Burn Severity"
+  ],
+  "year": "2026",
+  "journal": null,
+  "doi": null,
+  "tags": [
+   "dataset",
+   "refwright:read:unread",
+   "remote sensing",
+   "united states",
+   "wildfire"
+  ],
+  "zotero_key": "YYB5886Q",
+  "item_type": "dataset",
+  "url": "https://www.mtbs.gov/direct-download",
+  "source_url": null,
+  "fulltext_status": "metadata-only",
+  "synced": "2026-12-07",
+  "path": "wildfire/2026/monitoring-trends-in-2026-fire-occurrence-dataset-yyb5886q.md"
+ },
+ {
   "title": "Spatial variation in effectiveness and costs of sagebrush restoration treatments across the western United States",
   "authors": [
    "Monroe, Adrian P.",
@@ -25066,52 +25512,6 @@
   "fulltext_status": "metadata-only",
   "synced": "2026-11-23",
   "path": "wildfire/2026/mora-2026-ash-cover-accelerates-the-mineralization-ck2h69j3.md"
- },
- {
-  "title": "Burned areas boundaries dataset",
-  "authors": [
-   "MTBS"
-  ],
-  "year": "2026",
-  "journal": null,
-  "doi": null,
-  "tags": [
-   "dataset",
-   "fire regimes",
-   "refwright:read:unread",
-   "remote sensing",
-   "wildfire"
-  ],
-  "zotero_key": "Y5EJPDJT",
-  "item_type": "dataset",
-  "url": "https://www.mtbs.gov/direct-download",
-  "source_url": null,
-  "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
-  "path": "wildfire/2026/mtbs-2026-burned-areas-boundaries-dataset-y5ejpdjt.md"
- },
- {
-  "title": "Fire occurrence dataset",
-  "authors": [
-   "MTBS"
-  ],
-  "year": "2026",
-  "journal": null,
-  "doi": null,
-  "tags": [
-   "dataset",
-   "refwright:read:unread",
-   "remote sensing",
-   "united states",
-   "wildfire"
-  ],
-  "zotero_key": "YYB5886Q",
-  "item_type": "dataset",
-  "url": "https://www.mtbs.gov/direct-download",
-  "source_url": null,
-  "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
-  "path": "wildfire/2026/mtbs-2026-fire-occurrence-dataset-yyb5886q.md"
  },
  {
   "title": "Radiogenic isotope variability in contemporary mineral dust across the intermountain west of the United States",
@@ -25202,7 +25602,7 @@
  {
   "title": "Interagency fire perimeter history",
   "authors": [
-   "National Interagency Fire Center (Nifc)"
+   "National Interagency Fire Center"
   ],
   "year": "2026",
   "journal": null,
@@ -25220,7 +25620,7 @@
   "url": "https://data-nifc.opendata.arcgis.com/datasets/nifc::interagencyfireperimeterhistory-all-years-view/about",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
+  "synced": "2026-12-07",
   "path": "wildfire/2026/national-interagency-2026-interagency-fire-perimeter-history-tw6fb227.md"
  },
  {
@@ -26165,6 +26565,48 @@
   "path": "wildfire/2026/slesak-2026-contemporary-silvicultural-practices-in-8kanxj7e.md"
  },
  {
+  "title": "Exposure to wildfire smoke and risk of mortality and hospitalization among hemodialysis patients in the western United States: effect modification by extreme heat events",
+  "authors": [
+   "Song, Hyeonjin",
+   "Sieck, Nicole E.",
+   "Liang, Menglu",
+   "He, Hao",
+   "Ellicott, Evan Andrew",
+   "Remigio, Richard Vico",
+   "He, Xin",
+   "Nguyen, Quynh Camthi",
+   "Liang, Xin-Zhong",
+   "Raimann, Jochen G.",
+   "Usvyat, Len A.",
+   "Maddux, Franklin W.",
+   "Kotanko, Peter",
+   "Sapkota, Amir"
+  ],
+  "year": "2026",
+  "journal": "Environmental Epidemiology",
+  "doi": "10.1097/ee9.0000000000000541",
+  "tags": [
+   "end-stage kidney disease",
+   "environmental epidemiology",
+   "extreme heat",
+   "hemodialysis",
+   "hospitalization risk",
+   "mortality risk",
+   "pm2.5",
+   "refwright:read:unread",
+   "united states",
+   "wildfire",
+   "wildfire smoke"
+  ],
+  "zotero_key": "7IWJJV9V",
+  "item_type": "journalArticle",
+  "url": "https://openalex.org/W7225740253",
+  "source_url": "unpaywall: https://doi.org/10.1097/ee9.0000000000000541",
+  "fulltext_status": "fulltext",
+  "synced": "2026-12-07",
+  "path": "wildfire/2026/song-2026-exposure-to-wildfire-smoke-and-risk-of-m-7iwjjv9v.md"
+ },
+ {
   "title": "Spatially clustered global wildfire trends and their climate, fuel and human drivers (2001\u20132025): a spatio-temporal trend-cluster attribution approach",
   "authors": [
    "Song, Yongze",
@@ -26588,6 +27030,30 @@
   "fulltext_status": "metadata-only",
   "synced": "2026-11-23",
   "path": "wildfire/2026/valeria-2026-spatiotemporal-wildfire-occurrence-burn-b9ghxjt6.md"
+ },
+ {
+  "title": "SEM/EDS Characterization of Metals in Indoor Dust Collected from Surviving Houses near a Wildland\u2013Urban Interface (WUI) Fire",
+  "authors": [
+   "Wang, Zhong-Min",
+   "Wagner, Jeff",
+   "Kumagai, Kazukiyo",
+   "Schick, Suzaynn F."
+  ],
+  "year": "2026",
+  "journal": "Environments",
+  "doi": "10.3390/environments13120668",
+  "tags": [
+   "refwright:read:unread",
+   "urban interface",
+   "wildland urban"
+  ],
+  "zotero_key": "N6AQ3T9S",
+  "item_type": "journalArticle",
+  "url": "https://openalex.org/W7242300971",
+  "source_url": "unpaywall: https://www.mdpi.com/2076-3298/13/12/668/pdf",
+  "fulltext_status": "fulltext",
+  "synced": "2026-12-07",
+  "path": "wildfire/2026/wang-2026-sem-eds-characterization-of-metals-in-in-n6aq3t9s.md"
  },
  {
   "title": "Impact of transported wildfire emissions on urban PM 2.5 and O 3 in queensland, australia",

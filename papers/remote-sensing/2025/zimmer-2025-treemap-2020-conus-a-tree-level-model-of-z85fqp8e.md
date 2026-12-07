@@ -14,7 +14,7 @@ doi: 10.2737/RDS-2025-0031
 tags:
 - dataset
 - fia
-- refwright:read:unread
+- refwright:read:reading
 - remote sensing
 - trees
 - united states
@@ -23,7 +23,7 @@ item_type: dataset
 url: https://www.fs.usda.gov/rds/archive/catalog/RDS-2025-0031
 source_url: 'unpaywall: https://figshare.com/articles/dataset/TreeMap_2020_CONUS_A_tree-level_model_of_the_forests_of_the_conterminous_United_States_circa_2020/29614463'
 fulltext_status: fulltext
-synced: '2026-11-23'
+synced: '2026-12-07'
 ---
 
 # TreeMap 2020 CONUS: a tree-level model of the forests of the conterminous united states circa 2020

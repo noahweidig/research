@@ -1,7 +1,7 @@
 ---
 title: Interagency fire perimeter history
 authors:
-- National Interagency Fire Center (Nifc)
+- National Interagency Fire Center
 year: '2026'
 journal: null
 doi: null
@@ -17,7 +17,7 @@ item_type: dataset
 url: https://data-nifc.opendata.arcgis.com/datasets/nifc::interagencyfireperimeterhistory-all-years-view/about
 source_url: null
 fulltext_status: metadata-only
-synced: '2026-11-23'
+synced: '2026-12-07'
 ---
 
 # Interagency fire perimeter history
