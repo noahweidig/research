@@ -21,7 +21,7 @@ item_type: journalArticle
 url: https://doi.org/10.1071/WF24178
 source_url: null
 fulltext_status: metadata-only
-synced: '2026-11-23'
+synced: '2026-12-15'
 ---
 
 # Burning from the ground up: the structure and impact of prescribed burn associations in the United States

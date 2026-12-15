@@ -11,6 +11,7 @@ year: '2025'
 journal: Nature Communications
 doi: 10.1038/s41467-025-59272-6
 tags:
+- data:available
 - fire regimes
 - forestry
 - refwright:read:reading
@@ -19,7 +20,7 @@ item_type: journalArticle
 url: https://www.nature.com/articles/s41467-025-59272-6
 source_url: 'unpaywall: https://www.nature.com/articles/s41467-025-59272-6.pdf'
 fulltext_status: fulltext
-synced: '2026-11-30'
+synced: '2026-12-15'
 ---
 
 # Global risk of wildfire across timber production systems
@@ -407,5 +408,3 @@ Conceptualization: C.G.B, D.P.E., D.B.L., M.G.H and A.F.A.P. Methods: C.G.B and 
 Nature Communications |  (2025) 16:4204 
 
 8 
-
-

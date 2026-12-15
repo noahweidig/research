@@ -11,7 +11,7 @@ doi: 10.1029/2020EF001910
 tags:
 - climate
 - data:available
-- fire behavior
+- fire regimes
 - refwright:read:unread
 - statistics
 - united states
@@ -21,7 +21,7 @@ item_type: journalArticle
 url: https://onlinelibrary.wiley.com/doi/abs/10.1029/2020EF001910
 source_url: 'unpaywall: https://www.ncbi.nlm.nih.gov/pmc/articles/8243942'
 fulltext_status: fulltext
-synced: '2026-11-23'
+synced: '2026-12-15'
 ---
 
 # Identifying key drivers of wildfires in the contiguous US using machine learning and game theory interpretation

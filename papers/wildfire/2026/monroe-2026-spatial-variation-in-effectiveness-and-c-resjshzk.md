@@ -18,7 +18,7 @@ year: '2026'
 journal: Rangeland Ecology & Management
 doi: 10.1016/j.rama.2026.07.004
 tags:
-- fire behavior
+- fire regimes
 - fuels
 - plant species
 - refwright:read:unread
@@ -29,7 +29,7 @@ item_type: journalArticle
 url: https://openalex.org/W7202384312
 source_url: null
 fulltext_status: metadata-only
-synced: '2026-11-23'
+synced: '2026-12-15'
 ---
 
 # Spatial variation in effectiveness and costs of sagebrush restoration treatments across the western United States

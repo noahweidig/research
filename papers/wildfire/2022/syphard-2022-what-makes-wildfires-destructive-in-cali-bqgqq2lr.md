@@ -11,7 +11,7 @@ journal: Fire
 doi: 10.3390/fire5050133
 tags:
 - WUI
-- fire behavior
+- fire regimes
 - fire risk
 - refwright:read:unread
 - weather
@@ -21,7 +21,7 @@ item_type: journalArticle
 url: https://www.mdpi.com/2571-6255/5/5/133
 source_url: 'unpaywall: https://commons.clarku.edu/faculty_geography/620'
 fulltext_status: fulltext
-synced: '2026-11-23'
+synced: '2026-12-15'
 ---
 
 # What makes wildfires destructive in california?

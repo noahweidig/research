@@ -12,7 +12,7 @@ journal: Fire Safety Journal
 doi: 10.1016/j.firesaf.2022.103674
 tags:
 - WUI
-- fire behavior
+- fire regimes
 - refwright:read:reading
 - wildfire
 zotero_key: 6SVLH3FC
@@ -20,7 +20,7 @@ item_type: journalArticle
 url: https://www.sciencedirect.com/science/article/pii/S0379711222001515
 source_url: null
 fulltext_status: metadata-only
-synced: '2026-12-07'
+synced: '2026-12-15'
 ---
 
 # A review of firebrand studies on generation and transport

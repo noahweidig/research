@@ -7,13 +7,11 @@ journal: Conservation Biology
 doi: 10.1111/j.1523-1739.2009.01234.x
 tags:
 - CRP
-- agricultural policy
+- agricultural
 - agriculture
-- biodiversidad en terrenos agrícolas
 - farmland biodiversity
-- política agrícola
+- policy
 - population trends
-- programa de terrenos agrícolas reservados
 - refwright:read:unread
 - set-aside land
 - tendencias poblacionales
@@ -23,7 +21,7 @@ item_type: journalArticle
 url: https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1523-1739.2009.01234.x
 source_url: null
 fulltext_status: metadata-only
-synced: '2026-12-07'
+synced: '2026-12-15'
 ---
 
 # Response of bird populations to farmland set-aside programs

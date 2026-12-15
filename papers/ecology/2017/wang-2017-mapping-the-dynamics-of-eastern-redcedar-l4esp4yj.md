@@ -24,7 +24,7 @@ item_type: journalArticle
 url: https://www.sciencedirect.com/science/article/pii/S0034425716305041
 source_url: null
 fulltext_status: metadata-only
-synced: '2026-12-07'
+synced: '2026-12-15'
 ---
 
 # Mapping the dynamics of eastern redcedar encroachment into grasslands during 1984–2010 through PALSAR and time series landsat images

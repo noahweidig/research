@@ -14,7 +14,7 @@ year: '2022'
 journal: Ecosphere
 doi: 10.1002/ecs2.4064
 tags:
-- fire behavior
+- fire regimes
 - fuels
 - plant species
 - rangelands
@@ -24,7 +24,7 @@ item_type: journalArticle
 url: https://onlinelibrary.wiley.com/doi/abs/10.1002/ecs2.4064
 source_url: null
 fulltext_status: metadata-only
-synced: '2026-11-23'
+synced: '2026-12-15'
 ---
 
 # Fuel reduction treatments reduce modeled fire intensity in the sagebrush steppe

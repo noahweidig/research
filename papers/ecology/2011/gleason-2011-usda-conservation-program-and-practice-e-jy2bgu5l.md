@@ -13,12 +13,12 @@ tags:
 - carbon
 - conservation
 - ecosystem services
+- erosion risk
 - grasslands
 - prairie potholes
 - refwright:read:unread
 - restoration
 - sedimentation
-- soil erosion
 - wetlands
 - wildlife
 zotero_key: JY2BGU5L
@@ -26,7 +26,7 @@ item_type: journalArticle
 url: https://onlinelibrary.wiley.com/doi/abs/10.1890/09-0216.1
 source_url: null
 fulltext_status: metadata-only
-synced: '2026-12-07'
+synced: '2026-12-15'
 ---
 
 # USDA conservation program and practice effects on wetland ecosystem services in the prairie pothole region

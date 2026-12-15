@@ -19,7 +19,7 @@ item_type: journalArticle
 url: https://doi.org/10.1093/biosci/biy051
 source_url: null
 fulltext_status: metadata-only
-synced: '2026-12-07'
+synced: '2026-12-15'
 ---
 
 # Viewing woody-plant encroachment through a social–ecological lens

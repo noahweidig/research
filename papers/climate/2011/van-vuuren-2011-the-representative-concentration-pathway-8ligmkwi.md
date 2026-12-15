@@ -27,7 +27,7 @@ item_type: journalArticle
 url: https://doi.org/10.1007/s10584-011-0148-z
 source_url: 'unpaywall: https://link.springer.com/content/pdf/10.1007/s10584-011-0148-z.pdf'
 fulltext_status: fulltext
-synced: '2026-11-16'
+synced: '2026-12-15'
 ---
 
 # The representative concentration pathways: an overview
@@ -688,5 +688,3 @@ Climatic Change (2011) 109:5–31
 - Weyant JP, Azar C, Kainuma M, Kejun J, Nakicenovic N, Shukla PR, La Rovere E, Yohe G (2009) Report of 2.6 Versus 2.9 Watts/m2 RCP Evaluation Panel. Integrated Assessment Modeling Consortium 
 
 - Wise M, Calvin K, Thomson A, Clarke L, Bond-Lamberty B, Sands R, Smith SJ, Janetos A, Edmonds J (2009) Implications of limiting CO2 concentrations for land use and energy. Science 324:1183– 1186 
-
-

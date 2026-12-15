@@ -19,7 +19,7 @@ item_type: journalArticle
 url: https://www.sciencedirect.com/science/article/pii/S0378112799002595
 source_url: null
 fulltext_status: metadata-only
-synced: '2026-11-30'
+synced: '2026-12-15'
 ---
 
 # Vegetation composition and structure of southern coastal plain pine forests: an ecological comparison

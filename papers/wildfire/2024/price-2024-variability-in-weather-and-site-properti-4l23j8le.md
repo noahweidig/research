@@ -8,7 +8,7 @@ journal: Journal of Environmental Management
 doi: 10.1016/j.jenvman.2024.120154
 tags:
 - climate
-- fire behavior
+- fire regimes
 - fuels
 - plant species
 - refwright:read:unread
@@ -18,7 +18,7 @@ item_type: journalArticle
 url: https://www.sciencedirect.com/science/article/pii/S0301479724001403
 source_url: null
 fulltext_status: metadata-only
-synced: '2026-11-23'
+synced: '2026-12-15'
 ---
 
 # Variability in weather and site properties affect fuel and fire behavior following fuel treatments in semiarid sagebrush-steppe

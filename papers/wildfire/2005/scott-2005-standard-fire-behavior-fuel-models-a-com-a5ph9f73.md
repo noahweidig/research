@@ -7,7 +7,7 @@ year: '2005'
 journal: 'Gen. Tech. Rep. RMRS-GTR-153. Fort Collins, CO: U.S. Department of Agriculture, Forest Service, Rocky Mountain Research Station. 72 P.'
 doi: 10.2737/RMRS-GTR-153
 tags:
-- fire behavior
+- fire regimes
 - fuels
 - refwright:read:unread
 - statistics
@@ -18,7 +18,7 @@ item_type: journalArticle
 url: https://research.fs.usda.gov/treesearch/9521
 source_url: null
 fulltext_status: metadata-only
-synced: '2026-11-23'
+synced: '2026-12-15'
 ---
 
 # Standard fire behavior fuel models: a comprehensive set for use with rothermel's surface fire spread model

@@ -7,7 +7,7 @@ journal: Fire Safety Journal
 doi: 10.1016/j.firesaf.2017.04.040
 tags:
 - WUI
-- fire behavior
+- fire regimes
 - ignition
 - refwright:read:unread
 - wildfire
@@ -16,7 +16,7 @@ item_type: journalArticle
 url: https://www.sciencedirect.com/science/article/pii/S0379711217303156
 source_url: null
 fulltext_status: metadata-only
-synced: '2026-11-23'
+synced: '2026-12-15'
 ---
 
 # Wildland fire spot ignition by sparks and firebrands

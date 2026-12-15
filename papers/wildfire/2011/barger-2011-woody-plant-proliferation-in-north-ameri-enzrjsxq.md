@@ -11,19 +11,18 @@ year: '2011'
 journal: 'Journal of Geophysical Research: Biogeosciences'
 doi: 10.1029/2010JG001506
 tags:
-- aboveground net primary productivity
-- carbon cycle
-- ecosystem carbon balance
+- carbon
+- fuels
 - north america
 - refwright:read:unread
-- soil organic carbon
+- soil productivity
 - woody encroachment
 zotero_key: ENZRJSXQ
 item_type: journalArticle
 url: https://onlinelibrary.wiley.com/doi/abs/10.1029/2010JG001506
 source_url: null
 fulltext_status: metadata-only
-synced: '2026-12-07'
+synced: '2026-12-15'
 ---
 
 # Woody plant proliferation in north American drylands: a synthesis of impacts on ecosystem carbon balance

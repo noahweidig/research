@@ -8,7 +8,6 @@ year: '2018'
 journal: Ecosphere
 doi: 10.1002/ecs2.2443
 tags:
-- fire behavior
 - fire regimes
 - refwright:read:unread
 - statistics
@@ -20,7 +19,7 @@ item_type: journalArticle
 url: https://esajournals.onlinelibrary.wiley.com/doi/10.1002/ecs2.2443
 source_url: null
 fulltext_status: metadata-only
-synced: '2026-11-23'
+synced: '2026-12-15'
 ---
 
 # Evidence for scale-dependent topographic controls on wildfire spread

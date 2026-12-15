@@ -7,7 +7,7 @@ year: '1947'
 journal: Annals of Mathematical Statistics
 doi: 10.1214/aoms/1177730491
 tags:
-- fire behavior
+- fire regimes
 - refwright:read:unread
 - statistics
 - united states
@@ -16,7 +16,7 @@ item_type: journalArticle
 url: https://projecteuclid.org/journals/annals-of-mathematical-statistics/volume-18/issue-1/On-a-Test-of-Whether-one-of-Two-Random-Variables/10.1214/aoms/1177730491.full
 source_url: null
 fulltext_status: metadata-only
-synced: '2026-11-23'
+synced: '2026-12-15'
 ---
 
 # On a test of whether one of two random variables is stochastically larger than the other

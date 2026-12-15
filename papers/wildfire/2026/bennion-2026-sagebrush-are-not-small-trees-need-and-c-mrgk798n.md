@@ -13,7 +13,6 @@ year: '2026'
 journal: Rangeland Ecology & Management
 doi: 10.1016/j.rama.2026.09.009
 tags:
-- fire behavior
 - fire regimes
 - plant species
 - rangelands
@@ -25,7 +24,7 @@ item_type: journalArticle
 url: https://openalex.org/W7223390064
 source_url: null
 fulltext_status: metadata-only
-synced: '2026-11-23'
+synced: '2026-12-15'
 ---
 
 # Sagebrush are not small trees: need and considerations for improved, uniform burn severity assessment in shrub-steppe rangelands

@@ -13,7 +13,7 @@ item_type: journalArticle
 url: https://doi.org/10.1177/00218863261488837
 source_url: null
 fulltext_status: metadata-only
-synced: '2026-11-23'
+synced: '2026-12-15'
 ---
 
 # Beyond the paper: who is the researcher when generative artificial intelligence (GenAI) does the writing?

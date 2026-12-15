@@ -10,7 +10,6 @@ tags:
 - erosion risk
 - forest management
 - fuel treatments
-- post-fire debris flow
 - prescribed burning
 - refwright:read:unread
 - united states
@@ -21,7 +20,7 @@ item_type: journalArticle
 url: https://openalex.org/W7225207300
 source_url: null
 fulltext_status: metadata-only
-synced: '2026-12-07'
+synced: '2026-12-15'
 ---
 
 # Prioritizing fuel treatments to reduce post-fire debris flow risk in utah

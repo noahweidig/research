@@ -17,7 +17,7 @@ item_type: journalArticle
 url: https://openalex.org/W7128444067
 source_url: 'unpaywall: https://www.nature.com/articles/s42003-026-11249-x_reference.pdf'
 fulltext_status: fulltext
-synced: '2026-12-07'
+synced: '2026-12-15'
 ---
 
 # Community science images reveal climate and phenology drivers of dragonfly body melanism
@@ -444,5 +444,3 @@ This Article in Press is shared early to give you faster access to new research.
 Communications Biology 
 
 Article in Press 
-
-

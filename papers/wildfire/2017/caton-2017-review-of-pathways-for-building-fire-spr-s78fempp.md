@@ -12,7 +12,7 @@ doi: 10.1007/s10694-016-0589-z
 tags:
 - WUI
 - climate
-- fire behavior
+- fire regimes
 - fuels
 - refwright:read:unread
 - wildfire
@@ -21,7 +21,7 @@ item_type: journalArticle
 url: https://doi.org/10.1007/s10694-016-0589-z
 source_url: null
 fulltext_status: metadata-only
-synced: '2026-11-23'
+synced: '2026-12-15'
 ---
 
 # Review of pathways for building fire spread in the wildland urban interface part I: exposure conditions

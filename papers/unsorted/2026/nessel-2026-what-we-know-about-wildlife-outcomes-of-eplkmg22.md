@@ -13,7 +13,7 @@ journal: Conservation Science and Practice
 doi: 10.1111/csp2.70393
 tags:
 - CRP
-- agricultural landscapes
+- agricultural
 - grassland birds
 - meta-analysis
 - private-land conservation
@@ -23,7 +23,7 @@ item_type: journalArticle
 url: https://onlinelibrary.wiley.com/doi/abs/10.1111/csp2.70393
 source_url: null
 fulltext_status: metadata-only
-synced: '2026-12-07'
+synced: '2026-12-15'
 ---
 
 # What we know about wildlife outcomes of the conservation reserve program: a meta-analysis

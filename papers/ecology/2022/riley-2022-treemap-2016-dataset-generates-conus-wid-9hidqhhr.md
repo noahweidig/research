@@ -14,7 +14,7 @@ item_type: journalArticle
 url: https://doi.org/10.1093/jofore/fvac022
 source_url: null
 fulltext_status: metadata-only
-synced: '2026-11-23'
+synced: '2026-12-15'
 ---
 
 # TreeMap 2016 dataset generates CONUS-wide maps of forest characteristics including live basal area, aboveground carbon, and number of trees per acre

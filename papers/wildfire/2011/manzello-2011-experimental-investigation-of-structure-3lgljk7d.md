@@ -12,7 +12,7 @@ doi: 10.1016/j.firesaf.2011.09.003
 tags:
 - WUI
 - economics
-- fire behavior
+- fire regimes
 - ignition
 - refwright:read:unread
 - weather
@@ -22,7 +22,7 @@ item_type: journalArticle
 url: https://www.sciencedirect.com/science/article/pii/S0379711211001275
 source_url: null
 fulltext_status: metadata-only
-synced: '2026-11-30'
+synced: '2026-12-15'
 ---
 
 # Experimental investigation of structure vulnerabilities to firebrand showers

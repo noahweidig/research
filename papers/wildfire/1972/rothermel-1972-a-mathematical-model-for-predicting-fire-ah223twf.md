@@ -7,7 +7,7 @@ journal: null
 doi: 10.2737/INT-RP-115
 tags:
 - WUI
-- fire behavior
+- fire regimes
 - fuels
 - policy
 - refwright:read:unread
@@ -17,7 +17,7 @@ item_type: report
 url: https://research.fs.usda.gov/treesearch/32533
 source_url: null
 fulltext_status: metadata-only
-synced: '2026-11-23'
+synced: '2026-12-15'
 ---
 
 # A mathematical model for predicting fire spread in wildland fuels

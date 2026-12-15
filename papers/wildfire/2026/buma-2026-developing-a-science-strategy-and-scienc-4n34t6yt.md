@@ -63,7 +63,7 @@ item_type: journalArticle
 url: https://doi.org/10.1186/s42408-026-00599-w
 source_url: 'unpaywall: https://link.springer.com/content/pdf/10.1186/s42408-026-00599-w.pdf'
 fulltext_status: fulltext
-synced: '2026-11-23'
+synced: '2026-12-15'
 ---
 
 # Developing a science strategy and science priorities for FireSat, an upcoming high spatial and temporal resolution fire monitoring system
@@ -493,5 +493,3 @@ Page 15 of 15
 ### **Publisher’s Note** 
 
 Springer Nature remains neutral with regard to jurisdictional claims in pub‑ lished maps and institutional affiliations. 
-
-

@@ -17,7 +17,7 @@ item_type: journalArticle
 url: https://www.nature.com/articles/s41598-026-52407-9
 source_url: 'unpaywall: https://doi.org/10.1038/s41598-026-52407-9'
 fulltext_status: fulltext
-synced: '2026-11-23'
+synced: '2026-12-15'
 ---
 
 # Wildfire risk to United States cultural resources

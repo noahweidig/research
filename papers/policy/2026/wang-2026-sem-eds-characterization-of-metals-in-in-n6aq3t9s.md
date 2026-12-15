@@ -9,15 +9,15 @@ year: '2026'
 journal: Environments
 doi: 10.3390/environments13120668
 tags:
+- WUI
 - refwright:read:unread
 - urban interface
-- wildland urban
 zotero_key: N6AQ3T9S
 item_type: journalArticle
 url: https://openalex.org/W7242300971
 source_url: 'unpaywall: https://www.mdpi.com/2076-3298/13/12/668/pdf'
 fulltext_status: fulltext
-synced: '2026-12-07'
+synced: '2026-12-15'
 ---
 
 # SEM/EDS Characterization of Metals in Indoor Dust Collected from Surviving Houses near a Wildland–Urban Interface (WUI) Fire
@@ -459,5 +459,3 @@ _Environments_ **2026** , _13_ , 668
 **Disclaimer/Publisher’s Note:** The statements, opinions and data contained in all publications are solely those of the individual author(s) and contributor(s) and not of MDPI and/or the editor(s). MDPI and/or the editor(s) disclaim responsibility for any injury to people or property resulting from any ideas, methods, instructions or products referred to in the content. 
 
 https://doi.org/10.3390/environments13120668 
-
-

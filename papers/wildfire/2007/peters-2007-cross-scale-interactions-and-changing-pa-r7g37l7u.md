@@ -11,7 +11,7 @@ tags:
 - WUI
 - climate
 - ecology
-- fire behavior
+- fire regimes
 - refwright:read:unread
 - wildfire
 zotero_key: R7G37L7U
@@ -19,7 +19,7 @@ item_type: journalArticle
 url: https://doi.org/10.1007/s10021-007-9055-6
 source_url: null
 fulltext_status: metadata-only
-synced: '2026-11-23'
+synced: '2026-12-15'
 ---
 
 # Cross–scale interactions and changing pattern–process relationships: consequences for system dynamics

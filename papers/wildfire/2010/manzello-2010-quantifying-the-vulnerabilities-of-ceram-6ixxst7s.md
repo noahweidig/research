@@ -11,7 +11,7 @@ doi: 10.1016/j.firesaf.2009.09.002
 tags:
 - WUI
 - economics
-- fire behavior
+- fire regimes
 - fire risk
 - ignition
 - refwright:read:unread
@@ -20,7 +20,7 @@ item_type: journalArticle
 url: https://www.sciencedirect.com/science/article/pii/S0379711209001192
 source_url: null
 fulltext_status: metadata-only
-synced: '2026-11-30'
+synced: '2026-12-15'
 ---
 
 # Quantifying the vulnerabilities of ceramic tile roofing assemblies to ignition during a firebrand attack

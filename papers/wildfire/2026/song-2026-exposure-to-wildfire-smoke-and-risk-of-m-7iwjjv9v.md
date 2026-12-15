@@ -29,13 +29,12 @@ tags:
 - refwright:read:unread
 - united states
 - wildfire
-- wildfire smoke
 zotero_key: 7IWJJV9V
 item_type: journalArticle
 url: https://openalex.org/W7225740253
 source_url: 'unpaywall: https://doi.org/10.1097/ee9.0000000000000541'
 fulltext_status: fulltext
-synced: '2026-12-07'
+synced: '2026-12-15'
 ---
 
 # Exposure to wildfire smoke and risk of mortality and hospitalization among hemodialysis patients in the western United States: effect modification by extreme heat events

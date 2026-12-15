@@ -20,7 +20,7 @@ item_type: journalArticle
 url: https://doi.org/10.1080/11956860.2018.1499282
 source_url: null
 fulltext_status: metadata-only
-synced: '2026-11-30'
+synced: '2026-12-15'
 ---
 
 # Recalling open old growth forests in the southeastern mixed forest province of the United States

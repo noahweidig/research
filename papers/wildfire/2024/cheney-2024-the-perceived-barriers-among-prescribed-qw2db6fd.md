@@ -7,7 +7,7 @@ journal: null
 doi: null
 tags:
 - conservation
-- fire behavior
+- fire regimes
 - policy
 - prescribed fire
 - rangelands
@@ -19,7 +19,7 @@ item_type: thesis
 url: https://hdl.handle.net/2097/44376
 source_url: null
 fulltext_status: metadata-only
-synced: '2026-11-23'
+synced: '2026-12-15'
 ---
 
 # The perceived barriers among prescribed burn association members to burning on kansas grasslands and conservation reserve program lands

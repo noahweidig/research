@@ -9,7 +9,9 @@ journal: Nature Geoscience
 doi: 10.1038/s41561-023-01323-y
 tags:
 - climate
+- code:available
 - conservation
+- data:available
 - environmental impact
 - fire regimes
 - refwright:read:reading
@@ -18,7 +20,7 @@ item_type: journalArticle
 url: https://www.nature.com/articles/s41561-023-01323-y
 source_url: 'unpaywall: https://www.nature.com/articles/s41561-023-01323-y.pdf'
 fulltext_status: fulltext
-synced: '2026-11-30'
+synced: '2026-12-15'
 ---
 
 # Substantial and increasing global losses of timber-producing forest due to wildfires
@@ -484,5 +486,3 @@ https://doi.org/10.1038/s41561-023-01323-y
 For Lesiv et al. the analysis was conducted including all three forestry-related categories (i) logging, clear cuts etc; (ii) Planted forests (rotation > 15 years); and (iii) Plantation forests (rotation ≤ 15 years). Two precautionary reanalyses were conducted, removing first the ‘Planted forests’ category, then removing both ‘Planted forests’ and ‘Plantation forests’ categories. The results are compared with using all three categories from Lesiv et al., as well as with Curtis et al and Schulze et al. Annual trend represents the significance level of the positive annual burn area trend, and is marked with ** (two-sided Mann-Kendall test, 0.001 ≤ p < 0.01) and *** (p < 0.001). 
 
 Nature Geoscience 
-
-

@@ -10,7 +10,7 @@ journal: International Journal of Wildland Fire
 doi: 10.1071/WF18108
 tags:
 - WUI
-- fire behavior
+- fire regimes
 - fuels
 - refwright:read:unread
 - united states
@@ -20,7 +20,7 @@ item_type: journalArticle
 url: http://www.publish.csiro.au/?paper=WF18108
 source_url: null
 fulltext_status: metadata-only
-synced: '2026-11-30'
+synced: '2026-12-15'
 ---
 
 # High wildfire damage in interface communities in california

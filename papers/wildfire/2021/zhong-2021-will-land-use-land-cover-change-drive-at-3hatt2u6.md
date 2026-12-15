@@ -19,7 +19,7 @@ journal: International Journal of Climatology
 doi: 10.1002/joc.7036
 tags:
 - climate
-- fire behavior
+- fire regimes
 - fire risk
 - land cover
 - refwright:read:unread
@@ -31,7 +31,7 @@ item_type: journalArticle
 url: https://onlinelibrary.wiley.com/doi/abs/10.1002/joc.7036
 source_url: null
 fulltext_status: metadata-only
-synced: '2026-11-23'
+synced: '2026-12-15'
 ---
 
 # Will land use land cover change drive atmospheric conditions to become more conducive to wildfires in the United States?

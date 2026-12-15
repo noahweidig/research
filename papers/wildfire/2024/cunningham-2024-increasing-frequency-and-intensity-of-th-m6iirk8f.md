@@ -11,7 +11,7 @@ tags:
 - climate
 - drought
 - ecology
-- fire behavior
+- fire regimes
 - fire risk
 - natural hazards
 - refwright:read:unread
@@ -21,7 +21,7 @@ item_type: journalArticle
 url: https://www.nature.com/articles/s41559-024-02452-2
 source_url: null
 fulltext_status: metadata-only
-synced: '2026-11-30'
+synced: '2026-12-15'
 ---
 
 # Increasing frequency and intensity of the most extreme wildfires on Earth
