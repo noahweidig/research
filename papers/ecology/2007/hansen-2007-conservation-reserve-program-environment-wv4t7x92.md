@@ -12,13 +12,13 @@ tags:
 - soil conservation
 - soil productivity
 - water quality benefits
-- wildlife benefits
+- wildlife
 zotero_key: WV4T7X92
 item_type: journalArticle
 url: https://www.cambridge.org/core/journals/agricultural-and-resource-economics-review/article/abs/conservation-reserve-program-environmental-benefits-update/14E1EFEC6940AD5C325CE6A85921FCE9
 source_url: null
 fulltext_status: metadata-only
-synced: '2026-12-07'
+synced: '2026-12-15'
 ---
 
 # Conservation reserve program: environmental benefits update

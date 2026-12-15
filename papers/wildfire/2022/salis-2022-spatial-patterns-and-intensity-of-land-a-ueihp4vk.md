@@ -20,7 +20,6 @@ journal: Land
 doi: 10.3390/land11111942
 tags:
 - agriculture
-- fire behavior
 - fire regimes
 - fire risk
 - fuels
@@ -33,7 +32,7 @@ item_type: journalArticle
 url: https://www.mdpi.com/2073-445X/11/11/1942
 source_url: 'unpaywall: https://hdl.handle.net/11388/305088'
 fulltext_status: fulltext
-synced: '2026-11-23'
+synced: '2026-12-15'
 ---
 
 # Spatial patterns and intensity of land abandonment drive wildfire hazard and likelihood in Mediterranean agropastoral areas

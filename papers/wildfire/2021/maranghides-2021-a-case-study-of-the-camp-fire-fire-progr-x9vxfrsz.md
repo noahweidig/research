@@ -15,7 +15,7 @@ journal: null
 doi: 10.6028/NIST.TN.2135
 tags:
 - WUI
-- fire behavior
+- fire regimes
 - policy
 - refwright:read:unread
 - wildfire
@@ -24,7 +24,7 @@ item_type: report
 url: https://nvlpubs.nist.gov/nistpubs/TechnicalNotes/NIST.TN.2135.pdf
 source_url: 'unpaywall: https://doi.org/10.6028/nist.tn.2135'
 fulltext_status: fulltext
-synced: '2026-11-23'
+synced: '2026-12-15'
 ---
 
 # A case study of the camp fire – fire progression timeline

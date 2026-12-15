@@ -25,7 +25,7 @@ item_type: journalArticle
 url: https://www.sciencedirect.com/science/article/pii/S0034425717305680
 source_url: null
 fulltext_status: metadata-only
-synced: '2026-12-07'
+synced: '2026-12-15'
 ---
 
 # Characterizing the encroachment of juniper forests into sub-humid and semi-arid prairies from 1984 to 2010 using PALSAR and landsat data

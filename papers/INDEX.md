@@ -1,6 +1,6 @@
 # Paper index
 
-Total: 1001
+Total: 1015
 
 ## climate (16)
 
@@ -23,7 +23,7 @@ Total: 1001
 | 2026 | [Community science images reveal climate and phenology drivers of dragonfly body melanism](climate/2026/idec-2026-community-science-images-reveal-climate-embzibkk.md) | Communications Biology | fulltext |
 | None | [MACAv2-METDATA: university of idaho, multivariate adaptive constructed analogs applied to global climate models / earth engine data catalog](climate/undated/university-of-califo-undated-macav2-metdata-university-of-idaho-multi-ykztzrlh.md) |  | metadata-only |
 
-## ecology (86)
+## ecology (85)
 
 | Year | Title | Journal | Fulltext |
 |---|---|---|---|
@@ -56,7 +56,6 @@ Total: 1001
 | 2010 | [The forest inventory and analysis database: database description and users manual version 4.0 for phase 2](ecology/2010/woudenberg-2010-the-forest-inventory-and-analysis-databa-m3hvsqc3.md) |  | metadata-only |
 | 2011 | [A brief guide to model selection, multimodel inference and model averaging in behavioural ecology using akaike’s information criterion](ecology/2011/symonds-2011-a-brief-guide-to-model-selection-multimo-8q8uhf2x.md) | Behavioral Ecology and Sociobiology | metadata-only |
 | 2011 | [USDA conservation program and practice effects on wetland ecosystem services in the prairie pothole region](ecology/2011/gleason-2011-usda-conservation-program-and-practice-e-jy2bgu5l.md) | Ecological Applications | metadata-only |
-| 2011 | [Woody plant proliferation in north American drylands: a synthesis of impacts on ecosystem carbon balance](ecology/2011/barger-2011-woody-plant-proliferation-in-north-ameri-enzrjsxq.md) | Journal of Geophysical Research: Biogeosciences | metadata-only |
 | 2012 | [A nearest-neighbor imputation approach to mapping tree species over large areas using forest inventory plots and moderate resolution raster data](ecology/2012/wilson-2012-a-nearest-neighbor-imputation-approach-t-um8za58y.md) | Forest Ecology and Management | metadata-only |
 | 2012 | [Fragmentation of forest communities in the eastern United States](ecology/2012/riitters-2012-fragmentation-of-forest-communities-in-t-7ibgvztv.md) | Forest Ecology and Management | metadata-only |
 | 2013 | [Land-cover change in the conterminous united states from 1973 to 2000](ecology/2013/sleeter-2013-land-cover-change-in-the-conterminous-un-lnxn9gvy.md) | Global Environmental Change | metadata-only |
@@ -114,7 +113,7 @@ Total: 1001
 | 2026 | [TreeMap 2020, 2022, and 2023: improved species range mapping in a tree-level forest dataset for the conterminous united states](ecology/2026/riley-2026-treemap-2020-2022-and-2023-improved-spec-a7pbh5tc.md) | Earth System Science Data Discussions | fulltext |
 | 2026 | [Wildfire risk to United States cultural resources](ecology/2026/farnisa-2026-wildfire-risk-to-united-states-cultural-jafcat84.md) | Scientific Reports | fulltext |
 
-## policy (35)
+## policy (37)
 
 | Year | Title | Journal | Fulltext |
 |---|---|---|---|
@@ -151,6 +150,8 @@ Total: 1001
 | 2026 | [Conservation and community: the local economic impacts of the conservation reserve program](policy/2026/liao-2026-conservation-and-community-the-local-eco-qwqbvdld.md) |  | metadata-only |
 | 2026 | [Conservation reserve program (CRP) / farm service agency](policy/2026/usda-ars-2026-conservation-reserve-program-crp-farm-se-8mrxid2d.md) |  | metadata-only |
 | 2026 | [Conservation reserve program: monthly summary – january 2026](policy/2026/usda-fsa-2026-conservation-reserve-program-monthly-sum-viy7mjil.md) |  | metadata-only |
+| 2026 | [HistoWUI-US: Mapping the Wildland-Urban Interface across the conterminous United States at fine spatial granularity from 1985 to 2020](policy/2026/yuyingrencu-2026-histowui-us-mapping-the-wildland-urban-i-juf62a5s.md) | Scientific Data | fulltext |
+| 2026 | [SEM/EDS Characterization of Metals in Indoor Dust Collected from Surviving Houses near a Wildland–Urban Interface (WUI) Fire](policy/2026/wang-2026-sem-eds-characterization-of-metals-in-in-n6aq3t9s.md) | Environments | fulltext |
 | 2026 | [Small area income and poverty estimates (SAIPE) program](policy/2026/us-census-bureau-2026-small-area-income-and-poverty-estimates-kerymtex.md) |  | metadata-only |
 | 2026 | [Toward sustainable land use: exploratory spatial analysis of conservation reserve program participation in the U.S. midwest](policy/2026/ebrahimi-2026-toward-sustainable-land-use-exploratory-irxvtccf.md) | Sustainability | metadata-only |
 
@@ -195,7 +196,7 @@ Total: 1001
 | 2026 | [Evaluating the use of a coordinate-based tensor-product for addressing spatial autocorrelation in shallow landslide susceptibility modelling](remote-sensing/2026/pompili-2026-evaluating-the-use-of-a-coordinate-based-szxpgj5n.md) | Stochastic Environmental Research and Risk Assessment | fulltext |
 | 2026 | [ggspatial: spatial data framework for ggplot2](remote-sensing/2026/anon-2026-ggspatial-spatial-data-framework-for-ggp-5uu7f9jb.md) |  | metadata-only |
 
-## unsorted (95)
+## unsorted (97)
 
 | Year | Title | Journal | Fulltext |
 |---|---|---|---|
@@ -234,6 +235,7 @@ Total: 1001
 | 2013 | [Collinearity: a review of methods to deal with it and a simulation study evaluating their performance](unsorted/2013/dormann-2013-collinearity-a-review-of-methods-to-deal-5ietarqu.md) | Ecography | metadata-only |
 | 2013 | [Opportunities and challenges to implementing bird conservation on private lands](unsorted/2013/ciuzio-2013-opportunities-and-challenges-to-implemen-xas6fv2e.md) | Wildlife Society Bulletin | metadata-only |
 | 2014 | [Individual tree diameter, height, and volume functions for longleaf pine](unsorted/2014/gonzalez-benecke-2014-individual-tree-diameter-height-and-volu-hb28jzep.md) | Forest Science | metadata-only |
+| 2014 | [Model selection for ecologists: the worldviews of AIC and BIC](unsorted/2014/aho-2014-model-selection-for-ecologists-the-world-nuvn8bzm.md) | Ecology | metadata-only |
 | 2016 | [ggplot2: elegant graphics for data analysis](unsorted/2016/wickham-2016-ggplot2-elegant-graphics-for-data-analys-2qammb7k.md) |  | metadata-only |
 | 2017 | [The US conservation reserve program: the evolution of an enrollment mechanism](unsorted/2017/hellerstein-2017-the-us-conservation-reserve-program-the-v4v79q88.md) | Land Use Policy | metadata-only |
 | 2017 | [glmmTMB balances speed and flexibility among packages for zero-inflated generalized linear mixed modeling](unsorted/2017/brooks-2017-glmmtmb-balances-speed-and-flexibility-a-6a9b9m3i.md) | R Journal | fulltext |
@@ -261,6 +263,7 @@ Total: 1001
 | 2023 | [Pathways to conservation persistence: psychosocial drivers of durable grasslands following the conservation reserve program](unsorted/2023/barnes-2023-pathways-to-conservation-persistence-psy-g8ivz7j6.md) | Journal of Soil and Water Conservation | metadata-only |
 | 2023 | [R: a language and environment for statistical computing](unsorted/2023/anon-2023-r-a-language-and-environment-for-statist-639a4mwq.md) |  | metadata-only |
 | 2023 | [RStudio: integrated development environment for R](unsorted/2023/anon-2023-rstudio-integrated-development-environme-5gnmkku4.md) |  | metadata-only |
+| 2023 | [Rangeland Analysis Platform: Monitor rangelands across the USA](unsorted/2023/anon-2023-rangeland-analysis-platform-monitor-rang-xxp3ds5m.md) | United States Department of Agriculture | metadata-only |
 | 2023 | [migest: methods for the indirect estimation of bilateral migration](unsorted/2023/anon-2023-migest-methods-for-the-indirect-estimati-r62esgbg.md) |  | metadata-only |
 | 2023 | [tidyverse: easily install and load the 'tidyverse'](unsorted/2023/anon-2023-tidyverse-easily-install-and-load-the-ti-mzfk76yk.md) |  | metadata-only |
 | 2023 | [trend: non-parametric trend tests and change-point detection](unsorted/2023/anon-2023-trend-non-parametric-trend-tests-and-cha-t2bymvxb.md) |  | metadata-only |
@@ -295,7 +298,7 @@ Total: 1001
 | None | [VII. Note on regression and inheritance in the case of two parents](unsorted/undated/pearson-undated-vii-note-on-regression-and-inheritance-i-qx7ivbnp.md) | Proceedings of the Royal Society of London | metadata-only |
 | None | [apache/arrow: Apache Arrow is the universal columnar format and multi-language toolbox for fast data interchange and in-memory analytics](unsorted/undated/anon-undated-apache-arrow-apache-arrow-is-the-univers-kvvdr22f.md) |  | metadata-only |
 
-## wildfire (733)
+## wildfire (744)
 
 | Year | Title | Journal | Fulltext |
 |---|---|---|---|
@@ -309,6 +312,7 @@ Total: 1001
 | 1983 | [Site susceptibility to invasion by the exotic tree melaleuca quinquenervia in southern florida](wildfire/1983/myers-1983-site-susceptibility-to-invasion-by-the-e-c222kchn.md) | Journal of Applied Ecology | metadata-only |
 | 1986 | [Modeling postfire conifer mortality for long-range planning](wildfire/1986/peterson-1986-modeling-postfire-conifer-mortality-for-fllss2pv.md) | Environmental Management | metadata-only |
 | 1988 | [Fire protection in the urban/wildland interface: who plays what role?](wildfire/1988/bradshaw-1988-fire-protection-in-the-urban-wildland-in-xj65namh.md) | Fire Technology | metadata-only |
+| 1989 | [Do one percent of the forest fires cause ninety-nine percent of the damage?](wildfire/1989/strauss-1989-do-one-percent-of-the-forest-fires-cause-h5tm8j9r.md) | Forest Science | metadata-only |
 | 1990 | [Managing southern pine plantations for wildlife](wildfire/1990/thill-1990-managing-southern-pine-plantations-for-w-jd25fj77.md) | In: Proceedings of XlXth IUFRO World Congress; 1990 August 5-11; Montreal, Canada. Montreal, Canada: Canadian International Union of Forestry Research Organizations: Vol. 1, 58-68 | metadata-only |
 | 1990 | [The wildland-urban interface: paradise or battleground?](wildfire/1990/davis-1990-the-wildland-urban-interface-paradise-or-wfgbihge.md) | Journal of Forestry | metadata-only |
 | 1992 | [Epidemiology theory and disturbance spread on landscapes](wildfire/1992/o-neill-1992-epidemiology-theory-and-disturbance-spre-rqknbriw.md) | Landscape Ecology | metadata-only |
@@ -349,6 +353,7 @@ Total: 1001
 | 2004 | [The effect of blurred plot coordinates on interpolating forest biomass: a case study](wildfire/2004/coulston-2004-the-effect-of-blurred-plot-coordinates-o-5anudggh.md) | In: Proceedings of the Joint Meeting of the 15th Annual Conference of the International Environmetrics Society and the 6th International Symposium on Spatial Accuracy Assessment in Natural Resources and Environmental Sciences. | metadata-only |
 | 2005 | [Characterizing wildfire regimes in the United States](wildfire/2005/malamud-2005-characterizing-wildfire-regimes-in-the-u-wmv26vcx.md) | Proceedings of the National Academy of Sciences | fulltext |
 | 2005 | [Dry forests and wildland fires of the inland northwest USA: contrasting the landscape ecology of the pre-settlement and modern eras](wildfire/2005/hessburg-2005-dry-forests-and-wildland-fires-of-the-in-r6nye7bx.md) | Forest Ecology and Management | metadata-only |
+| 2005 | [Federal forest-fire policy in the United States](wildfire/2005/stephens-2005-federal-forest-fire-policy-in-the-united-d7cjgweq.md) | Ecological Applications | metadata-only |
 | 2005 | [Goals, obstacles and effective strategies of wildfire mitigation programs in the wildland–urban interface](wildfire/2005/reams-2005-goals-obstacles-and-effective-strategies-5dze94r5.md) | Forest Policy and Economics | metadata-only |
 | 2005 | [Landscape ecology: what is the state of the science?](wildfire/2005/turner-2005-landscape-ecology-what-is-the-state-of-t-mcrv5whp.md) | Annual Review of Ecology, Evolution, and Systematics | metadata-only |
 | 2005 | [Rainfall, land use and woody vegetation cover change in semi-arid australian savanna](wildfire/2005/fensham-2005-rainfall-land-use-and-woody-vegetation-c-ndmwuinb.md) | Journal of Ecology | metadata-only |
@@ -424,6 +429,7 @@ Total: 1001
 | 2011 | [Synthesis of knowledge of extreme fire behavior: volume I for fire managers](wildfire/2011/werth-2011-synthesis-of-knowledge-of-extreme-fire-b-edjne82p.md) | Gen. Tech. Rep. PNW-GTR-854. Portland, OR: U.S. Department of Agriculture, Forest Service, Pacific Northwest Research Station. 144 P. | fulltext |
 | 2011 | [Wildland fire risk and social vulnerability in the southeastern United States: an exploratory spatial data analysis approach](wildfire/2011/gaither-2011-wildland-fire-risk-and-social-vulnerabil-q2cy8kcy.md) | Forest Policy and Economics | metadata-only |
 | 2011 | [Woody exotic plant invasions and fire: reciprocal impacts and consequences for native ecosystems](wildfire/2011/mandle-2011-woody-exotic-plant-invasions-and-fire-re-9qg9x37k.md) | Biological Invasions | metadata-only |
+| 2011 | [Woody plant proliferation in north American drylands: a synthesis of impacts on ecosystem carbon balance](wildfire/2011/barger-2011-woody-plant-proliferation-in-north-ameri-enzrjsxq.md) | Journal of Geophysical Research: Biogeosciences | metadata-only |
 | 2012 | [A comparison of statistical downscaling methods suited for wildfire applications](wildfire/2012/abatzoglou-2012-a-comparison-of-statistical-downscaling-ctn59ipp.md) | International Journal of Climatology | metadata-only |
 | 2012 | [A comprehensive guide to fuel management practices for dry mixed conifer forests in the northwestern United States](wildfire/2012/jain-2012-a-comprehensive-guide-to-fuel-management-8ki8ehwz.md) | JFSP Synthesis Reports | metadata-only |
 | 2012 | [A review of recent advances in risk analysis for wildfire management](wildfire/2012/miller-2012-a-review-of-recent-advances-in-risk-anal-3m8qa376.md) | International Journal of Wildland Fire | metadata-only |
@@ -480,6 +486,7 @@ Total: 1001
 | 2014 | [Southern great plains wildfire outbreaks](wildfire/2014/lindley-2014-southern-great-plains-wildfire-outbreaks-k358c3it.md) | E-Journal of Severe Storms Meteorology | fulltext |
 | 2014 | [Temperate and boreal forest mega-fires: characteristics and challenges](wildfire/2014/stephens-2014-temperate-and-boreal-forest-mega-fires-c-fmv7bari.md) | Frontiers in Ecology and the Environment | metadata-only |
 | 2014 | [The role of defensible space for residential structure protection during wildfires](wildfire/2014/syphard-2014-the-role-of-defensible-space-for-residen-2utx2gzx.md) | International Journal of Wildland Fire | metadata-only |
+| 2014 | [Wildfire selectivity for land cover type: does size matter?](wildfire/2014/barros-2014-wildfire-selectivity-for-land-cover-type-j79gr3ck.md) | PLOS One | fulltext |
 | 2015 | [A growing importance of large fires in conterminous united states during 1984–2012](wildfire/2015/yang-2015-a-growing-importance-of-large-fires-in-c-hzdtbgfg.md) | Journal of Geophysical Research: Biogeosciences | metadata-only |
 | 2015 | [A review of wildland fire smartphone applications: a classification study from Australia, USA, canada and South Africa](wildfire/2015/kulemeka-2015-a-review-of-wildland-fire-smartphone-app-lxgkr7rd.md) | International Journal of Emergency Services | metadata-only |
 | 2015 | [Benefits and limitations of using standard forest inventory and analysis data to describe the extent of a catastrophic weather event](wildfire/2015/randolph-2015-benefits-and-limitations-of-using-standa-35hnfa54.md) |  | metadata-only |
@@ -933,15 +940,18 @@ Total: 1001
 | 2026 | [Exploring the variability in emissions for broadcast and pile prescribed burns using low-cost sensors](wildfire/2026/guth-2026-exploring-the-variability-in-emissions-f-svkxg234.md) | Atmosphere | metadata-only |
 | 2026 | [Exposure to wildfire smoke and risk of mortality and hospitalization among hemodialysis patients in the western United States: effect modification by extreme heat events](wildfire/2026/song-2026-exposure-to-wildfire-smoke-and-risk-of-m-7iwjjv9v.md) | Environmental Epidemiology | fulltext |
 | 2026 | [Factors affecting wildfire suppression costs in the United States: a systematic review](wildfire/2026/qadir-2026-factors-affecting-wildfire-suppression-c-6hza65h5.md) | Forestry Economics Review | metadata-only |
+| 2026 | [Few Fires, Most Acres: Ignition Source, Conditions and Policy Targeting in New Jersey's 2025 Wildfire Season](wildfire/2026/gupta-2026-few-fires-most-acres-ignition-source-con-xb99ihxi.md) | Zenodo (CERN European Organization for Nuclear Research) | metadata-only |
 | 2026 | [Fire history and atmospheric drying jointly control forest reburn severity](wildfire/2026/bitters-2026-fire-history-and-atmospheric-drying-join-2uqebrja.md) | Fire Ecology | fulltext |
 | 2026 | [Fire occurrence dataset](wildfire/2026/monitoring-trends-in-2026-fire-occurrence-dataset-yyb5886q.md) |  | metadata-only |
 | 2026 | [Fire-adapted natural climate solutions to reduce wildfire emissions in US forests](wildfire/2026/truettner-2026-fire-adapted-natural-climate-solutions-t-yildwp59.md) | Bioscience | metadata-only |
+| 2026 | [Fire-enhanced soil water repellency in forests: Multifactorial controls and the dominant predictive role of soil organic carbon](wildfire/2026/he-2026-fire-enhanced-soil-water-repellency-in-f-ew74v66t.md) | Geoderma | metadata-only |
 | 2026 | [FireGen: quantifying wildfire risk by simulation](wildfire/2026/hineman-2026-firegen-quantifying-wildfire-risk-by-sim-4jdeapqs.md) | arXiv (Cornell University) | metadata-only |
 | 2026 | [Fires of unusual size: future of extreme and emerging wildfire in a warming united states (2020–2060)](wildfire/2026/stephens-2026-fires-of-unusual-size-future-of-extreme-i3a2ztv3.md) | Fire | metadata-only |
 | 2026 | [Flood-wildfire co-occurrence risks disrupt global staple food trade and erode SDG progress](wildfire/2026/huan-2026-flood-wildfire-co-occurrence-risks-disru-kq2su56r.md) | npj Science of Food | fulltext |
 | 2026 | [Forecast lead time and the timing of crew deployment for weather-driven power outages using AI weather models](wildfire/2026/golkar-2026-forecast-lead-time-and-the-timing-of-cre-fzuezar9.md) | arXiv (Cornell University) | metadata-only |
 | 2026 | [Forecasting lives lost to climate change: a precautionary empirical framework for climate-related mortality](wildfire/2026/howard-2026-forecasting-lives-lost-to-climate-change-gwq7gv33.md) |  | fulltext |
 | 2026 | [Forest canopy height change due to demographic and allometric shifts](wildfire/2026/lichstein-2026-forest-canopy-height-change-due-to-demog-rvau8pam.md) | bioRxiv (Cold Spring Harbor Laboratory) | fulltext |
+| 2026 | [Forest fuel reduction treatments limit fire spread and severity, but effectiveness declines with age and fire-conducive weather in the western United States](wildfire/2026/mcfarland-2026-forest-fuel-reduction-treatments-limit-f-6wv2wt6v.md) | Fire Ecology | fulltext |
 | 2026 | [From drying to frying: drought and fire as interacting drivers of vegetation change in piñon-juniper-oak forests of the chisos mountains, big bend national park, USA](wildfire/2026/poulos-2026-from-drying-to-frying-drought-and-fire-a-424wnchm.md) | Fire Ecology | fulltext |
 | 2026 | [Fueling the fire: predicting cogongrass (imperata cylindrica) impacts on fire behavior across environmental and seasonal gradients](wildfire/2026/ivory-ii-2026-fueling-the-fire-predicting-cogongrass-i-kdfwwpzr.md) | Fire Ecology | fulltext |
 | 2026 | [Future wildfire risk to population and property in the contiguous US: a scenario-based assessment](wildfire/2026/ma-2026-future-wildfire-risk-to-population-and-p-ppnjqnh5.md) | Environmental Research Communications | metadata-only |
@@ -960,6 +970,8 @@ Total: 1001
 | 2026 | [Influence of natural and anthropogenic forcings on western US winter fire weather and the 2025 los angeles wildfires](wildfire/2026/srivastava-2026-influence-of-natural-and-anthropogenic-f-mwxa5ibd.md) | Environmental Research Letters | metadata-only |
 | 2026 | [Influence of transboundary wildfire smoke on fine particulate matter concentrations at south texas border schools](wildfire/2026/pinakana-2026-influence-of-transboundary-wildfire-smok-xgzj5278.md) | npj CLEAN Air | fulltext |
 | 2026 | [Institutionalizing preparedness: from federal civil defense in the United States to local emergency management in california (1800–1980s)](wildfire/2026/melgarejo-2026-institutionalizing-preparedness-from-fed-uiipgszu.md) | Journal of Policy History | fulltext |
+| 2026 | [Integrating Earth Observations into a Total Economic Value Framework to Evaluate Fire Treatments in Longleaf Pine Forest](wildfire/2026/walker-2026-integrating-earth-observations-into-a-to-v2k8dkcd.md) | Environmental Research Communications | metadata-only |
+| 2026 | [Interactive effects of forest thinning, wildfire, and drought: ECOSTRESS land surface temperature changes in varying vegetation types](wildfire/2026/ozment-2026-interactive-effects-of-forest-thinning-w-3bwqmq4r.md) | Landscape Ecology | fulltext |
 | 2026 | [Interagency fire perimeter history](wildfire/2026/national-interagency-2026-interagency-fire-perimeter-history-tw6fb227.md) |  | metadata-only |
 | 2026 | [Is wildfire planning evolving to support communities? Taking stock of 20 years of community wildfire protection plans in the state of colorado, united states](wildfire/2026/brousseau-2026-is-wildfire-planning-evolving-to-support-fphxuk3f.md) | Socio-Ecological Practice Research | fulltext |
 | 2026 | [Land-atmosphere feedback amplifies circulation-dominant fire weather risk over eastern siberia](wildfire/2026/bai-2026-land-atmosphere-feedback-amplifies-circu-egreqwue.md) | Communications Earth & Environment | fulltext |
@@ -989,18 +1001,19 @@ Total: 1001
 | 2026 | [Regional differences in infilling and land-use conversion characterize woody cover increases across the eastern United States](wildfire/2026/ivey-2026-regional-differences-in-infilling-and-la-rccrger8.md) | Forest Ecology and Management | metadata-only |
 | 2026 | [Rekindling fire: the resurgence and challenges of prescribed fire culture in texas](wildfire/2026/brooke-2026-rekindling-fire-the-resurgence-and-chall-9aeii2qk.md) | Rangelands | metadata-only |
 | 2026 | [Residential structure survivability to large wildfires in the United States](wildfire/2026/kumar-2026-residential-structure-survivability-to-l-he3grj8f.md) | Earth's Future | fulltext |
-| 2026 | [SEM/EDS Characterization of Metals in Indoor Dust Collected from Surviving Houses near a Wildland–Urban Interface (WUI) Fire](wildfire/2026/wang-2026-sem-eds-characterization-of-metals-in-in-n6aq3t9s.md) | Environments | fulltext |
 | 2026 | [Sagebrush are not small trees: need and considerations for improved, uniform burn severity assessment in shrub-steppe rangelands](wildfire/2026/bennion-2026-sagebrush-are-not-small-trees-need-and-c-mrgk798n.md) | Rangeland Ecology & Management | metadata-only |
 | 2026 | [Seasonal prediction of springtime tornado activity in the United States using a hybrid model](wildfire/2026/graber-2026-seasonal-prediction-of-springtime-tornad-2egw859u.md) | Weather and Climate Dynamics | fulltext |
 | 2026 | [Snow-eater heat waves of the western United States](wildfire/2026/rhoades-2026-snow-eater-heat-waves-of-the-western-uni-w5fnjsbb.md) | Science Advances | fulltext |
 | 2026 | [Spatial and temporal wildfire variations within the mid zambezi protected areas](wildfire/2026/chakuya-2026-spatial-and-temporal-wildfire-variations-isxnbw5t.md) | Sustainable Environment | metadata-only |
 | 2026 | [Spatial variation in effectiveness and costs of sagebrush restoration treatments across the western United States](wildfire/2026/monroe-2026-spatial-variation-in-effectiveness-and-c-resjshzk.md) | Rangeland Ecology & Management | metadata-only |
+| 2026 | [Spatial wildfire occurrence data for the United States, 1992-2024 [FPA_FOD_20260615]](wildfire/2026/short-2026-spatial-wildfire-occurrence-data-for-the-sfxztljc.md) |  | metadata-only |
 | 2026 | [Spatially clustered global wildfire trends and their climate, fuel and human drivers (2001–2025): a spatio-temporal trend-cluster attribution approach](wildfire/2026/song-2026-spatially-clustered-global-wildfire-tren-ncib9pru.md) | Geography and Sustainability | metadata-only |
 | 2026 | [Spatially interpolated non-smoke and smoke PM2.5 concentrations for the US from 2006-2024](wildfire/2026/jeffrey-2026-spatially-interpolated-non-smoke-and-smo-8gfsrckq.md) | Zenodo (CERN European Organization for Nuclear Research) | metadata-only |
 | 2026 | [Spatiotemporal wildfire occurrence, burn severity and early post-fire vegetation recovery in a tropical andean landscape: quilanga, southern Ecuador](wildfire/2026/valeria-2026-spatiotemporal-wildfire-occurrence-burn-b9ghxjt6.md) | Trees, Forests and People | metadata-only |
 | 2026 | [State of wildfires 2025–2026](wildfire/2026/burton-2026-state-of-wildfires-2025-2026-wk4seg6x.md) | Earth System Science Data | fulltext |
 | 2026 | [States strip local governments of authority to govern causing some rural communities to suffer](wildfire/2026/centner-2026-states-strip-local-governments-of-author-i8p8hfrm.md) | UKnowledge (University of Kentucky) | metadata-only |
 | 2026 | [Sugarcane burning: a systematic review of emissions, monitoring approaches, and environmental and health impacts](wildfire/2026/molefe-2026-sugarcane-burning-a-systematic-review-of-udjitkgm.md) | Frontiers in Environmental Science | fulltext |
+| 2026 | [The Fire Paradox: A Risk Versus Risk Perspective on Collective Efficacy, Emotional Responses, and Prescribed Fire Support](wildfire/2026/leong-2026-the-fire-paradox-a-risk-versus-risk-pers-mxicnc4f.md) | Risk Analysis | metadata-only |
 | 2026 | [The July 2026 wildfires in Canada and their transboundary smoke problem](wildfire/2026/seydi-2026-the-july-2026-wildfires-in-canada-and-th-3fbqgbgk.md) |  | fulltext |
 | 2026 | [The Netherlands flooded by flames: a rapid-response analysis of the apr/may 2026 simultaneous wildfire events](wildfire/2026/stoof-2026-the-netherlands-flooded-by-flames-a-rapi-bc2d34eh.md) |  | fulltext |
 | 2026 | [The eco-affective health assessment protocol: a standardized multimodal instrument battery for measuring affective, cognitive, and functional responses to environmental change](wildfire/2026/marques-2026-the-eco-affective-health-assessment-prot-i7b23k76.md) | Frontiers in Cognition | fulltext |
@@ -1025,6 +1038,7 @@ Total: 1001
 | 2026 | [Wildfire and severe drought effects on conservation reserve program (CRP) persistence](wildfire/2026/gharib-2026-wildfire-and-severe-drought-effects-on-c-9g52sjc5.md) |  | metadata-only |
 | 2026 | [Wildfire contributions to prenatal PM2.5 exposure in the contiguous united states, 2003–2019](wildfire/2026/liang-2026-wildfire-contributions-to-prenatal-pm2-5-p82gxk3t.md) | Frontiers in Environmental HEALTH | fulltext |
 | 2026 | [Wildfire emissions from European boreal fuels: effects of fuel type and moisture content](wildfire/2026/svensson-2026-wildfire-emissions-from-european-boreal-nrw6bajk.md) | Fire and Materials | metadata-only |
+| 2026 | [Wildfire perimeters align with topographic ridge lines: a null model benchmark for fire-spread modelling in 118 korean wildfires (2018–2025)](wildfire/2026/choi-2026-wildfire-perimeters-align-with-topograph-x95agqus.md) | Fire | fulltext |
 | 2026 | [Wildfire risk reduction with a twist in the burns lake community forest](wildfire/2026/foster-2026-wildfire-risk-reduction-with-a-twist-in-nfn7hjng.md) | Zenodo (CERN European Organization for Nuclear Research) | metadata-only |
 | 2026 | [Wildfire synchronicity across european regions is favored by specific weather regimes](wildfire/2026/li-2026-wildfire-synchronicity-across-european-r-h7nt5776.md) | Communications Earth & Environment | fulltext |
 | 2026 | [Wildfire, restoration, and postwildfire rehabilitation effects on wind erosion in the great basin](wildfire/2026/treminio-2026-wildfire-restoration-and-postwildfire-re-4unktw5k.md) | Rangeland Ecology & Management | fulltext |

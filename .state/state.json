@@ -238,6 +238,13 @@
    "status": "metadata-only",
    "zver": 33379
   },
+  "3BWQMQ4R": {
+   "doi": "10.1007/s10980-026-02504-x",
+   "path": "papers/wildfire/2026/ozment-2026-interactive-effects-of-forest-thinning-w-3bwqmq4r.md",
+   "source": "unpaywall: https://link.springer.com/content/pdf/10.1007/s10980-026-02504-x.pdf",
+   "status": "fulltext",
+   "zver": 34718
+  },
   "3BZW2VNF": {
    "doi": "10.1007/s11069-022-05397-6",
    "path": "papers/wildfire/2022/jaafari-2022-anthropogenic-activities-amplify-wildfir-3bzw2vnf.md",
@@ -1070,6 +1077,13 @@
    "source": null,
    "status": "metadata-only",
    "zver": 7939
+  },
+  "6WV2WT6V": {
+   "doi": "10.1186/s42408-026-00607-z",
+   "path": "papers/wildfire/2026/mcfarland-2026-forest-fuel-reduction-treatments-limit-f-6wv2wt6v.md",
+   "source": "unpaywall: https://link.springer.com/content/pdf/10.1186/s42408-026-00607-z.pdf",
+   "status": "fulltext",
+   "zver": 34719
   },
   "6XUXPGTJ": {
    "doi": "10.1080/08958370801975311",
@@ -2345,6 +2359,13 @@
    "status": "metadata-only",
    "zver": 33108
   },
+  "D7CJGWEQ": {
+   "doi": "10.1890/04-0545",
+   "path": "papers/wildfire/2005/stephens-2005-federal-forest-fire-policy-in-the-united-d7cjgweq.md",
+   "source": null,
+   "status": "metadata-only",
+   "zver": 34737
+  },
   "D857V794": {
    "doi": "10.1038/srep28426",
    "path": "papers/wildfire/2016/todman-2016-defining-and-quantifying-the-resilience-d857v794.md",
@@ -2750,6 +2771,13 @@
    "source": null,
    "status": "metadata-only",
    "zver": 33366
+  },
+  "EW74V66T": {
+   "doi": "10.1016/j.geoderma.2026.118162",
+   "path": "papers/wildfire/2026/he-2026-fire-enhanced-soil-water-repellency-in-f-ew74v66t.md",
+   "source": null,
+   "status": "metadata-only",
+   "zver": 34753
   },
   "EY7R5TJL": {
    "doi": "10.1071/WF18108",
@@ -3213,6 +3241,13 @@
    "status": "metadata-only",
    "zver": 34443
   },
+  "H5TM8J9R": {
+   "doi": "10.1093/forestscience/35.2.319",
+   "path": "papers/wildfire/1989/strauss-1989-do-one-percent-of-the-forest-fires-cause-h5tm8j9r.md",
+   "source": null,
+   "status": "metadata-only",
+   "zver": 34687
+  },
   "H6FQ3TDU": {
    "doi": "10.1029/2020JD033740",
    "path": "papers/climate/2021/vaittinada-ayar-2021-evolution-of-dry-and-wet-spells-under-cl-h6fq3tdu.md",
@@ -3556,6 +3591,13 @@
    "status": "metadata-only",
    "zver": 32782
   },
+  "J79GR3CK": {
+   "doi": "10.1371/journal.pone.0084760",
+   "path": "papers/wildfire/2014/barros-2014-wildfire-selectivity-for-land-cover-type-j79gr3ck.md",
+   "source": "unpaywall: https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0084760&type=printable",
+   "status": "fulltext",
+   "zver": 34742
+  },
   "J993BHD3": {
    "doi": "10.1098/rstb.2023.0446",
    "path": "papers/wildfire/2025/shen-2025-novel-wildfire-regimes-under-climate-cha-j993bhd3.md",
@@ -3681,6 +3723,13 @@
    "source": null,
    "status": "metadata-only",
    "zver": 33103
+  },
+  "JUF62A5S": {
+   "doi": "10.1038/s41597-026-08983-6",
+   "path": "papers/policy/2026/yuyingrencu-2026-histowui-us-mapping-the-wildland-urban-i-juf62a5s.md",
+   "source": "unpaywall: https://www.nature.com/articles/s41597-026-08983-6_reference.pdf",
+   "status": "fulltext",
+   "zver": 34721
   },
   "JUKNMJLC": {
    "doi": null,
@@ -4319,6 +4368,13 @@
    "status": "metadata-only",
    "zver": 33818
   },
+  "MXICNC4F": {
+   "doi": "10.1111/risa.70450",
+   "path": "papers/wildfire/2026/leong-2026-the-fire-paradox-a-risk-versus-risk-pers-mxicnc4f.md",
+   "source": null,
+   "status": "metadata-only",
+   "zver": 34722
+  },
   "MXIXNATM": {
    "doi": "10.1016/S1470-160X(01)00002-4",
    "path": "papers/policy/2001/ribaudo-2001-environmental-indices-and-the-politics-o-mxixnatm.md",
@@ -4570,6 +4626,13 @@
    "source": "unpaywall: https://scholarscompass.vcu.edu/biol_pubs/55",
    "status": "fulltext",
    "zver": 33100
+  },
+  "NUVN8BZM": {
+   "doi": "10.1890/13-1452.1",
+   "path": "papers/unsorted/2014/aho-2014-model-selection-for-ecologists-the-world-nuvn8bzm.md",
+   "source": null,
+   "status": "metadata-only",
+   "zver": 34745
   },
   "NXQGVIMC": {
    "doi": "10.1080/11956860.2018.1499282",
@@ -5444,7 +5507,7 @@
    "path": "papers/ecology/2023/yang-2023-spatiotemporal-variability-and-key-facto-sdndij5k.md",
    "source": null,
    "status": "metadata-only",
-   "zver": 34468
+   "zver": 34728
   },
   "SDXTCRUB": {
    "doi": "10.1007/s10530-020-02308-3",
@@ -5480,6 +5543,13 @@
    "source": null,
    "status": "metadata-only",
    "zver": 33223
+  },
+  "SFXZTLJC": {
+   "doi": "10.2737/RDS-2013-0009.7",
+   "path": "papers/wildfire/2026/short-2026-spatial-wildfire-occurrence-data-for-the-sfxztljc.md",
+   "source": null,
+   "status": "metadata-only",
+   "zver": 34748
   },
   "SIN5EIYV": {
    "doi": "10.1016/j.foreco.2015.04.006",
@@ -5570,7 +5640,7 @@
    "path": "papers/wildfire/1999/finney-1999-farsite-a-program-for-fire-growth-simula-sxvwh8xm.md",
    "source": null,
    "status": "metadata-only",
-   "zver": 33431
+   "zver": 34676
   },
   "SYNR3DKA": {
    "doi": "10.1186/s13717-021-00357-7",
@@ -5682,7 +5752,7 @@
    "path": "papers/wildfire/2006/finney-2006-an-overview-of-flammap-fire-modeling-cap-thz77qzw.md",
    "source": null,
    "status": "metadata-only",
-   "zver": 31594
+   "zver": 34677
   },
   "TJNAQHCM": {
    "doi": "10.1016/j.foreco.2017.08.043",
@@ -5766,7 +5836,7 @@
    "path": "papers/wildfire/2026/farzinpour-2026-a-quantitative-content-analysis-of-major-ttidu294.md",
    "source": null,
    "status": "metadata-only",
-   "zver": 34368
+   "zver": 34678
   },
   "TUWWBK6V": {
    "doi": "10.1175/JAMC-D-12-023.1",
@@ -5871,7 +5941,7 @@
    "path": "papers/wildfire/2026/samsodan-2026-developing-a-farsite-wildfire-simulation-ubceej2t.md",
    "source": "unpaywall: https://afrjournal.org/index.php/afr/article/download/4628/1378",
    "status": "fulltext",
-   "zver": 33589
+   "zver": 34679
   },
   "UBV2VFQ3": {
    "doi": "10.1111/avsc.12230",
@@ -5899,7 +5969,7 @@
    "path": "papers/wildfire/2022/salis-2022-spatial-patterns-and-intensity-of-land-a-ueihp4vk.md",
    "source": "unpaywall: https://hdl.handle.net/11388/305088",
    "status": "fulltext",
-   "zver": 33253
+   "zver": 34680
   },
   "UFKSG32U": {
    "doi": "10.1038/s43016-021-00429-z",
@@ -6020,6 +6090,13 @@
    "status": "fulltext",
    "zver": 33563
   },
+  "V2K8DKCD": {
+   "doi": "10.1088/2515-7620/aecd4b",
+   "path": "papers/wildfire/2026/walker-2026-integrating-earth-observations-into-a-to-v2k8dkcd.md",
+   "source": null,
+   "status": "metadata-only",
+   "zver": 34724
+  },
   "V4QJAWNK": {
    "doi": "10.1146/annurev.ecolsys.31.1.197",
    "path": "papers/wildfire/2000/auken-2000-shrub-invasions-of-north-american-semiar-v4qjawnk.md",
@@ -6046,7 +6123,7 @@
    "path": "papers/wildfire/2026/zeraati-2026-rapid-soil-moisture-depletion-during-fla-v78snvpx.md",
    "source": "unpaywall: https://www.nature.com/articles/s43247-026-04011-y_reference.pdf",
    "status": "fulltext",
-   "zver": 34143
+   "zver": 34681
   },
   "V9GTYQ3A": {
    "doi": "10.1126/science.abb0355",
@@ -6067,7 +6144,7 @@
    "path": "papers/wildfire/2025/corak-2025-drought-fire-and-vegetation-stress-quant-vbkth3pk.md",
    "source": null,
    "status": "metadata-only",
-   "zver": 33410
+   "zver": 34682
   },
   "VF346D74": {
    "doi": "10.1088/1748-9326/ab6d3a",
@@ -6403,7 +6480,7 @@
    "path": "papers/ecology/2007/hansen-2007-conservation-reserve-program-environment-wv4t7x92.md",
    "source": null,
    "status": "metadata-only",
-   "zver": 34594
+   "zver": 34637
   },
   "WYIXWEZJ": {
    "doi": "10.3390/land11020161",
@@ -6461,12 +6538,19 @@
    "status": "metadata-only",
    "zver": 33476
   },
+  "X95AGQUS": {
+   "doi": "10.3390/fire9060247",
+   "path": "papers/wildfire/2026/choi-2026-wildfire-perimeters-align-with-topograph-x95agqus.md",
+   "source": "unpaywall: https://doi.org/10.3390/fire9060247",
+   "status": "fulltext",
+   "zver": 34694
+  },
   "X9VXFRSZ": {
    "doi": "10.6028/NIST.TN.2135",
    "path": "papers/wildfire/2021/maranghides-2021-a-case-study-of-the-camp-fire-fire-progr-x9vxfrsz.md",
    "source": "unpaywall: https://doi.org/10.6028/nist.tn.2135",
    "status": "fulltext",
-   "zver": 32647
+   "zver": 34683
   },
   "XAS6FV2E": {
    "doi": "10.1002/wsb.266",
@@ -6474,6 +6558,13 @@
    "source": null,
    "status": "metadata-only",
    "zver": 33512
+  },
+  "XB99IHXI": {
+   "doi": "10.5281/zenodo.25109500",
+   "path": "papers/wildfire/2026/gupta-2026-few-fires-most-acres-ignition-source-con-xb99ihxi.md",
+   "source": null,
+   "status": "metadata-only",
+   "zver": 34752
   },
   "XC7PS59X": {
    "doi": "10.1021/acsestair.4c00228",
@@ -6601,6 +6692,13 @@
    "status": "metadata-only",
    "zver": 32703
   },
+  "XXP3DS5M": {
+   "doi": null,
+   "path": "papers/unsorted/2023/anon-2023-rangeland-analysis-platform-monitor-rang-xxp3ds5m.md",
+   "source": null,
+   "status": "metadata-only",
+   "zver": 34725
+  },
   "XYZBEVJQ": {
    "doi": null,
    "path": "papers/wildfire/2006/lynn-2006-mapping-the-relationship-between-wildfir-xyzbevjq.md",
@@ -6697,7 +6795,7 @@
    "path": "papers/ecology/2018/wang-2018-characterizing-the-encroachment-of-junip-y4xucuvr.md",
    "source": null,
    "status": "metadata-only",
-   "zver": 34588
+   "zver": 34749
   },
   "Y52H5NIX": {
    "doi": "10.1111/tgis.12037",
@@ -6739,7 +6837,7 @@
    "path": "papers/unsorted/2026/zimmer-2026-landcast-mosaic-reconstructing-global-po-ybwu6pt5.md",
    "source": "unpaywall: https://www.osti.gov/servlets/purl/3015559",
    "status": "fulltext",
-   "zver": 31944
+   "zver": 34727
   },
   "YCGTHLAG": {
    "doi": null,
@@ -6935,7 +7033,7 @@
    "path": "papers/wildfire/2017/bowman-2017-human-exposure-and-sensitivity-to-global-zcuk2va9.md",
    "source": "unpaywall: https://www.nature.com/articles/s41559-016-0058.pdf",
    "status": "fulltext",
-   "zver": 33185
+   "zver": 34684
   },
   "ZD7NT32X": {
    "doi": "10.1088/1748-9326/ac06f8",

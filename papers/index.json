@@ -60,7 +60,7 @@
   "url": "https://www.nature.com/articles/nature08823",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
+  "synced": "2026-12-15",
   "path": "climate/2010/moss-2010-the-next-generation-of-scenarios-for-cli-4gbvtp2w.md"
  },
  {
@@ -94,7 +94,7 @@
   "url": "https://doi.org/10.1007/s10584-011-0148-z",
   "source_url": "unpaywall: https://link.springer.com/content/pdf/10.1007/s10584-011-0148-z.pdf",
   "fulltext_status": "fulltext",
-  "synced": "2026-11-16",
+  "synced": "2026-12-15",
   "path": "climate/2011/van-vuuren-2011-the-representative-concentration-pathway-8ligmkwi.md"
  },
  {
@@ -389,7 +389,7 @@
   "url": "https://openalex.org/W7128444067",
   "source_url": "unpaywall: https://www.nature.com/articles/s42003-026-11249-x_reference.pdf",
   "fulltext_status": "fulltext",
-  "synced": "2026-12-07",
+  "synced": "2026-12-15",
   "path": "climate/2026/idec-2026-community-science-images-reveal-climate-embzibkk.md"
  },
  {
@@ -652,7 +652,7 @@
   "url": "https://www.sciencedirect.com/science/article/pii/S0378112799002595",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-30",
+  "synced": "2026-12-15",
   "path": "ecology/2000/hedman-2000-vegetation-composition-and-structure-of-gjvp5ve8.md"
  },
  {
@@ -814,14 +814,14 @@
    "soil conservation",
    "soil productivity",
    "water quality benefits",
-   "wildlife benefits"
+   "wildlife"
   ],
   "zotero_key": "WV4T7X92",
   "item_type": "journalArticle",
   "url": "https://www.cambridge.org/core/journals/agricultural-and-resource-economics-review/article/abs/conservation-reserve-program-environmental-benefits-update/14E1EFEC6940AD5C325CE6A85921FCE9",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-12-07",
+  "synced": "2026-12-15",
   "path": "ecology/2007/hansen-2007-conservation-reserve-program-environment-wv4t7x92.md"
  },
  {
@@ -909,13 +909,11 @@
   "doi": "10.1111/j.1523-1739.2009.01234.x",
   "tags": [
    "CRP",
-   "agricultural policy",
+   "agricultural",
    "agriculture",
-   "biodiversidad en terrenos agr\u00edcolas",
    "farmland biodiversity",
-   "pol\u00edtica agr\u00edcola",
+   "policy",
    "population trends",
-   "programa de terrenos agr\u00edcolas reservados",
    "refwright:read:unread",
    "set-aside land",
    "tendencias poblacionales",
@@ -926,7 +924,7 @@
   "url": "https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1523-1739.2009.01234.x",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-12-07",
+  "synced": "2026-12-15",
   "path": "ecology/2009/herkert-2009-response-of-bird-populations-to-farmland-jx6znzkv.md"
  },
  {
@@ -1087,36 +1085,6 @@
   "path": "ecology/2010/woudenberg-2010-the-forest-inventory-and-analysis-databa-m3hvsqc3.md"
  },
  {
-  "title": "Woody plant proliferation in north American drylands: a synthesis of impacts on ecosystem carbon balance",
-  "authors": [
-   "Barger, Nichole N.",
-   "Archer, Steven R.",
-   "Campbell, John L.",
-   "Huang, Cho-ying",
-   "Morton, Jeffery A.",
-   "Knapp, Alan K."
-  ],
-  "year": "2011",
-  "journal": "Journal of Geophysical Research: Biogeosciences",
-  "doi": "10.1029/2010JG001506",
-  "tags": [
-   "aboveground net primary productivity",
-   "carbon cycle",
-   "ecosystem carbon balance",
-   "north america",
-   "refwright:read:unread",
-   "soil organic carbon",
-   "woody encroachment"
-  ],
-  "zotero_key": "ENZRJSXQ",
-  "item_type": "journalArticle",
-  "url": "https://onlinelibrary.wiley.com/doi/abs/10.1029/2010JG001506",
-  "source_url": null,
-  "fulltext_status": "metadata-only",
-  "synced": "2026-12-07",
-  "path": "ecology/2011/barger-2011-woody-plant-proliferation-in-north-ameri-enzrjsxq.md"
- },
- {
   "title": "USDA conservation program and practice effects on wetland ecosystem services in the prairie pothole region",
   "authors": [
    "Gleason, R. A.",
@@ -1132,12 +1100,12 @@
    "carbon",
    "conservation",
    "ecosystem services",
+   "erosion risk",
    "grasslands",
    "prairie potholes",
    "refwright:read:unread",
    "restoration",
    "sedimentation",
-   "soil erosion",
    "wetlands",
    "wildlife"
   ],
@@ -1146,7 +1114,7 @@
   "url": "https://onlinelibrary.wiley.com/doi/abs/10.1890/09-0216.1",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-12-07",
+  "synced": "2026-12-15",
   "path": "ecology/2011/gleason-2011-usda-conservation-program-and-practice-e-jy2bgu5l.md"
  },
  {
@@ -1677,7 +1645,7 @@
   "url": "https://www.sciencedirect.com/science/article/pii/S0034425716305041",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-12-07",
+  "synced": "2026-12-15",
   "path": "ecology/2017/wang-2017-mapping-the-dynamics-of-eastern-redcedar-l4esp4yj.md"
  },
  {
@@ -1840,7 +1808,7 @@
   "url": "https://www.sciencedirect.com/science/article/pii/S0034425717305680",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-12-07",
+  "synced": "2026-12-15",
   "path": "ecology/2018/wang-2018-characterizing-the-encroachment-of-junip-y4xucuvr.md"
  },
  {
@@ -1867,7 +1835,7 @@
   "url": "https://doi.org/10.1080/11956860.2018.1499282",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-30",
+  "synced": "2026-12-15",
   "path": "ecology/2019/hanberry-2019-recalling-open-old-growth-forests-in-the-nxqgvimc.md"
  },
  {
@@ -2068,7 +2036,7 @@
   "url": "https://doi.org/10.1093/jofore/fvac022",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
+  "synced": "2026-12-15",
   "path": "ecology/2022/riley-2022-treemap-2016-dataset-generates-conus-wid-9hidqhhr.md"
  },
  {
@@ -2254,7 +2222,7 @@
   "url": "https://linkinghub.elsevier.com/retrieve/pii/S0301479722025853",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-12-07",
+  "synced": "2026-12-15",
   "path": "ecology/2023/yang-2023-spatiotemporal-variability-and-key-facto-sdndij5k.md"
  },
  {
@@ -2437,7 +2405,7 @@
   "url": "https://onlinelibrary.wiley.com/doi/abs/10.1029/2024EF004520",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-12-07",
+  "synced": "2026-12-15",
   "path": "ecology/2024/yang-2024-future-climate-change-shifts-the-ranges-btziq8kz.md"
  },
  {
@@ -2491,7 +2459,7 @@
   "url": "https://www.nature.com/articles/s41598-026-52407-9",
   "source_url": "unpaywall: https://doi.org/10.1038/s41598-026-52407-9",
   "fulltext_status": "fulltext",
-  "synced": "2026-11-23",
+  "synced": "2026-12-15",
   "path": "ecology/2026/farnisa-2026-wildfire-risk-to-united-states-cultural-jafcat84.md"
  },
  {
@@ -3550,6 +3518,55 @@
   "fulltext_status": "metadata-only",
   "synced": "2026-11-23",
   "path": "policy/2026/usda-fsa-2026-conservation-reserve-program-monthly-sum-viy7mjil.md"
+ },
+ {
+  "title": "SEM/EDS Characterization of Metals in Indoor Dust Collected from Surviving Houses near a Wildland\u2013Urban Interface (WUI) Fire",
+  "authors": [
+   "Wang, Zhong-Min",
+   "Wagner, Jeff",
+   "Kumagai, Kazukiyo",
+   "Schick, Suzaynn F."
+  ],
+  "year": "2026",
+  "journal": "Environments",
+  "doi": "10.3390/environments13120668",
+  "tags": [
+   "WUI",
+   "refwright:read:unread",
+   "urban interface"
+  ],
+  "zotero_key": "N6AQ3T9S",
+  "item_type": "journalArticle",
+  "url": "https://openalex.org/W7242300971",
+  "source_url": "unpaywall: https://www.mdpi.com/2076-3298/13/12/668/pdf",
+  "fulltext_status": "fulltext",
+  "synced": "2026-12-15",
+  "path": "policy/2026/wang-2026-sem-eds-characterization-of-metals-in-in-n6aq3t9s.md"
+ },
+ {
+  "title": "HistoWUI-US: Mapping the Wildland-Urban Interface across the conterminous United States at fine spatial granularity from 1985 to 2020",
+  "authors": [
+   "YuyingRenCU",
+   "Leyk, Stefan",
+   "Balch, Jennifer K.",
+   "Iglesias, Virginia",
+   "Berg, Aleksander",
+   "Davydzenka, Tsimur"
+  ],
+  "year": "2026",
+  "journal": "Scientific Data",
+  "doi": "10.1038/s41597-026-08983-6",
+  "tags": [
+   "urban interface",
+   "wildland urban"
+  ],
+  "zotero_key": "JUF62A5S",
+  "item_type": "journalArticle",
+  "url": "https://openalex.org/W7249718245",
+  "source_url": "unpaywall: https://www.nature.com/articles/s41597-026-08983-6_reference.pdf",
+  "fulltext_status": "fulltext",
+  "synced": "2026-12-15",
+  "path": "policy/2026/yuyingrencu-2026-histowui-us-mapping-the-wildland-urban-i-juf62a5s.md"
  },
  {
   "title": "Improving the accuracy of multisource forest inventory estimates to reducing plot location error \u2014 a multicriteria approach",
@@ -4735,7 +4752,7 @@
   "url": "https://doi.org/10.1111/j.2517-6161.1995.tb02031.x",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
+  "synced": "2026-12-15",
   "path": "unsorted/1995/benjamini-1995-controlling-the-false-discovery-rate-a-p-njxakeea.md"
  },
  {
@@ -5257,6 +5274,25 @@
   "path": "unsorted/2013/dormann-2013-collinearity-a-review-of-methods-to-deal-5ietarqu.md"
  },
  {
+  "title": "Model selection for ecologists: the worldviews of AIC and BIC",
+  "authors": [
+   "Aho, Ken",
+   "Derryberry, DeWayne",
+   "Peterson, Teri"
+  ],
+  "year": "2014",
+  "journal": "Ecology",
+  "doi": "10.1890/13-1452.1",
+  "tags": [],
+  "zotero_key": "NUVN8BZM",
+  "item_type": "journalArticle",
+  "url": "https://onlinelibrary.wiley.com/doi/abs/10.1890/13-1452.1",
+  "source_url": null,
+  "fulltext_status": "metadata-only",
+  "synced": "2026-12-15",
+  "path": "unsorted/2014/aho-2014-model-selection-for-ecologists-the-world-nuvn8bzm.md"
+ },
+ {
   "title": "Individual tree diameter, height, and volume functions for longleaf pine",
   "authors": [
    "Gonzalez-Benecke, Carlos A.",
@@ -5447,7 +5483,7 @@
   "url": "https://doi.org/10.1093/biosci/biy051",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-12-07",
+  "synced": "2026-12-15",
   "path": "unsorted/2018/wilcox-2018-viewing-woody-plant-encroachment-through-asawlg83.md"
  },
  {
@@ -5876,6 +5912,21 @@
   "fulltext_status": "metadata-only",
   "synced": "2026-11-23",
   "path": "unsorted/2023/anon-2023-r-a-language-and-environment-for-statist-639a4mwq.md"
+ },
+ {
+  "title": "Rangeland Analysis Platform: Monitor rangelands across the USA",
+  "authors": [],
+  "year": "2023",
+  "journal": "United States Department of Agriculture",
+  "doi": null,
+  "tags": [],
+  "zotero_key": "XXP3DS5M",
+  "item_type": "dataset",
+  "url": "https://agdatacommons.nal.usda.gov/articles/dataset/Rangeland_Analysis_Platform_Monitor_rangelands_across_the_USA/24856944/1",
+  "source_url": null,
+  "fulltext_status": "metadata-only",
+  "synced": "2026-12-15",
+  "path": "unsorted/2023/anon-2023-rangeland-analysis-platform-monitor-rang-xxp3ds5m.md"
  },
  {
   "title": "RStudio: integrated development environment for R",
@@ -6457,7 +6508,7 @@
   "url": "https://doi.org/10.1177/00218863261488837",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
+  "synced": "2026-12-15",
   "path": "unsorted/2026/kronblad-2026-beyond-the-paper-who-is-the-researcher-w-9zv9hs32.md"
  },
  {
@@ -6476,7 +6527,7 @@
   "doi": "10.1111/csp2.70393",
   "tags": [
    "CRP",
-   "agricultural landscapes",
+   "agricultural",
    "grassland birds",
    "meta-analysis",
    "private-land conservation",
@@ -6487,7 +6538,7 @@
   "url": "https://onlinelibrary.wiley.com/doi/abs/10.1111/csp2.70393",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-12-07",
+  "synced": "2026-12-15",
   "path": "unsorted/2026/nessel-2026-what-we-know-about-wildlife-outcomes-of-eplkmg22.md"
  },
  {
@@ -6529,7 +6580,7 @@
   "url": "https://www.osti.gov/biblio/3015559",
   "source_url": "unpaywall: https://www.osti.gov/servlets/purl/3015559",
   "fulltext_status": "fulltext",
-  "synced": "2026-11-16",
+  "synced": "2026-12-15",
   "path": "unsorted/2026/zimmer-2026-landcast-mosaic-reconstructing-global-po-ybwu6pt5.md"
  },
  {
@@ -6539,6 +6590,7 @@
   "journal": null,
   "doi": null,
   "tags": [
+   "code:available",
    "refwright:read:unread"
   ],
   "zotero_key": "KVVDR22F",
@@ -6546,7 +6598,7 @@
   "url": "https://github.com/apache/arrow",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-12-07",
+  "synced": "2026-12-15",
   "path": "unsorted/undated/anon-undated-apache-arrow-apache-arrow-is-the-univers-kvvdr22f.md"
  },
  {
@@ -6640,7 +6692,7 @@
   "journal": "Annals of Mathematical Statistics",
   "doi": "10.1214/aoms/1177730491",
   "tags": [
-   "fire behavior",
+   "fire regimes",
    "refwright:read:unread",
    "statistics",
    "united states"
@@ -6650,7 +6702,7 @@
   "url": "https://projecteuclid.org/journals/annals-of-mathematical-statistics/volume-18/issue-1/On-a-Test-of-Whether-one-of-Two-Random-Variables/10.1214/aoms/1177730491.full",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
+  "synced": "2026-12-15",
   "path": "wildfire/1947/mann-1947-on-a-test-of-whether-one-of-two-random-v-r8ix7jca.md"
  },
  {
@@ -6708,7 +6760,7 @@
   "doi": "10.2737/INT-RP-115",
   "tags": [
    "WUI",
-   "fire behavior",
+   "fire regimes",
    "fuels",
    "policy",
    "refwright:read:unread",
@@ -6719,7 +6771,7 @@
   "url": "https://research.fs.usda.gov/treesearch/32533",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
+  "synced": "2026-12-15",
   "path": "wildfire/1972/rothermel-1972-a-mathematical-model-for-predicting-fire-ah223twf.md"
  },
  {
@@ -6838,6 +6890,27 @@
   "path": "wildfire/1988/bradshaw-1988-fire-protection-in-the-urban-wildland-in-xj65namh.md"
  },
  {
+  "title": "Do one percent of the forest fires cause ninety-nine percent of the damage?",
+  "authors": [
+   "Strauss, David",
+   "Bednar, Larry",
+   "Mees, Romain"
+  ],
+  "year": "1989",
+  "journal": "Forest Science",
+  "doi": "10.1093/forestscience/35.2.319",
+  "tags": [
+   "refwright:read:unread"
+  ],
+  "zotero_key": "H5TM8J9R",
+  "item_type": "journalArticle",
+  "url": "https://doi.org/10.1093/forestscience/35.2.319",
+  "source_url": null,
+  "fulltext_status": "metadata-only",
+  "synced": "2026-12-15",
+  "path": "wildfire/1989/strauss-1989-do-one-percent-of-the-forest-fires-cause-h5tm8j9r.md"
+ },
+ {
   "title": "The wildland-urban interface: paradise or battleground?",
   "authors": [
    "Davis, James B."
@@ -6898,7 +6971,7 @@
   "tags": [
    "disturbance",
    "ecology",
-   "fire behavior",
+   "fire regimes",
    "refwright:read:unread"
   ],
   "zotero_key": "RQKNBRIW",
@@ -6906,7 +6979,7 @@
   "url": "https://doi.org/10.1007/BF02573954",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
+  "synced": "2026-12-15",
   "path": "wildfire/1992/o-neill-1992-epidemiology-theory-and-disturbance-spre-rqknbriw.md"
  },
  {
@@ -7082,7 +7155,7 @@
   "journal": "Fire Management Notes",
   "doi": null,
   "tags": [
-   "fire behavior",
+   "fire regimes",
    "refwright:read:unread",
    "software",
    "statistics",
@@ -7093,7 +7166,7 @@
   "url": "https://research.fs.usda.gov/sites/default/files/2024-01/firelab-finney_and_andrews_1999_fmn_v59_i2_pp13-15.pdf",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
+  "synced": "2026-12-15",
   "path": "wildfire/1999/finney-1999-farsite-a-program-for-fire-growth-simula-sxvwh8xm.md"
  },
  {
@@ -7281,7 +7354,6 @@
   "journal": "Landscape Ecology",
   "doi": "10.1023/A:1008181313360",
   "tags": [
-   "fire behavior",
    "fire regimes",
    "forests",
    "fuels",
@@ -7294,7 +7366,7 @@
   "url": "https://doi.org/10.1023/A:1008181313360",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
+  "synced": "2026-12-15",
   "path": "wildfire/2000/miller-2000-connectivity-of-forest-fuels-and-surface-5smpzipf.md"
  },
  {
@@ -7998,7 +8070,7 @@
   "journal": "Gen. Tech. Rep. RMRS-GTR-153. Fort Collins, CO: U.S. Department of Agriculture, Forest Service, Rocky Mountain Research Station. 72 P.",
   "doi": "10.2737/RMRS-GTR-153",
   "tags": [
-   "fire behavior",
+   "fire regimes",
    "fuels",
    "refwright:read:unread",
    "statistics",
@@ -8010,8 +8082,32 @@
   "url": "https://research.fs.usda.gov/treesearch/9521",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
+  "synced": "2026-12-15",
   "path": "wildfire/2005/scott-2005-standard-fire-behavior-fuel-models-a-com-a5ph9f73.md"
+ },
+ {
+  "title": "Federal forest-fire policy in the United States",
+  "authors": [
+   "Stephens, Scott L.",
+   "Ruth, Lawrence W."
+  ],
+  "year": "2005",
+  "journal": "Ecological Applications",
+  "doi": "10.1890/04-0545",
+  "tags": [
+   "fire risk",
+   "fuels management",
+   "policy",
+   "suppression",
+   "wildfire"
+  ],
+  "zotero_key": "D7CJGWEQ",
+  "item_type": "journalArticle",
+  "url": "https://onlinelibrary.wiley.com/doi/abs/10.1890/04-0545",
+  "source_url": null,
+  "fulltext_status": "metadata-only",
+  "synced": "2026-12-15",
+  "path": "wildfire/2005/stephens-2005-federal-forest-fire-policy-in-the-united-d7cjgweq.md"
  },
  {
   "title": "Landscape ecology: what is the state of the science?",
@@ -8094,7 +8190,7 @@
   "journal": "In: Andrews, Patricia L.; Butler, Bret W., Comps. 2006. Fuels Management-How to Measure Success: Conference Proceedings. 28-30 March 2006; Portland, OR. Proceedings RMRS-P-41. Fort Collins, CO: U.S. Department of Agriculture, Forest Service, Rocky Mountain Research Station. P. 213-220",
   "doi": null,
   "tags": [
-   "fire behavior",
+   "fire regimes",
    "fuels",
    "refwright:read:unread",
    "software",
@@ -8106,7 +8202,7 @@
   "url": "https://research.fs.usda.gov/treesearch/25948",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-16",
+  "synced": "2026-12-15",
   "path": "wildfire/2006/finney-2006-an-overview-of-flammap-fire-modeling-cap-thz77qzw.md"
  },
  {
@@ -8413,7 +8509,7 @@
    "WUI",
    "climate",
    "ecology",
-   "fire behavior",
+   "fire regimes",
    "refwright:read:unread",
    "wildfire"
   ],
@@ -8422,7 +8518,7 @@
   "url": "https://doi.org/10.1007/s10021-007-9055-6",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
+  "synced": "2026-12-15",
   "path": "wildfire/2007/peters-2007-cross-scale-interactions-and-changing-pa-r7g37l7u.md"
  },
  {
@@ -8437,7 +8533,7 @@
   "doi": "10.1073/pnas.0704488104",
   "tags": [
    "WUI",
-   "fire behavior",
+   "fire regimes",
    "fire risk",
    "refwright:read:unread",
    "remote sensing",
@@ -8449,7 +8545,7 @@
   "url": "https://www.pnas.org/doi/full/10.1073/pnas.0704488104",
   "source_url": "unpaywall: https://www.ncbi.nlm.nih.gov/pmc/articles/1950891",
   "fulltext_status": "fulltext",
-  "synced": "2026-11-30",
+  "synced": "2026-12-15",
   "path": "wildfire/2007/spyratos-2007-development-at-the-wildland-urban-interf-5t4xa5hi.md"
  },
  {
@@ -9231,7 +9327,7 @@
   "tags": [
    "WUI",
    "economics",
-   "fire behavior",
+   "fire regimes",
    "fire risk",
    "ignition",
    "refwright:read:unread"
@@ -9241,7 +9337,7 @@
   "url": "https://www.sciencedirect.com/science/article/pii/S0379711209001192",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-30",
+  "synced": "2026-12-15",
   "path": "wildfire/2010/manzello-2010-quantifying-the-vulnerabilities-of-ceram-6ixxst7s.md"
  },
  {
@@ -9346,6 +9442,35 @@
   "fulltext_status": "metadata-only",
   "synced": "2026-11-23",
   "path": "wildfire/2010/slocum-2010-effect-of-climate-on-wildfire-size-a-cro-t7cubebh.md"
+ },
+ {
+  "title": "Woody plant proliferation in north American drylands: a synthesis of impacts on ecosystem carbon balance",
+  "authors": [
+   "Barger, Nichole N.",
+   "Archer, Steven R.",
+   "Campbell, John L.",
+   "Huang, Cho-ying",
+   "Morton, Jeffery A.",
+   "Knapp, Alan K."
+  ],
+  "year": "2011",
+  "journal": "Journal of Geophysical Research: Biogeosciences",
+  "doi": "10.1029/2010JG001506",
+  "tags": [
+   "carbon",
+   "fuels",
+   "north america",
+   "refwright:read:unread",
+   "soil productivity",
+   "woody encroachment"
+  ],
+  "zotero_key": "ENZRJSXQ",
+  "item_type": "journalArticle",
+  "url": "https://onlinelibrary.wiley.com/doi/abs/10.1029/2010JG001506",
+  "source_url": null,
+  "fulltext_status": "metadata-only",
+  "synced": "2026-12-15",
+  "path": "wildfire/2011/barger-2011-woody-plant-proliferation-in-north-ameri-enzrjsxq.md"
  },
  {
   "title": "Wildland fire risk and social vulnerability in the southeastern United States: an exploratory spatial data analysis approach",
@@ -9574,7 +9699,7 @@
   "tags": [
    "WUI",
    "economics",
-   "fire behavior",
+   "fire regimes",
    "ignition",
    "refwright:read:unread",
    "weather",
@@ -9585,7 +9710,7 @@
   "url": "https://www.sciencedirect.com/science/article/pii/S0379711211001275",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-30",
+  "synced": "2026-12-15",
   "path": "wildfire/2011/manzello-2011-experimental-investigation-of-structure-3lgljk7d.md"
  },
  {
@@ -10775,6 +10900,33 @@
   "fulltext_status": "fulltext",
   "synced": "2026-11-23",
   "path": "wildfire/2014/anad-n-2014-effect-of-woody-plant-encroachment-on-li-n82szn6m.md"
+ },
+ {
+  "title": "Wildfire selectivity for land cover type: does size matter?",
+  "authors": [
+   "Barros, Ana M. G.",
+   "Pereira, Jos\u00e9 M. C."
+  ],
+  "year": "2014",
+  "journal": "PLOS One",
+  "doi": "10.1371/journal.pone.0084760",
+  "tags": [
+   "Crops",
+   "Fire suppression technology",
+   "Forests",
+   "Fuels",
+   "Oaks",
+   "Pines",
+   "Portugal",
+   "Wildfires"
+  ],
+  "zotero_key": "J79GR3CK",
+  "item_type": "journalArticle",
+  "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0084760",
+  "source_url": "unpaywall: https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0084760&type=printable",
+  "fulltext_status": "fulltext",
+  "synced": "2026-12-15",
+  "path": "wildfire/2014/barros-2014-wildfire-selectivity-for-land-cover-type-j79gr3ck.md"
  },
  {
   "title": "Forest disturbance and regeneration: a mosaic of discrete gap dynamics and open matrix regimes?",
@@ -12248,7 +12400,7 @@
   "journal": "Ecological Applications",
   "doi": "10.1002/eap.1371",
   "tags": [
-   "fire behavior",
+   "fire regimes",
    "fuels",
    "prescribed fire",
    "refwright:read:unread",
@@ -12260,7 +12412,7 @@
   "url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/eap.1371",
   "source_url": "unpaywall: https://repositorio.ufro.cl/s/repositorio-ufro/item/16339",
   "fulltext_status": "fulltext",
-  "synced": "2026-11-23",
+  "synced": "2026-12-15",
   "path": "wildfire/2016/fuentes-ramirez-2016-spreaders-igniters-and-burning-shrubs-pl-ihukzj82.md"
  },
  {
@@ -12640,7 +12792,7 @@
   "tags": [
    "climate",
    "ecology",
-   "fire behavior",
+   "fire regimes",
    "fire risk",
    "natural hazards",
    "refwright:read:unread",
@@ -12652,7 +12804,7 @@
   "url": "https://www.nature.com/articles/s41559-016-0058",
   "source_url": "unpaywall: https://www.nature.com/articles/s41559-016-0058.pdf",
   "fulltext_status": "fulltext",
-  "synced": "2026-11-23",
+  "synced": "2026-12-15",
   "path": "wildfire/2017/bowman-2017-human-exposure-and-sensitivity-to-global-zcuk2va9.md"
  },
  {
@@ -12697,7 +12849,7 @@
   "tags": [
    "WUI",
    "climate",
-   "fire behavior",
+   "fire regimes",
    "fuels",
    "refwright:read:unread",
    "wildfire"
@@ -12707,7 +12859,7 @@
   "url": "https://doi.org/10.1007/s10694-016-0589-z",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
+  "synced": "2026-12-15",
   "path": "wildfire/2017/caton-2017-review-of-pathways-for-building-fire-spr-s78fempp.md"
  },
  {
@@ -12799,7 +12951,7 @@
   "doi": "10.1016/j.firesaf.2017.04.040",
   "tags": [
    "WUI",
-   "fire behavior",
+   "fire regimes",
    "ignition",
    "refwright:read:unread",
    "wildfire"
@@ -12809,7 +12961,7 @@
   "url": "https://www.sciencedirect.com/science/article/pii/S0379711217303156",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
+  "synced": "2026-12-15",
   "path": "wildfire/2017/fernandez-pello-2017-wildland-fire-spot-ignition-by-sparks-an-ec87zwba.md"
  },
  {
@@ -13679,7 +13831,6 @@
   "journal": "Ecosphere",
   "doi": "10.1002/ecs2.2443",
   "tags": [
-   "fire behavior",
    "fire regimes",
    "refwright:read:unread",
    "statistics",
@@ -13692,7 +13843,7 @@
   "url": "https://esajournals.onlinelibrary.wiley.com/doi/10.1002/ecs2.2443",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
+  "synced": "2026-12-15",
   "path": "wildfire/2018/povak-2018-evidence-for-scale-dependent-topographic-iishw2mc.md"
  },
  {
@@ -14417,7 +14568,7 @@
   "doi": "10.1071/WF18108",
   "tags": [
    "WUI",
-   "fire behavior",
+   "fire regimes",
    "fuels",
    "refwright:read:unread",
    "united states",
@@ -14428,7 +14579,7 @@
   "url": "http://www.publish.csiro.au/?paper=WF18108",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-30",
+  "synced": "2026-12-15",
   "path": "wildfire/2019/kramer-2019-high-wildfire-damage-in-interface-commun-ey7r5tjl.md"
  },
  {
@@ -15507,7 +15658,7 @@
   "journal": "Machine Learning: Science and Technology",
   "doi": "10.1088/2632-2153/aba480",
   "tags": [
-   "fire behavior",
+   "fire regimes",
    "fuels",
    "refwright:read:unread",
    "statistics",
@@ -15519,7 +15670,7 @@
   "url": "https://iopscience.iop.org/article/10.1088/2632-2153/aba480",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
+  "synced": "2026-12-15",
   "path": "wildfire/2020/mccandless-2020-enhancing-wildfire-spread-modelling-by-b-qtlciqp2.md"
  },
  {
@@ -16849,7 +17000,7 @@
   "doi": "10.6028/NIST.TN.2135",
   "tags": [
    "WUI",
-   "fire behavior",
+   "fire regimes",
    "policy",
    "refwright:read:unread",
    "wildfire"
@@ -16859,7 +17010,7 @@
   "url": "https://nvlpubs.nist.gov/nistpubs/TechnicalNotes/NIST.TN.2135.pdf",
   "source_url": "unpaywall: https://doi.org/10.6028/nist.tn.2135",
   "fulltext_status": "fulltext",
-  "synced": "2026-11-23",
+  "synced": "2026-12-15",
   "path": "wildfire/2021/maranghides-2021-a-case-study-of-the-camp-fire-fire-progr-x9vxfrsz.md"
  },
  {
@@ -17193,7 +17344,7 @@
   "tags": [
    "climate",
    "data:available",
-   "fire behavior",
+   "fire regimes",
    "refwright:read:unread",
    "statistics",
    "united states",
@@ -17204,7 +17355,7 @@
   "url": "https://onlinelibrary.wiley.com/doi/abs/10.1029/2020EF001910",
   "source_url": "unpaywall: https://www.ncbi.nlm.nih.gov/pmc/articles/8243942",
   "fulltext_status": "fulltext",
-  "synced": "2026-11-23",
+  "synced": "2026-12-15",
   "path": "wildfire/2021/wang-2021-identifying-key-drivers-of-wildfires-in-8ugpdf2l.md"
  },
  {
@@ -17280,7 +17431,7 @@
   "doi": "10.1002/joc.7036",
   "tags": [
    "climate",
-   "fire behavior",
+   "fire regimes",
    "fire risk",
    "land cover",
    "refwright:read:unread",
@@ -17293,7 +17444,7 @@
   "url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/joc.7036",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
+  "synced": "2026-12-15",
   "path": "wildfire/2021/zhong-2021-will-land-use-land-cover-change-drive-at-3hatt2u6.md"
  },
  {
@@ -17617,7 +17768,7 @@
   "journal": "Ecosphere",
   "doi": "10.1002/ecs2.4064",
   "tags": [
-   "fire behavior",
+   "fire regimes",
    "fuels",
    "plant species",
    "rangelands",
@@ -17628,7 +17779,7 @@
   "url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/ecs2.4064",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
+  "synced": "2026-12-15",
   "path": "wildfire/2022/ellsworth-2022-fuel-reduction-treatments-reduce-modeled-7sp5hhqt.md"
  },
  {
@@ -18148,7 +18299,7 @@
   "url": "https://esajournals.onlinelibrary.wiley.com/doi/10.1002/ecs2.4306",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
+  "synced": "2026-12-15",
   "path": "wildfire/2022/kumar-2022-examining-the-existing-definitions-of-wi-eyaaicj2.md"
  },
  {
@@ -18573,7 +18724,6 @@
   "doi": "10.3390/land11111942",
   "tags": [
    "agriculture",
-   "fire behavior",
    "fire regimes",
    "fire risk",
    "fuels",
@@ -18587,7 +18737,7 @@
   "url": "https://www.mdpi.com/2073-445X/11/11/1942",
   "source_url": "unpaywall: https://hdl.handle.net/11388/305088",
   "fulltext_status": "fulltext",
-  "synced": "2026-11-23",
+  "synced": "2026-12-15",
   "path": "wildfire/2022/salis-2022-spatial-patterns-and-intensity-of-land-a-ueihp4vk.md"
  },
  {
@@ -18754,7 +18904,7 @@
   "doi": "10.3390/fire5050133",
   "tags": [
    "WUI",
-   "fire behavior",
+   "fire regimes",
    "fire risk",
    "refwright:read:unread",
    "weather",
@@ -18765,7 +18915,7 @@
   "url": "https://www.mdpi.com/2571-6255/5/5/133",
   "source_url": "unpaywall: https://commons.clarku.edu/faculty_geography/620",
   "fulltext_status": "fulltext",
-  "synced": "2026-11-23",
+  "synced": "2026-12-15",
   "path": "wildfire/2022/syphard-2022-what-makes-wildfires-destructive-in-cali-bqgqq2lr.md"
  },
  {
@@ -18812,7 +18962,7 @@
   "doi": "10.1016/j.firesaf.2022.103674",
   "tags": [
    "WUI",
-   "fire behavior",
+   "fire regimes",
    "refwright:read:reading",
    "wildfire"
   ],
@@ -18821,7 +18971,7 @@
   "url": "https://www.sciencedirect.com/science/article/pii/S0379711222001515",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-12-07",
+  "synced": "2026-12-15",
   "path": "wildfire/2022/wadhwani-2022-a-review-of-firebrand-studies-on-generat-6svlh3fc.md"
  },
  {
@@ -18876,7 +19026,9 @@
   "doi": "10.1038/s41561-023-01323-y",
   "tags": [
    "climate",
+   "code:available",
    "conservation",
+   "data:available",
    "environmental impact",
    "fire regimes",
    "refwright:read:reading"
@@ -18886,7 +19038,7 @@
   "url": "https://www.nature.com/articles/s41561-023-01323-y",
   "source_url": "unpaywall: https://www.nature.com/articles/s41561-023-01323-y.pdf",
   "fulltext_status": "fulltext",
-  "synced": "2026-11-30",
+  "synced": "2026-12-15",
   "path": "wildfire/2023/bousfield-2023-substantial-and-increasing-global-losses-c4vbbca3.md"
  },
  {
@@ -20118,7 +20270,7 @@
   "doi": null,
   "tags": [
    "conservation",
-   "fire behavior",
+   "fire regimes",
    "policy",
    "prescribed fire",
    "rangelands",
@@ -20131,7 +20283,7 @@
   "url": "https://hdl.handle.net/2097/44376",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
+  "synced": "2026-12-15",
   "path": "wildfire/2024/cheney-2024-the-perceived-barriers-among-prescribed-qw2db6fd.md"
  },
  {
@@ -20175,7 +20327,7 @@
    "climate",
    "drought",
    "ecology",
-   "fire behavior",
+   "fire regimes",
    "fire risk",
    "natural hazards",
    "refwright:read:unread",
@@ -20186,7 +20338,7 @@
   "url": "https://www.nature.com/articles/s41559-024-02452-2",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-30",
+  "synced": "2026-12-15",
   "path": "wildfire/2024/cunningham-2024-increasing-frequency-and-intensity-of-th-m6iirk8f.md"
  },
  {
@@ -21121,7 +21273,7 @@
   "doi": "10.1016/j.jenvman.2024.120154",
   "tags": [
    "climate",
-   "fire behavior",
+   "fire regimes",
    "fuels",
    "plant species",
    "refwright:read:unread",
@@ -21132,7 +21284,7 @@
   "url": "https://www.sciencedirect.com/science/article/pii/S0301479724001403",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
+  "synced": "2026-12-15",
   "path": "wildfire/2024/price-2024-variability-in-weather-and-site-properti-4l23j8le.md"
  },
  {
@@ -21615,6 +21767,7 @@
   "journal": "Nature Communications",
   "doi": "10.1038/s41467-025-59272-6",
   "tags": [
+   "data:available",
    "fire regimes",
    "forestry",
    "refwright:read:reading"
@@ -21624,7 +21777,7 @@
   "url": "https://www.nature.com/articles/s41467-025-59272-6",
   "source_url": "unpaywall: https://www.nature.com/articles/s41467-025-59272-6.pdf",
   "fulltext_status": "fulltext",
-  "synced": "2026-11-30",
+  "synced": "2026-12-15",
   "path": "wildfire/2025/bousfield-2025-global-risk-of-wildfire-across-timber-pr-qkrhldmz.md"
  },
  {
@@ -21774,7 +21927,7 @@
   "tags": [
    "climate",
    "drought",
-   "fire behavior",
+   "fire regimes",
    "fuels",
    "land cover",
    "refwright:read:unread",
@@ -21786,7 +21939,7 @@
   "url": "https://search.proquest.com/openview/e2fc6229ddebfaa2342d889aae13dc21/1?pq-origsite=gscholar&cbl=18750&diss=y",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
+  "synced": "2026-12-15",
   "path": "wildfire/2025/corak-2025-drought-fire-and-vegetation-stress-quant-vbkth3pk.md"
  },
  {
@@ -21814,7 +21967,7 @@
   "url": "https://doi.org/10.1071/WF24178",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
+  "synced": "2026-12-15",
   "path": "wildfire/2025/deak-2025-burning-from-the-ground-up-the-structure-8yx8xdcv.md"
  },
  {
@@ -23005,7 +23158,6 @@
   "journal": "Rangeland Ecology & Management",
   "doi": "10.1016/j.rama.2026.09.009",
   "tags": [
-   "fire behavior",
    "fire regimes",
    "plant species",
    "rangelands",
@@ -23018,7 +23170,7 @@
   "url": "https://openalex.org/W7223390064",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
+  "synced": "2026-12-15",
   "path": "wildfire/2026/bennion-2026-sagebrush-are-not-small-trees-need-and-c-mrgk798n.md"
  },
  {
@@ -23300,7 +23452,7 @@
   "url": "https://doi.org/10.1186/s42408-026-00599-w",
   "source_url": "unpaywall: https://link.springer.com/content/pdf/10.1186/s42408-026-00599-w.pdf",
   "fulltext_status": "fulltext",
-  "synced": "2026-11-23",
+  "synced": "2026-12-15",
   "path": "wildfire/2026/buma-2026-developing-a-science-strategy-and-scienc-4n34t6yt.md"
  },
  {
@@ -23655,6 +23807,38 @@
   "path": "wildfire/2026/choi-2026-predicting-wildfire-damage-severity-with-kwcce5ih.md"
  },
  {
+  "title": "Wildfire perimeters align with topographic ridge lines: a null model benchmark for fire-spread modelling in 118 korean wildfires (2018\u20132025)",
+  "authors": [
+   "Choi, JuGyeong",
+   "Chae, HeeMun"
+  ],
+  "year": "2026",
+  "journal": "Fire",
+  "doi": "10.3390/fire9060247",
+  "tags": [
+   "DEM-derived ridges",
+   "Republic of Korea",
+   "SRTM",
+   "Sentinel-2",
+   "burned-area mapping",
+   "fire behaviour",
+   "fire-spread modelling",
+   "local null model",
+   "perimeter geometry",
+   "refwright:read:unread",
+   "terrain control",
+   "topographic ridge",
+   "wildfire perimeter"
+  ],
+  "zotero_key": "X95AGQUS",
+  "item_type": "journalArticle",
+  "url": "https://www.mdpi.com/2571-6255/9/6/247",
+  "source_url": "unpaywall: https://doi.org/10.3390/fire9060247",
+  "fulltext_status": "fulltext",
+  "synced": "2026-12-15",
+  "path": "wildfire/2026/choi-2026-wildfire-perimeters-align-with-topograph-x95agqus.md"
+ },
+ {
   "title": "Human behaviour in wildfire emergencies: insights from evacuation decision-making and timing across canada, australia, and the United States",
   "authors": [
    "Cir\u00edaco, Thayanne Gabryelle Medeiros",
@@ -23808,7 +23992,7 @@
   "doi": null,
   "tags": [
    "air quality",
-   "fire behavior",
+   "fire regimes",
    "fire risk",
    "policy",
    "refwright:read:unread",
@@ -23820,7 +24004,7 @@
   "url": "https://openalex.org/W7213567085",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-30",
+  "synced": "2026-12-15",
   "path": "wildfire/2026/farzinpour-2026-a-quantitative-content-analysis-of-major-ttidu294.md"
  },
  {
@@ -24190,6 +24374,27 @@
   "path": "wildfire/2026/gunes-2026-geostatistical-and-spatial-clustering-an-5wva3i7x.md"
  },
  {
+  "title": "Few Fires, Most Acres: Ignition Source, Conditions and Policy Targeting in New Jersey's 2025 Wildfire Season",
+  "authors": [
+   "Gupta, Anika"
+  ],
+  "year": "2026",
+  "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+  "doi": "10.5281/zenodo.25109500",
+  "tags": [
+   "ignition",
+   "prescribed burning",
+   "wildfire"
+  ],
+  "zotero_key": "XB99IHXI",
+  "item_type": "journalArticle",
+  "url": "https://openalex.org/W7250727940",
+  "source_url": null,
+  "fulltext_status": "metadata-only",
+  "synced": "2026-12-15",
+  "path": "wildfire/2026/gupta-2026-few-fires-most-acres-ignition-source-con-xb99ihxi.md"
+ },
+ {
   "title": "Exploring the variability in emissions for broadcast and pile prescribed burns using low-cost sensors",
   "authors": [
    "Guth, Annamarie",
@@ -24270,6 +24475,31 @@
   "fulltext_status": "metadata-only",
   "synced": "2026-11-30",
   "path": "wildfire/2026/harrison-2026-in-the-wake-of-california-wildfires-prom-fx6fuqv2.md"
+ },
+ {
+  "title": "Fire-enhanced soil water repellency in forests: Multifactorial controls and the dominant predictive role of soil organic carbon",
+  "authors": [
+   "He, Aizhou",
+   "Li, Tianyang",
+   "Luo, Tao",
+   "Xia, Rui",
+   "Zhang, Dengyu",
+   "He, Binghui"
+  ],
+  "year": "2026",
+  "journal": "Geoderma",
+  "doi": "10.1016/j.geoderma.2026.118162",
+  "tags": [
+   "fire",
+   "united states"
+  ],
+  "zotero_key": "EW74V66T",
+  "item_type": "journalArticle",
+  "url": "https://openalex.org/W7250943265",
+  "source_url": null,
+  "fulltext_status": "metadata-only",
+  "synced": "2026-12-15",
+  "path": "wildfire/2026/he-2026-fire-enhanced-soil-water-repellency-in-f-ew74v66t.md"
  },
  {
   "title": "FireGen: quantifying wildfire risk by simulation",
@@ -24630,7 +24860,6 @@
    "erosion risk",
    "forest management",
    "fuel treatments",
-   "post-fire debris flow",
    "prescribed burning",
    "refwright:read:unread",
    "united states",
@@ -24642,7 +24871,7 @@
   "url": "https://openalex.org/W7225207300",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-12-07",
+  "synced": "2026-12-15",
   "path": "wildfire/2026/klimas-2026-prioritizing-fuel-treatments-to-reduce-p-d24xwsjq.md"
  },
  {
@@ -24814,6 +25043,29 @@
   "fulltext_status": "fulltext",
   "synced": "2026-11-23",
   "path": "wildfire/2026/lee-2026-what-goes-with-the-flow-exploring-climat-3txp5htx.md"
+ },
+ {
+  "title": "The Fire Paradox: A Risk Versus Risk Perspective on Collective Efficacy, Emotional Responses, and Prescribed Fire Support",
+  "authors": [
+   "Leong, Yi Yin",
+   "Yang, Janet",
+   "Jose, Esther"
+  ],
+  "year": "2026",
+  "journal": "Risk Analysis",
+  "doi": "10.1111/risa.70450",
+  "tags": [
+   "united states",
+   "wildfire",
+   "wildland urban"
+  ],
+  "zotero_key": "MXICNC4F",
+  "item_type": "journalArticle",
+  "url": "https://openalex.org/W7249275009",
+  "source_url": null,
+  "fulltext_status": "metadata-only",
+  "synced": "2026-12-15",
+  "path": "wildfire/2026/leong-2026-the-fire-paradox-a-risk-versus-risk-pers-mxicnc4f.md"
  },
  {
   "title": "Wildfire synchronicity across european regions is favored by specific weather regimes",
@@ -25218,6 +25470,31 @@
   "path": "wildfire/2026/mcconnell-2026-urban-areas-in-the-united-states-experie-rvwjcb4r.md"
  },
  {
+  "title": "Forest fuel reduction treatments limit fire spread and severity, but effectiveness declines with age and fire-conducive weather in the western United States",
+  "authors": [
+   "McFarland, Jessika R.",
+   "Balik, Jared A.",
+   "Coop, Jonathan D.",
+   "Harris, Matthew",
+   "Rodman, Kyle C."
+  ],
+  "year": "2026",
+  "journal": "Fire Ecology",
+  "doi": "10.1186/s42408-026-00607-z",
+  "tags": [
+   "prescribed burning",
+   "united states",
+   "wildfire"
+  ],
+  "zotero_key": "6WV2WT6V",
+  "item_type": "journalArticle",
+  "url": "https://openalex.org/W7247594361",
+  "source_url": "unpaywall: https://link.springer.com/content/pdf/10.1186/s42408-026-00607-z.pdf",
+  "fulltext_status": "fulltext",
+  "synced": "2026-12-15",
+  "path": "wildfire/2026/mcfarland-2026-forest-fuel-reduction-treatments-limit-f-6wv2wt6v.md"
+ },
+ {
   "title": "Climate-driven ponderosa pine dieback and regionally variable pathogen pressure across the western United States",
   "authors": [
    "McKee, Michael D.",
@@ -25473,7 +25750,7 @@
   "journal": "Rangeland Ecology & Management",
   "doi": "10.1016/j.rama.2026.07.004",
   "tags": [
-   "fire behavior",
+   "fire regimes",
    "fuels",
    "plant species",
    "refwright:read:unread",
@@ -25485,7 +25762,7 @@
   "url": "https://openalex.org/W7202384312",
   "source_url": null,
   "fulltext_status": "metadata-only",
-  "synced": "2026-11-23",
+  "synced": "2026-12-15",
   "path": "wildfire/2026/monroe-2026-spatial-variation-in-effectiveness-and-c-resjshzk.md"
  },
  {
@@ -25836,6 +26113,27 @@
   "fulltext_status": "fulltext",
   "synced": "2026-11-23",
   "path": "wildfire/2026/oyola-2026-region-specific-time-lags-in-the-respons-qgervn5m.md"
+ },
+ {
+  "title": "Interactive effects of forest thinning, wildfire, and drought: ECOSTRESS land surface temperature changes in varying vegetation types",
+  "authors": [
+   "Ozment, Logan",
+   "Sankey, Temuulen Tsagaan"
+  ],
+  "year": "2026",
+  "journal": "Landscape Ecology",
+  "doi": "10.1007/s10980-026-02504-x",
+  "tags": [
+   "united states",
+   "wildfire"
+  ],
+  "zotero_key": "3BWQMQ4R",
+  "item_type": "journalArticle",
+  "url": "https://openalex.org/W7250729523",
+  "source_url": "unpaywall: https://link.springer.com/content/pdf/10.1007/s10980-026-02504-x.pdf",
+  "fulltext_status": "fulltext",
+  "synced": "2026-12-15",
+  "path": "wildfire/2026/ozment-2026-interactive-effects-of-forest-thinning-w-3bwqmq4r.md"
  },
  {
   "title": "CAL FIRE and intersectional inequality: gender, LGBTQIA2S+ and the governance of incarcerated labor",
@@ -26370,7 +26668,7 @@
   "journal": "Annals of Forest Research",
   "doi": "10.15287/afr.2026.4628",
   "tags": [
-   "fire behavior",
+   "fire regimes",
    "fuels",
    "refwright:read:unread",
    "statistics",
@@ -26381,7 +26679,7 @@
   "url": "https://openalex.org/W7213455885",
   "source_url": "unpaywall: https://afrjournal.org/index.php/afr/article/download/4628/1378",
   "fulltext_status": "fulltext",
-  "synced": "2026-11-23",
+  "synced": "2026-12-15",
   "path": "wildfire/2026/samsodan-2026-developing-a-farsite-wildfire-simulation-ubceej2t.md"
  },
  {
@@ -26509,6 +26807,25 @@
   "path": "wildfire/2026/shahidinejad-2026-multi-scale-drivers-of-wildfire-burn-sev-b76t94c3.md"
  },
  {
+  "title": "Spatial wildfire occurrence data for the United States, 1992-2024 [FPA_FOD_20260615]",
+  "authors": [
+   "Short, Karen C."
+  ],
+  "year": "2026",
+  "journal": null,
+  "doi": "10.2737/RDS-2013-0009.7",
+  "tags": [
+   "refwright:read:unread"
+  ],
+  "zotero_key": "SFXZTLJC",
+  "item_type": "dataset",
+  "url": "https://www.fs.usda.gov/rds/archive/catalog/RDS-2013-0009.7",
+  "source_url": null,
+  "fulltext_status": "metadata-only",
+  "synced": "2026-12-15",
+  "path": "wildfire/2026/short-2026-spatial-wildfire-occurrence-data-for-the-sfxztljc.md"
+ },
+ {
   "title": "Burning down the mouse: effects of wildfire and post-fire reseeding on sin nombre virus prevalence in its reservoir host",
   "authors": [
    "Silva, Carleen N.",
@@ -26595,15 +26912,14 @@
    "pm2.5",
    "refwright:read:unread",
    "united states",
-   "wildfire",
-   "wildfire smoke"
+   "wildfire"
   ],
   "zotero_key": "7IWJJV9V",
   "item_type": "journalArticle",
   "url": "https://openalex.org/W7225740253",
   "source_url": "unpaywall: https://doi.org/10.1097/ee9.0000000000000541",
   "fulltext_status": "fulltext",
-  "synced": "2026-12-07",
+  "synced": "2026-12-15",
   "path": "wildfire/2026/song-2026-exposure-to-wildfire-smoke-and-risk-of-m-7iwjjv9v.md"
  },
  {
@@ -27032,28 +27348,29 @@
   "path": "wildfire/2026/valeria-2026-spatiotemporal-wildfire-occurrence-burn-b9ghxjt6.md"
  },
  {
-  "title": "SEM/EDS Characterization of Metals in Indoor Dust Collected from Surviving Houses near a Wildland\u2013Urban Interface (WUI) Fire",
+  "title": "Integrating Earth Observations into a Total Economic Value Framework to Evaluate Fire Treatments in Longleaf Pine Forest",
   "authors": [
-   "Wang, Zhong-Min",
-   "Wagner, Jeff",
-   "Kumagai, Kazukiyo",
-   "Schick, Suzaynn F."
+   "Walker, Kaitlin",
+   "Basu, Reetwika",
+   "Mayer, Timothy J.",
+   "Olivares, Francisco Delgado",
+   "Kruskopf, Meryl"
   ],
   "year": "2026",
-  "journal": "Environments",
-  "doi": "10.3390/environments13120668",
+  "journal": "Environmental Research Communications",
+  "doi": "10.1088/2515-7620/aecd4b",
   "tags": [
-   "refwright:read:unread",
-   "urban interface",
-   "wildland urban"
+   "fire regimes",
+   "interface",
+   "prescribed burning"
   ],
-  "zotero_key": "N6AQ3T9S",
+  "zotero_key": "V2K8DKCD",
   "item_type": "journalArticle",
-  "url": "https://openalex.org/W7242300971",
-  "source_url": "unpaywall: https://www.mdpi.com/2076-3298/13/12/668/pdf",
-  "fulltext_status": "fulltext",
-  "synced": "2026-12-07",
-  "path": "wildfire/2026/wang-2026-sem-eds-characterization-of-metals-in-in-n6aq3t9s.md"
+  "url": "https://openalex.org/W7250213845",
+  "source_url": null,
+  "fulltext_status": "metadata-only",
+  "synced": "2026-12-15",
+  "path": "wildfire/2026/walker-2026-integrating-earth-observations-into-a-to-v2k8dkcd.md"
  },
  {
   "title": "Impact of transported wildfire emissions on urban PM 2.5 and O 3 in queensland, australia",
@@ -27098,7 +27415,7 @@
   "doi": "10.1038/s43247-026-04011-y",
   "tags": [
    "data:available",
-   "fire behavior",
+   "fire regimes",
    "prescribed fire",
    "refwright:read:unread",
    "soils",
@@ -27110,7 +27427,7 @@
   "url": "https://openalex.org/W7203477223",
   "source_url": "unpaywall: https://www.nature.com/articles/s43247-026-04011-y_reference.pdf",
   "fulltext_status": "fulltext",
-  "synced": "2026-11-23",
+  "synced": "2026-12-15",
   "path": "wildfire/2026/zeraati-2026-rapid-soil-moisture-depletion-during-fla-v78snvpx.md"
  },
  {

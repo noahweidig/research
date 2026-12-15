@@ -14,7 +14,7 @@ item_type: journalArticle
 url: https://linkinghub.elsevier.com/retrieve/pii/S0301479722025853
 source_url: null
 fulltext_status: metadata-only
-synced: '2026-12-07'
+synced: '2026-12-15'
 ---
 
 # Spatiotemporal variability and key factors of evergreen forest encroachment in the southern great plains

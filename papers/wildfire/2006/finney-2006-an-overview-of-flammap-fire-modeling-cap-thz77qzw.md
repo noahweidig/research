@@ -6,7 +6,7 @@ year: '2006'
 journal: 'In: Andrews, Patricia L.; Butler, Bret W., Comps. 2006. Fuels Management-How to Measure Success: Conference Proceedings. 28-30 March 2006; Portland, OR. Proceedings RMRS-P-41. Fort Collins, CO: U.S. Department of Agriculture, Forest Service, Rocky Mountain Research Station. P. 213-220'
 doi: null
 tags:
-- fire behavior
+- fire regimes
 - fuels
 - refwright:read:unread
 - software
@@ -17,7 +17,7 @@ item_type: journalArticle
 url: https://research.fs.usda.gov/treesearch/25948
 source_url: null
 fulltext_status: metadata-only
-synced: '2026-11-16'
+synced: '2026-12-15'
 ---
 
 # An overview of FlamMap fire modeling capabilities

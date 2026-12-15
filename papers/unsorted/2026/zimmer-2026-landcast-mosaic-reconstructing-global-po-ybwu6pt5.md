@@ -14,7 +14,7 @@ item_type: report
 url: https://www.osti.gov/biblio/3015559
 source_url: 'unpaywall: https://www.osti.gov/servlets/purl/3015559'
 fulltext_status: fulltext
-synced: '2026-11-16'
+synced: '2026-12-15'
 ---
 
 # LandCast mosaic: reconstructing global population distributions, 1975-2025
@@ -386,5 +386,3 @@ While the dataset is subject to assumptions and limitations inherent in input da
 - [10] A. Zimmer, Z. Guido, C. Tuholske, A. Pakalniskis, S. Lopus, K. Caylor, and T. Evans. Dynamics of population growth in secondary cities across southern Africa. 35(11):2501–2516. ISSN 1572-9761. doi: 10.1007/s10980-020-01086-6. 
 
 13 
-
-
